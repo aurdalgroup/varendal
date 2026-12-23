@@ -38,6 +38,8 @@ const PUBLIC_HTTP_URL = (
 const PUBLIC_WS_URL =
   process.env.WORLD_PUBLIC_WS_URL ||
   `${PUBLIC_HTTP_URL.replace(/^http/, "ws")}/ws`;
+const IS_LOCAL_DEV_WORLD = /^https?:\/\/(localhost|127\.0\.0\.1)(:|\/|$)/i.test(PUBLIC_HTTP_URL);
+const PUBLISH_LOCAL_HEARTBEAT = process.env.PUBLISH_LOCAL_WORLD_HEARTBEAT === "true";
 
 const supabaseEnv = loadSupabaseEnv(REPO_ROOT);
 const supabaseStore = supabaseEnv ? new EryndalSupabaseStore(supabaseEnv) : null;
@@ -81,6 +83,8 @@ async function publishHeartbeat(
   forcedStatus?: "online" | "draining" | "maintenance" | "offline"
 ): Promise<void> {
   if (!supabaseStore || !supabaseSchemaReady) return;
+  // Never let a local dev instance overwrite a live production world row in Supabase `game_worlds`
+  if (IS_LOCAL_DEV_WORLD && !PUBLISH_LOCAL_HEARTBEAT) return;
   const entry = buildSelfWorldEntry();
   await supabaseStore.upsertWorldHeartbeat({
     ...entry,
