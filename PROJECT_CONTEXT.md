@@ -1,11 +1,11 @@
-# Eryndal — Project Seed Context (2D Mobile Pixel-Art MMORPG)
-*Repository path: `/Users/pontus/github/eryndal` — Drop this file at the repository root as `PROJECT_CONTEXT.md` to seed new coding conversations with the complete architectural vision, locked tech stack, reference UI/mechanics breakdown, infrastructure plan, and engineering guardrails.*
+# Varendal — Project Seed Context (2D Mobile Pixel-Art MMORPG)
+*Repository path: `/Users/pontus/github/varendal` — Drop this file at the repository root as `PROJECT_CONTEXT.md` to seed new coding conversations with the complete architectural vision, locked tech stack, reference UI/mechanics breakdown, infrastructure plan, and engineering guardrails.*
 
 ---
 
 ## 1. Vision & Team Context
 
-* **Project Name:** **Eryndal**
+* **Project Name:** **Varendal**
 * **Goal:** Build a fun, addictive, non-pay-to-win **2D top-down pixel-art mobile MMORPG** (spiritual successor to **Curse of Aros** / pocket OSRS) distributed on **iOS App Store, Google Play, and instant Web browser** (plus optional Desktop/Steam later).
 * **Founding Team:**
   * **Engineering + AI-Assisted Dev:** Core client/server engine, infrastructure, tooling, and pipelines.
@@ -88,7 +88,7 @@
 
 ### Target Repository Layout
 ```text
-eryndal/
+varendal/
 ├── PROJECT_CONTEXT.md          # This seed context document
 ├── docs/
 │   └── reference/              # 13 annotated Curse of Aros UI, HUD & visual style screenshots
@@ -242,5 +242,5 @@ Every agent working in this repository **must** follow these rules:
 * **Phase 4 (Month 4+) — Soft Launch & Weekly Content Cadence:** Lucas drives map expansions, balance updates, and cosmetic drops via LDtk + `studio-web`; optional Web Shop launch.
 
 ### First Prompt for the New Workspace Conversation
-When opening `/Users/pontus/github/eryndal` as your active workspace, start with:
-> *"Read `PROJECT_CONTEXT.md` and inspect the screenshots in `docs/reference/`. Let's begin **Phase 0** for **Eryndal**: scaffold the `pnpm` + `Turborepo` monorepo and build a runnable local prototype with (1) a PixiJS v8 Landscape-first client featuring a `16×16` 3/4 top-down overworld transitioning into a dark cave with smooth flickering LDtk-driven torches and emissive weapon glow, (2) a `32×32` modular paperdoll player with live cosmetic + GPU dye switching, (3) authentic CoA-style mobile controls & HUD matching `docs/reference/` — lockable dynamic/fixed virtual joystick (`WASD` on desktop), stacked Attack (hold-to-swing AoE) and context-sensitive Interact (auto-hides when out of range; gather/loot) buttons, bottom HP/Level + 8-slot consumable bar, and chat overlay, (4) a `10 Hz` authoritative TypeScript WebSocket world server supporting multiplayer directional movement, melee AoE combat with server-side A* monster chasing, and Interact-triggered ore mining across multiple tabs, and (5) the starter `tools/asset-forge` script for converting Nano Banana images into crisp palette-locked pixel sprites."*
+When opening `/Users/pontus/github/varendal` as your active workspace, start with:
+> *"Read `PROJECT_CONTEXT.md` and inspect the screenshots in `docs/reference/`. Let's begin **Phase 0** for **Varendal**: scaffold the `pnpm` + `Turborepo` monorepo and build a runnable local prototype with (1) a PixiJS v8 Landscape-first client featuring a `16×16` 3/4 top-down overworld transitioning into a dark cave with smooth flickering LDtk-driven torches and emissive weapon glow, (2) a `32×32` modular paperdoll player with live cosmetic + GPU dye switching, (3) authentic CoA-style mobile controls & HUD matching `docs/reference/` — lockable dynamic/fixed virtual joystick (`WASD` on desktop), stacked Attack (hold-to-swing AoE) and context-sensitive Interact (auto-hides when out of range; gather/loot) buttons, bottom HP/Level + 8-slot consumable bar, and chat overlay, (4) a `10 Hz` authoritative TypeScript WebSocket world server supporting multiplayer directional movement, melee AoE combat with server-side A* monster chasing, and Interact-triggered ore mining across multiple tabs, and (5) the starter `tools/asset-forge` script for converting Nano Banana images into crisp palette-locked pixel sprites."*

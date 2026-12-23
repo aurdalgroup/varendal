@@ -17,7 +17,7 @@ export interface WorldDirectoryItem {
   pingMs: number | null;
 }
 
-const SELECTED_WORLD_KEY = "eryndal_selected_world_v1";
+const SELECTED_WORLD_KEY = "varendal_selected_world_v1";
 
 export function getSavedWorldId(): string | null {
   try {

@@ -1,14 +1,14 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { TileType } from "@eryndal/shared";
+import { TileType } from "@varendal/shared";
 import { rebuildLdtkAutoLayer } from "./ldtkAutoLayer.js";
 
 /**
- * Eryndal V6 — Sprawling Curved Ocean-Bounded Continent & Multi-Layer Vertical World Builder
- * Writes valid LDtk (`content/world/eryndal.ldtk`) strictly honoring `docs/WORLD_DESIGN_STYLE_GUIDE.md`.
+ * Varendal V6 — Sprawling Curved Ocean-Bounded Continent & Multi-Layer Vertical World Builder
+ * Writes valid LDtk (`content/world/varendal.ldtk`) strictly honoring `docs/WORLD_DESIGN_STYLE_GUIDE.md`.
  *
  * Surface Continent Envelope (Floor 0): 252 × 360 tiles (over 2× larger, organic curved NE spine!)
- *  1. `Eryndal_Crossing`  (floor  0 |   0, 206 | 150×92) : Organic, Asymmetric, Wall-Free Capital City (14 richly furnished enterable buildings, gardens, orchards, farms, Windmill, Town Creek) + Western Harbor with 2 Modular 3-Piece Galleons!
+ *  1. `Varendal_Crossing`  (floor  0 |   0, 206 | 150×92) : Organic, Asymmetric, Wall-Free Capital City (14 richly furnished enterable buildings, gardens, orchards, farms, Windmill, Town Creek) + Western Harbor with 2 Modular 3-Piece Galleons!
  *  2. `Murkwood_Swamp`    (floor  0 | 150, 206 | 102×92) : EAST Poisonous Emerald Swamp — animated bubbling toxic ponds, boardwalks, weeping willows, cypresses, floating lotus lily pads, giant glowing mushrooms, bog vents & Swamp Totem!
  *  3. `Westreach_Passage` (floor  0 |   0, 298 |  92×62) : SOUTH-WEST Frontier Timberlands & Roadhead Waystation
  *  4. `Ashen_Wasteland`   (floor  0 |  92, 298 |  92×62) : SOUTH Green Buffer -> Scorched Badlands, Giant Bleached Bones, Ruined Obsidian Temple & Ashen Cove Pier
@@ -18,7 +18,7 @@ import { rebuildLdtkAutoLayer } from "./ldtkAutoLayer.js";
  *  8. `Frostveil_Wilds`   (floor  0 |  88,   0 | 164×86) : FAR NE Frozen Wilds — vast dangerous tundra, glowing glacial ice crystal spires, Frozen Shipwreck, Glacial Lake & Boreal Monolith!
  *
  * Multi-Layer Vertical Levels (Tibia-Style Layers in Curse-of-Aros Gameplay!):
- *  9. `Eryndal_Underground` (floor -1 |  66, 224 | 48×26) : Monastery Crypt secretly linked via torchlit catacombs to the Golden Tankard Tavern Cellar
+ *  9. `Varendal_Underground` (floor -1 |  66, 224 | 48×26) : Monastery Crypt secretly linked via torchlit catacombs to the Golden Tankard Tavern Cellar
  * 10. `Ironpeak_Mine`       (floor -1 |  84, 160 | 40×32) : Deep 4-chamber highland mining cavern beneath Ironpeak Crags
  * 11. `Ironpeak_Summit`     (floor +1 | 144, 158 | 38×30) : Elevated Mountain Peak Plateau sitting 1:1 DIRECTLY ABOVE the impassable rock massif on Floor 0!
  */
@@ -592,7 +592,7 @@ function islandLandMargin(wx: number, wy: number): number {
   const px = wx + warpX;
   const py = wy + warpY;
 
-  // 1. Broad Eryndal Capital & Central Heartlands (West Harbor -> Town -> Lush Meadow Outskirts)
+  // 1. Broad Varendal Capital & Central Heartlands (West Harbor -> Town -> Lush Meadow Outskirts)
   const heartlands = ellipseSdf(px, py, 84, 250, 68, 52);
   // 2. Western Harbor Quay Peninsula (smooth organic bay anchor — never boxy!)
   const harborHead = ellipseSdf(px, py, 36, 254, 20, 26);
@@ -624,7 +624,7 @@ function islandLandMargin(wx: number, wy: number): number {
   d = smax(d, southWaste, 11);
   d = smax(d, seDesert, 10);
 
-  // Carve an inviting scenic Eryndal Harbor Bay on the far west so the docked caravels sit in deep clear bay water!
+  // Carve an inviting scenic Varendal Harbor Bay on the far west so the docked caravels sit in deep clear bay water!
   const harborBayCut = ellipseSdf(wx, wy, 10, 254, 14, 24);
   if (harborBayCut > 0) d -= harborBayCut * 1.15;
 
@@ -702,7 +702,7 @@ function isSolidMountainMassif(wx: number, wy: number): boolean {
 
 /** Smoothly curved multi-point S-roads across the ENTIRE 252×360 continent (zero ruler-straight lines!) */
 const WORLD_ROADS: Array<Array<[number, number]>> = [
-  // 1. North Mountain Highway: Eryndal North -> curves right through Ironpeak Crags -> Frosthold City -> Uncharted Frostveil Wilds!
+  // 1. North Mountain Highway: Varendal North -> curves right through Ironpeak Crags -> Frosthold City -> Uncharted Frostveil Wilds!
   [
     [74, 240],
     [72, 224],
@@ -740,7 +740,7 @@ const WORLD_ROADS: Array<Array<[number, number]>> = [
     [184, 116],
     [202, 115],
   ],
-  // 5. East Road: Eryndal Capital -> Windmill Meadows -> Murkwood Swamp Trail & Boardwalks -> East Pier
+  // 5. East Road: Varendal Capital -> Windmill Meadows -> Murkwood Swamp Trail & Boardwalks -> East Pier
   [
     [78, 253],
     [96, 250],
@@ -753,7 +753,7 @@ const WORLD_ROADS: Array<Array<[number, number]>> = [
     [224, 250],
     [234, 250],
   ],
-  // 6. South-West Road: Eryndal Capital -> Lush SW Pinewoods -> Westreach Crossing Waystation & Future 2nd City Causeway!
+  // 6. South-West Road: Varendal Capital -> Lush SW Pinewoods -> Westreach Crossing Waystation & Future 2nd City Causeway!
   [
     [68, 258],
     [56, 274],
@@ -763,7 +763,7 @@ const WORLD_ROADS: Array<Array<[number, number]>> = [
     [34, 330],
     [24, 334],
   ],
-  // 7. South Wasteland Highway: Eryndal Capital -> Green Southern Foothills -> Ashen Wasteland Temple -> Ashen Cove Dock
+  // 7. South Wasteland Highway: Varendal Capital -> Green Southern Foothills -> Ashen Wasteland Temple -> Ashen Cove Dock
   [
     [76, 260],
     [84, 278],
@@ -844,7 +844,7 @@ function sampleContinentTerrain(wx: number, wy: number, margin: number): number 
     return TileType.DirtAutumn;
   }
 
-  // 5. East Murkwood Poison Swamp (east of Eryndal Heartlands, cleanly curving above Desert!)
+  // 5. East Murkwood Poison Swamp (east of Varendal Heartlands, cleanly curving above Desert!)
   const swampX = swampWestBorderX(wy);
   if (wy >= mtnSouthY + 4 && wy < desertNorthY && wx >= swampX) {
     if (margin < 3.4) return TileType.SwampGround;
@@ -855,7 +855,7 @@ function sampleContinentTerrain(wx: number, wy: number, margin: number): number 
     return TileType.SwampGround;
   }
 
-  // 6. Central Eryndal Heartlands, Outskirts, Northern/Southern Green Buffers & SW Westreach Passage!
+  // 6. Central Varendal Heartlands, Outskirts, Northern/Southern Green Buffers & SW Westreach Passage!
   // Clean Western Harbor golden sand beach coast
   if (wx < 44 && wy >= 224 && wy <= 286 && margin < 4.5) {
     return TileType.Sand;
@@ -1316,10 +1316,10 @@ function scatterBiomeFoliageAndDetails(
 }
 
 // =============================================================================
-// 1. ERYNDAL CROSSING (Floor 0 | 0, 206 | 150 × 92)
+// 1. VARENDAL CROSSING (Floor 0 | 0, 206 | 150 × 92)
 //    ORGANIC, ASYMMETRIC, WALL-FREE CAPITAL CITY + FARMS, WINDMILL, TOWN CREEK & WESTERN HARBOR!
 // =============================================================================
-function buildEryndalCrossing(): LevelSpec {
+function buildVarendalCrossing(): LevelSpec {
   const worldTx = 0;
   const worldTy = 206;
   const W = 150;
@@ -1390,7 +1390,7 @@ function buildEryndalCrossing(): LevelSpec {
 
       let tile = sampleContinentTerrain(wx, wy, margin);
 
-      // Keep Eryndal Capital & cozy surrounding orchards lush green meadow grass
+      // Keep Varendal Capital & cozy surrounding orchards lush green meadow grass
       const cityCoreSdf = ellipseSdf(wx, wy, 82, 252, 46, 32);
       if (cityCoreSdf + (n1 - 0.5) * 8 > 0 && tile !== TileType.Water && wx > 36) {
         tile = n2 < 0.14 ? TileType.DirtAutumn : TileType.Grass;
@@ -1421,7 +1421,7 @@ function buildEryndalCrossing(): LevelSpec {
         }
       }
 
-      // A) Organic Oval Wishing Well Town Square (heart of Eryndal at wx=74, wy=253!)
+      // A) Organic Oval Wishing Well Town Square (heart of Varendal at wx=74, wy=253!)
       const sqDist = Math.hypot((wx - 74) / 8.2, (wy - 253) / 5.8);
       if (sqDist + (n1 - 0.5) * 0.14 < 1.0 && tile !== TileType.Water) {
         tile = TileType.TownPlaza;
@@ -1439,7 +1439,7 @@ function buildEryndalCrossing(): LevelSpec {
         tile = TileType.TownPlaza;
       }
 
-      // D) Curved Western Harbor Quayside Promenade (organic noise-feathered crescent along Eryndal Bay!)
+      // D) Curved Western Harbor Quayside Promenade (organic noise-feathered crescent along Varendal Bay!)
       const quaySdf = ellipseSdf(wx, wy, 31, 254, 6.4, 19.5) + (n1 - 0.5) * 2.8;
       if (quaySdf > 0 && margin > 1.8 && tile !== TileType.Water) {
         tile = quaySdf > 2.2 ? TileType.TownPlaza : TileType.CobblePath;
@@ -1467,7 +1467,7 @@ function buildEryndalCrossing(): LevelSpec {
   }
 
   // 2) 14 VARIED ASYMMETRIC OPEN-WALL ENTERABLE TOWN BUILDINGS (ZERO boxy grid symmetry!)
-  // (1) Monastery Chapel of Eryndal (stone hall north of Wishing Well Square, open south portal)
+  // (1) Monastery Chapel of Varendal (stone hall north of Wishing Well Square, open south portal)
   lc.paintOpenWallRoom(lx(65), ly(227), lx(82), ly(238), TileType.StoneWall, TileType.TownPlaza, [
     (x, y) => y === ly(238) && x >= lx(72) && x <= lx(75),
   ]);
@@ -1476,7 +1476,7 @@ function buildEryndalCrossing(): LevelSpec {
     (x, y) => y === ly(241) && x >= lx(97) && x <= lx(99),
     (x, y) => x === lx(91) && y >= ly(235) && y <= ly(237),
   ]);
-  // (3) Eryndal Vault & Bank Hall (sturdy stone hall west of Wishing Well Square)
+  // (3) Varendal Vault & Bank Hall (sturdy stone hall west of Wishing Well Square)
   lc.paintOpenWallRoom(lx(46), ly(245), lx(58), ly(251), TileType.StoneWall, TileType.TownPlaza, [
     (x, y) => y === ly(251) && x >= lx(51) && x <= lx(53),
   ]);
@@ -1587,13 +1587,13 @@ function buildEryndalCrossing(): LevelSpec {
   lc.addProp(lx(32.8), ly(261.2), "town_bench", true, { reservePad: 0 });
   lc.addProp(lx(26.5), ly(251.5), "town_banner_post", true, { reservePad: 0 });
   lc.addProp(lx(26.5), ly(258.5), "crates_barrels", true, { reservePad: 0 });
-  lc.addProp(lx(25.5), ly(256.8), "signpost", true, { label: "Eryndal Royal Harbor", reservePad: 0 });
+  lc.addProp(lx(25.5), ly(256.8), "signpost", true, { label: "Varendal Royal Harbor", reservePad: 0 });
 
   // 4) FURNISH ALL 14 ORGANIC CAPITAL BUILDINGS, SQUARES, GARDENS & WINDMILL FARM!
   // Grand Wishing Well Square + Player Spawn
   lc.entities.push(makePlayerSpawn(lx(74.5), ly(256.5)));
   lc.addProp(lx(74.5), ly(252.5), "well_shrine", true, { footprintW: 3, footprintH: 2, reservePad: 1, visualPadX: 2, visualPadUp: 2 });
-  lc.addProp(lx(68.5), ly(250.5), "notice_board", true, { label: "Eryndal Capital Square", reservePad: 0 });
+  lc.addProp(lx(68.5), ly(250.5), "notice_board", true, { label: "Varendal Capital Square", reservePad: 0 });
   lc.addProp(lx(68.5), ly(255.8), "town_bench", true, { reservePad: 0 });
   lc.addProp(lx(80.5), ly(255.8), "town_bench", true, { reservePad: 0 });
   lc.addProp(lx(70.5), ly(248.5), "flower_garden_bed", true, { footprintW: 2, reservePad: 0 });
@@ -1628,8 +1628,8 @@ function buildEryndalCrossing(): LevelSpec {
   lc.addPortal(lx(104.5), ly(235.5), "stairs_down", "stairs_stone_down", -1, 104.5, 237.3, "Descend to Tavern Cellar");
   lc.addProp(lx(102.5), ly(243.0), "signpost", true, { label: "The Golden Tankard Inn", reservePad: 0 });
 
-  // Eryndal Vault & Bank Hall
-  lc.addProp(lx(49.5), ly(247.5), "bank_chest", true, { label: "Eryndal Vault Bank", reservePad: 0 });
+  // Varendal Vault & Bank Hall
+  lc.addProp(lx(49.5), ly(247.5), "bank_chest", true, { label: "Varendal Vault Bank", reservePad: 0 });
   lc.addProp(lx(54.5), ly(247.5), "bank_chest", true, { reservePad: 0 });
   lc.addProp(lx(47.3), ly(247.2), "armor_stand", true, { reservePad: 0 });
   lc.addProp(lx(56.2), ly(247.0), "bookshelf_desk", true, { reservePad: 0 });
@@ -1725,7 +1725,7 @@ function buildEryndalCrossing(): LevelSpec {
   lc.addProp(lx(70.5), ly(271.5), "flower_garden_bed", true, { footprintW: 2, reservePad: 0 });
   lc.addProp(lx(78.5), ly(271.5), "flower_garden_bed", true, { footprintW: 2, reservePad: 0 });
 
-  // ICONIC VILLAGE WINDMILL & GOLDEN WHEAT FARMSTEAD (SE Outskirts of Eryndal!)
+  // ICONIC VILLAGE WINDMILL & GOLDEN WHEAT FARMSTEAD (SE Outskirts of Varendal!)
   lc.addProp(lx(127.5), ly(265.5), "windmill_tower", true, {
     footprintW: 3,
     footprintH: 3,
@@ -1863,10 +1863,10 @@ function buildEryndalCrossing(): LevelSpec {
   }
 
   return {
-    id: "Eryndal_Crossing",
+    id: "Varendal_Crossing",
     uid: 1,
-    iid: "lvl-eryndal-crossing",
-    zoneName: "Eryndal Capital",
+    iid: "lvl-varendal-crossing",
+    zoneName: "Varendal Capital",
     biome: "overworld",
     ambientColor: "#ffffff",
     floor: 0,
@@ -3077,10 +3077,10 @@ function buildFrostveilWilds(): LevelSpec {
 }
 
 // =============================================================================
-// 9. ERYNDAL UNDERGROUND (Floor -1 | 66, 224 | 48 × 26)
+// 9. VARENDAL UNDERGROUND (Floor -1 | 66, 224 | 48 × 26)
 //    MONASTERY CRYPT SECRETLY LINKED TO THE GOLDEN TANKARD TAVERN CELLAR!
 // =============================================================================
-function buildEryndalUnderground(): LevelSpec {
+function buildVarendalUnderground(): LevelSpec {
   const worldTx = 66;
   const worldTy = 224;
   const W = 48;
@@ -3143,10 +3143,10 @@ function buildEryndalUnderground(): LevelSpec {
   }
 
   return {
-    id: "Eryndal_Underground",
+    id: "Varendal_Underground",
     uid: 9,
-    iid: "lvl-eryndal-underground",
-    zoneName: "Eryndal Crypt & Cellars",
+    iid: "lvl-varendal-underground",
+    zoneName: "Varendal Crypt & Cellars",
     biome: "cave",
     ambientColor: "#141a30",
     floor: -1,
@@ -3492,7 +3492,7 @@ function buildLdtkLevelObject(spec: LevelSpec) {
         __pxTotalOffsetX: 0,
         __pxTotalOffsetY: 0,
         __tilesetDefUid: 50,
-        __tilesetRelPath: "eryndal_terrain_autotiles.png",
+        __tilesetRelPath: "varendal_terrain_autotiles.png",
         iid: `${spec.iid}-terrain`,
         levelId: spec.uid,
         layerDefUid: 1,
@@ -3512,7 +3512,7 @@ function buildLdtkLevelObject(spec: LevelSpec) {
   };
 }
 
-export function generateExpandableEryndalLdtk(ldtkPath: string): {
+export function generateExpandableVarendalLdtk(ldtkPath: string): {
   levelCount: number;
   totalTiles: number;
   entityCounts: Record<string, number>;
@@ -3547,7 +3547,7 @@ export function generateExpandableEryndalLdtk(ldtkPath: string): {
   entCounter = 1;
   const specs = [
     // Floor 0 — Sprawling Curved Ocean-Bounded Continent (8 Rich Biomes!)
-    buildEryndalCrossing(),
+    buildVarendalCrossing(),
     buildMurkwoodSwamp(),
     buildWestreachPassage(),
     buildAshenWasteland(),
@@ -3556,7 +3556,7 @@ export function generateExpandableEryndalLdtk(ldtkPath: string): {
     buildFrostholdPass(),
     buildFrostveilWilds(),
     // Floor -1 — Underground Crypt, Cellars & Deep Mountain Mine
-    buildEryndalUnderground(),
+    buildVarendalUnderground(),
     buildIronpeakMine(),
     // Floor +1 — Elevated Mountain Peak Plateau sitting 1:1 on top of the solid Ironpeak Massif!
     buildIronpeakSummit(),
@@ -3581,9 +3581,9 @@ export function generateExpandableEryndalLdtk(ldtkPath: string): {
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const contentRoot = resolve(process.cwd(), "../../content");
-  const ldtkPath = resolve(contentRoot, "world/eryndal.ldtk");
-  const out = generateExpandableEryndalLdtk(ldtkPath);
-  console.log("[buildEryndalWorld]", JSON.stringify(out));
+  const ldtkPath = resolve(contentRoot, "world/varendal.ldtk");
+  const out = generateExpandableVarendalLdtk(ldtkPath);
+  console.log("[buildVarendalWorld]", JSON.stringify(out));
   const wa = JSON.parse(readFileSync(resolve(contentRoot, "world/world-assets.json"), "utf8"));
   const auto = rebuildLdtkAutoLayer({ contentRoot, worldAssets: wa.assets });
   console.log("[rebuildLdtkAutoLayer]", JSON.stringify(auto));

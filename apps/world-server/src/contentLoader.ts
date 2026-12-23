@@ -17,14 +17,14 @@ import {
   type ResourceNodeDef,
   type WorldAssetDef,
   type XpTableFile,
-} from "@eryndal/content-schema";
+} from "@varendal/content-schema";
 import {
   compileLdtkWorld,
   DEFAULT_COA_XP_TABLE,
   setActiveXpTable,
   type CompiledWorld,
-} from "@eryndal/shared";
-import type { EryndalSupabaseStore } from "@eryndal/db";
+} from "@varendal/shared";
+import type { VarendalSupabaseStore } from "@varendal/db";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const CONTENT_ROOT = resolve(__dirname, "../../../content");
@@ -55,7 +55,7 @@ function readJson(relPath: string): unknown {
 }
 
 export function loadGameContent(): LoadedGameContent {
-  const ldtk = LdtkProjectSchema.parse(readJson("world/eryndal.ldtk"));
+  const ldtk = LdtkProjectSchema.parse(readJson("world/varendal.ldtk"));
   const xpPath = resolve(CONTENT_ROOT, "config/xp-table.json");
   const xpTable = existsSync(xpPath)
     ? XpTableFileSchema.parse(JSON.parse(readFileSync(xpPath, "utf8")))
@@ -99,7 +99,7 @@ export function loadGameContent(): LoadedGameContent {
  * falling back cleanly to local content/ JSON files for offline dev.
  */
 export async function loadGameContentWithSupabase(
-  store: EryndalSupabaseStore | null
+  store: VarendalSupabaseStore | null
 ): Promise<{ content: LoadedGameContent; source: "supabase" | "local" }> {
   const local = loadGameContent();
   if (!store) return { content: local, source: "local" };

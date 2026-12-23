@@ -3,17 +3,17 @@ import { existsSync, readFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { WebSocketServer, WebSocket } from "ws";
-import { ChatChannel, TICK_MS, TICK_RATE_HZ } from "@eryndal/shared";
+import { ChatChannel, TICK_MS, TICK_RATE_HZ } from "@varendal/shared";
 import {
   decodeClientPacket,
   encodeServerPacket,
   Opcode,
   type ServerPacket,
-} from "@eryndal/protocol";
+} from "@varendal/protocol";
 import {
-  EryndalSupabaseStore,
+  VarendalSupabaseStore,
   loadSupabaseEnv,
-} from "@eryndal/db";
+} from "@varendal/db";
 import { loadGameContent, loadGameContentWithSupabase } from "./contentLoader.js";
 import { WorldSimulation, type SimPlayer } from "./simulation.js";
 
@@ -42,7 +42,7 @@ const IS_LOCAL_DEV_WORLD = /^https?:\/\/(localhost|127\.0\.0\.1)(:|\/|$)/i.test(
 const PUBLISH_LOCAL_HEARTBEAT = process.env.PUBLISH_LOCAL_WORLD_HEARTBEAT === "true";
 
 const supabaseEnv = loadSupabaseEnv(REPO_ROOT);
-const supabaseStore = supabaseEnv ? new EryndalSupabaseStore(supabaseEnv) : null;
+const supabaseStore = supabaseEnv ? new VarendalSupabaseStore(supabaseEnv) : null;
 let supabaseSchemaReady = false;
 let isDraining = false;
 let lastSeenReloadNonce = 0;
@@ -119,11 +119,11 @@ if (supabaseStore) {
       lastSeenReloadNonce = await supabaseStore.getContentReloadNonce();
       await publishHeartbeat("online");
       console.log(
-        `[Eryndal World Server] Supabase connected (${st.projectId}) — live config source: ${src} | worldId=${WORLD_ID} | public=${PUBLIC_HTTP_URL}`
+        `[Varendal World Server] Supabase connected (${st.projectId}) — live config source: ${src} | worldId=${WORLD_ID} | public=${PUBLIC_HTTP_URL}`
       );
     } else if (st.connected) {
       console.log(
-        `[Eryndal World Server] Supabase reachable (${st.projectId}), waiting for SQL migration (using local content/)`
+        `[Varendal World Server] Supabase reachable (${st.projectId}), waiting for SQL migration (using local content/)`
       );
     }
   });
@@ -330,7 +330,7 @@ wss.on("connection", (ws) => {
 
             const requestedName = pkt.name.trim().slice(0, 18) || "Adventurer";
             let resolvedName = requestedName;
-            let saved = null as Awaited<ReturnType<EryndalSupabaseStore["loadCharacterByName"]>>;
+            let saved = null as Awaited<ReturnType<VarendalSupabaseStore["loadCharacterByName"]>>;
 
             if (supabaseStore && supabaseSchemaReady) {
               // If authenticated, prioritize the character bound to this account
@@ -582,10 +582,10 @@ const tickInterval = setInterval(() => {
 
 httpServer.listen(PORT, () => {
   console.log(
-    `[Eryndal World Server] ${WORLD_NAME} (${WORLD_REGION}) running on http://localhost:${PORT} (WS /ws @ ${TICK_RATE_HZ} Hz)`
+    `[Varendal World Server] ${WORLD_NAME} (${WORLD_REGION}) running on http://localhost:${PORT} (WS /ws @ ${TICK_RATE_HZ} Hz)`
   );
   console.log(
-    `[Eryndal World Server] Loaded LDtk zones: ${content.world.zones
+    `[Varendal World Server] Loaded LDtk zones: ${content.world.zones
       .map((z) => `${z.name} (${z.widthTiles}x${z.heightTiles})`)
       .join(", ")} | Lights: ${content.world.lights.length} | Mobs: ${content.world.monsterSpawns.length} | Nodes: ${content.world.resourceSpawns.length}`
   );
@@ -602,7 +602,7 @@ const autosaveInterval = setInterval(() => {
     if (nonce > lastSeenReloadNonce) {
       lastSeenReloadNonce = nonce;
       await refreshLiveContent(true);
-      console.log(`[Eryndal World Server] Auto-reloaded content across fleet (nonce=${nonce})`);
+      console.log(`[Varendal World Server] Auto-reloaded content across fleet (nonce=${nonce})`);
     }
   });
 }, 15_000);
@@ -612,7 +612,7 @@ async function gracefulShutdown(reason: string, warnSeconds = 0): Promise<void> 
   if (shuttingDown) return;
   shuttingDown = true;
   isDraining = true;
-  console.log(`[Eryndal World Server] Draining ${WORLD_ID} (${reason})...`);
+  console.log(`[Varendal World Server] Draining ${WORLD_ID} (${reason})...`);
   await publishHeartbeat("draining");
 
   if (warnSeconds > 0 && clients.size > 0) {

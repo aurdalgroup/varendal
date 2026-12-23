@@ -1,6 +1,6 @@
 import React from "react";
-import type { ItemDef } from "@eryndal/content-schema";
-import type { InventorySlotState } from "@eryndal/protocol";
+import type { ItemDef } from "@varendal/content-schema";
+import type { InventorySlotState } from "@varendal/protocol";
 import { getCoaUiKit } from "../game/coaPixelUi.js";
 
 export type OpenModalKind =

@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
-import { ChatChannel } from "@eryndal/shared";
+import { ChatChannel } from "@varendal/shared";
 import { getCoaUiKit, type CoaUiIconKey } from "../game/coaPixelUi.js";
 
 export interface ChatEntry {

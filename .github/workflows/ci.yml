@@ -1,4 +1,4 @@
-name: Eryndal CI
+name: Varendal CI
 
 on:
   push:

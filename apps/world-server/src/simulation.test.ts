@@ -9,8 +9,8 @@ import {
   PLAYER_COLLISION_RADIUS,
   PlayerAction,
   TileType,
-} from "@eryndal/shared";
-import type { ItemDef } from "@eryndal/content-schema";
+} from "@varendal/shared";
+import type { ItemDef } from "@varendal/content-schema";
 import { loadGameContent, type LoadedGameContent } from "./contentLoader.js";
 import { WorldSimulation } from "./simulation.js";
 
@@ -140,7 +140,7 @@ test("WorldSimulation supports multiplayer movement, Melee AoE, auto-mining, pot
   assert.equal(p1.hotbar[3]?.qty, beforePotions - 1);
   assert.ok(p1.speedBuffUntil > now, "Expected active speed buff");
 
-  // Directional movement north-east along the curving Ironpeak highway from Eryndal Crossing into Ironpeak Crags
+  // Directional movement north-east along the curving Ironpeak highway from Varendal Crossing into Ironpeak Crags
   p1.x = 79.5;
   p1.y = 208.5;
   const startY = p1.y;
@@ -186,8 +186,8 @@ test("CoA monster behaviors: neutral (provoke-only), aggressive (radius), timid 
   const sim = new WorldSimulation(content);
 
   let now = 2_000_000;
-  const hero = sim.addPlayer("Tester", DEFAULT_LOADOUT);
-  // Use Lv 1 melee so a lucky crit cannot 1-shot a 120 HP Slime before testing aggro state
+  const hero = sim.addPlayer("Tester", { ...DEFAULT_LOADOUT, weaponId: "none" });
+  // Use Lv 1 melee + unarmed power so lucky crits step Fishing Spider cleanly through the <=25% flee window
   hero.meleeXp = 0;
   // With empty items catalog, starter hotbar slots must be cleanly null
   assert.equal(hero.hotbar.every((s) => s === null), true);
@@ -418,7 +418,7 @@ test("Sprawling curved continent features organic capital, Murkwood Swamp, Frost
   // Verify all 8 surface biomes + 3 multi-layer underground/summit levels exist
   const zoneIds = new Set(world.zones.map((z) => z.id));
   for (const required of [
-    "Eryndal_Crossing",
+    "Varendal_Crossing",
     "Murkwood_Swamp",
     "Westreach_Passage",
     "Ashen_Wasteland",
@@ -426,7 +426,7 @@ test("Sprawling curved continent features organic capital, Murkwood Swamp, Frost
     "Ironpeak_Crags",
     "Frosthold_Pass",
     "Frostveil_Wilds",
-    "Eryndal_Underground",
+    "Varendal_Underground",
     "Ironpeak_Mine",
     "Ironpeak_Summit",
   ]) {
@@ -437,13 +437,13 @@ test("Sprawling curved continent features organic capital, Murkwood Swamp, Frost
   assert.ok(world.floors.has(1), "Expected summit floor (+1)");
 
   // Verify geography: Swamp East of Capital, Desert SE of Wasteland, Frosthold NE gateway south of Frostveil Wilds!
-  const capitalZone = world.zones.find((z) => z.id === "Eryndal_Crossing")!;
+  const capitalZone = world.zones.find((z) => z.id === "Varendal_Crossing")!;
   const swampZone = world.zones.find((z) => z.id === "Murkwood_Swamp")!;
   const desertZone = world.zones.find((z) => z.id === "Sunspire_Dunes")!;
   const wasteZone = world.zones.find((z) => z.id === "Ashen_Wasteland")!;
   const frostholdZone = world.zones.find((z) => z.id === "Frosthold_Pass")!;
   const wildsZone = world.zones.find((z) => z.id === "Frostveil_Wilds")!;
-  assert.ok(swampZone.tileX >= capitalZone.tileX + capitalZone.widthTiles, "Murkwood_Swamp must sit East of Eryndal_Crossing");
+  assert.ok(swampZone.tileX >= capitalZone.tileX + capitalZone.widthTiles, "Murkwood_Swamp must sit East of Varendal_Crossing");
   assert.ok(desertZone.tileX >= wasteZone.tileX + wasteZone.widthTiles, "Sunspire_Dunes must sit East of Ashen_Wasteland");
   assert.ok(desertZone.tileY >= wasteZone.tileY, "Sunspire_Dunes must sit in southern Wasteland latitude");
   assert.ok(frostholdZone.tileY >= wildsZone.tileY + wildsZone.heightTiles, "Frosthold_Pass must sit directly south of Frostveil_Wilds");
@@ -534,7 +534,7 @@ test("Sprawling curved continent features organic capital, Murkwood Swamp, Frost
     assert.ok(prop, `Expected prop ${kind} in world`);
   }
 
-  // Verify Eryndal Capital has NO boxy perimeter walls & its open-wall buildings are enterable!
+  // Verify Varendal Capital has NO boxy perimeter walls & its open-wall buildings are enterable!
   assert.equal(world.isTileWalkable(73, 238, 0), true, "Open Monastery portal must be walkable");
   assert.equal(world.isTileWalkable(98, 241, 0), true, "Open Tavern doorway must be walkable");
   assert.equal(world.isTileWalkable(52, 251, 0), true, "Open Bank Hall doorway must be walkable");
@@ -642,7 +642,7 @@ test("Sprawling curved continent features organic capital, Murkwood Swamp, Frost
   let now = 6_000_000;
   const explorer = sim.addPlayer("Wayfarer", DEFAULT_LOADOUT);
 
-  // 1. Walk east across Eryndal_Crossing -> Murkwood_Swamp
+  // 1. Walk east across Varendal_Crossing -> Murkwood_Swamp
   explorer.floor = 0;
   explorer.x = 148.5;
   explorer.y = 249.5;
@@ -667,7 +667,7 @@ test("Sprawling curved continent features organic capital, Murkwood Swamp, Frost
   sim.setPlayerInput(explorer.id, 0, 0, false, Direction.Up, now);
   assert.equal(world.getZoneAt(Math.floor(explorer.x), Math.floor(explorer.y), 0).id, "Frostveil_Wilds");
 
-  // 4. Multi-Layer Test A: Walk onto Monastery stairs_down -> descends to Floor -1 (Eryndal_Underground)!
+  // 4. Multi-Layer Test A: Walk onto Monastery stairs_down -> descends to Floor -1 (Varendal_Underground)!
   const cryptPortal = world.portals.find((pt) => pt.floor === 0 && pt.label.includes("Monastery Crypt"))!;
   assert.ok(cryptPortal, "Expected Monastery Crypt stairs portal on floor 0");
   explorer.floor = 0;
@@ -680,7 +680,7 @@ test("Sprawling curved continent features organic capital, Murkwood Swamp, Frost
   assert.equal(explorer.floor, -1, "Stepping onto Monastery Crypt stairs must descend to Floor -1");
   assert.equal(
     world.getZoneAt(Math.floor(explorer.x), Math.floor(explorer.y), explorer.floor).id,
-    "Eryndal_Underground"
+    "Varendal_Underground"
   );
 
   // 5. Multi-Layer Test B: Climb solid mountain cliff stairs -> ascends to Floor +1 (Ironpeak_Summit)!

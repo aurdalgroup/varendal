@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { PNG } from "pngjs";
-import type { WorldAssetDef } from "@eryndal/content-schema";
+import type { WorldAssetDef } from "@varendal/content-schema";
 import {
   AUTO_BORDER_PIECE_ORDER,
   DEFAULT_TERRAIN_BLEND_RULES,
@@ -9,10 +9,10 @@ import {
   TILE_SIZE,
   type AutoBorderPieceId,
   type TileRgba,
-} from "@eryndal/shared";
+} from "@varendal/shared";
 
 const TILESET_UID = 50;
-const TILESET_FILENAME = "eryndal_terrain_autotiles.png";
+const TILESET_FILENAME = "varendal_terrain_autotiles.png";
 const FILL_VARIANTS = 9; // cols 0..8
 const TOTAL_COLS = FILL_VARIANTS + AUTO_BORDER_PIECE_ORDER.length; // 9 + 12 = 21 cols
 
@@ -258,9 +258,9 @@ export interface LdtkAutoLayerBuildResult {
 }
 
 /**
- * Bakes `content/world/eryndal_terrain_autotiles.png` (9 fill variants + 12 OpenTibia transparent
+ * Bakes `content/world/varendal_terrain_autotiles.png` (9 fill variants + 12 OpenTibia transparent
  * auto-border pieces per Terrain Kit tile) and installs priority-ordered LDtk Auto-Layer rules
- * directly into `content/world/eryndal.ldtk` so mappers only paint IntGrid brushes and CANNOT
+ * directly into `content/world/varendal.ldtk` so mappers only paint IntGrid brushes and CANNOT
  * accidentally create hard-seam terrain bugs.
  */
 export function rebuildLdtkAutoLayer(params: {
@@ -270,7 +270,7 @@ export function rebuildLdtkAutoLayer(params: {
   const { contentRoot, worldAssets } = params;
   const worldDir = resolve(contentRoot, "world");
   const spritesRoot = resolve(contentRoot, "sprites");
-  const ldtkPath = resolve(worldDir, "eryndal.ldtk");
+  const ldtkPath = resolve(worldDir, "varendal.ldtk");
   const tilesetPath = resolve(worldDir, TILESET_FILENAME);
 
   const groundTiles = worldAssets
@@ -303,7 +303,7 @@ export function rebuildLdtkAutoLayer(params: {
 
   writeFileSync(tilesetPath, PNG.sync.write(sheet));
 
-  // Wire tileset + priority-ordered autoRuleGroups into eryndal.ldtk!
+  // Wire tileset + priority-ordered autoRuleGroups into varendal.ldtk!
   let ruleGroupCount = 0;
   let ruleCount = 0;
 
@@ -317,7 +317,7 @@ export function rebuildLdtkAutoLayer(params: {
     const tilesetDef = {
       __cWid: TOTAL_COLS,
       __cHei: Math.max(1, groundTiles.length),
-      identifier: "EryndalTerrainAutoTiles",
+      identifier: "VarendalTerrainAutoTiles",
       uid: TILESET_UID,
       relPath: TILESET_FILENAME,
       embedAtlas: null,
@@ -335,7 +335,7 @@ export function rebuildLdtkAutoLayer(params: {
     };
 
     const existingIdx = tilesets.findIndex(
-      (t) => t.uid === TILESET_UID || t.identifier === "EryndalTerrainAutoTiles"
+      (t) => t.uid === TILESET_UID || t.identifier === "VarendalTerrainAutoTiles"
     );
     if (existingIdx >= 0) tilesets[existingIdx] = tilesetDef;
     else tilesets.push(tilesetDef);

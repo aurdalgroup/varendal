@@ -6,7 +6,7 @@ import type {
   WorldAssetDef,
   XpLevelEntry,
   XpTableFile,
-} from "@eryndal/content-schema";
+} from "@varendal/content-schema";
 
 export interface SupabaseEnvConfig {
   projectId: string;
@@ -110,7 +110,7 @@ export function loadSupabaseEnv(repoRoot: string): SupabaseEnvConfig | null {
  * Lightweight, server-only Supabase PostgREST + Storage client using the secret key.
  * Zero native driver bloat — works identically in Node, Bun, and Hetzner World Servers.
  */
-export class EryndalSupabaseStore {
+export class VarendalSupabaseStore {
   constructor(private readonly cfg: SupabaseEnvConfig) {}
 
   get projectId(): string {
@@ -175,7 +175,7 @@ export class EryndalSupabaseStore {
       base.connected = true;
 
       // Check Storage bucket
-      const bucketRes = await fetch(`${this.cfg.url}/storage/v1/bucket/eryndal-sprites`, {
+      const bucketRes = await fetch(`${this.cfg.url}/storage/v1/bucket/varendal-sprites`, {
         headers: this.headers(),
       });
       base.storageReady = bucketRes.ok;
@@ -216,7 +216,7 @@ export class EryndalSupabaseStore {
     }
   }
 
-  /** Uploads a PNG or JSON asset to public Supabase Storage bucket `eryndal-sprites` */
+  /** Uploads a PNG or JSON asset to public Supabase Storage bucket `varendal-sprites` */
   async uploadSpriteAsset(
     objectPath: string,
     bytes: Buffer | Uint8Array,
@@ -225,7 +225,7 @@ export class EryndalSupabaseStore {
     try {
       const cleanPath = objectPath.replace(/^\/+/, "");
       const res = await fetch(
-        `${this.cfg.url}/storage/v1/object/eryndal-sprites/${cleanPath}`,
+        `${this.cfg.url}/storage/v1/object/varendal-sprites/${cleanPath}`,
         {
           method: "POST",
           headers: {
@@ -238,7 +238,7 @@ export class EryndalSupabaseStore {
         }
       );
       if (!res.ok) return null;
-      return `${this.cfg.url}/storage/v1/object/public/eryndal-sprites/${cleanPath}`;
+      return `${this.cfg.url}/storage/v1/object/public/varendal-sprites/${cleanPath}`;
     } catch {
       return null;
     }

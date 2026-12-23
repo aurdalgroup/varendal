@@ -166,7 +166,7 @@ export class PaletteDyeFilter extends Filter {
       sharedGlProgram = GlProgram.from({
         vertex: VERTEX_GL,
         fragment: FRAGMENT_GL,
-        name: "eryndal-palette-dye",
+        name: "varendal-palette-dye",
       });
     }
     if (!sharedGpuProgram) {

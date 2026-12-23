@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { DEFAULT_LOADOUT, Direction, MonsterState, PlayerAction } from "@eryndal/shared";
+import { DEFAULT_LOADOUT, Direction, MonsterState, PlayerAction } from "@varendal/shared";
 import { decodeClientPacket, decodeServerPacket, encodeClientPacket, encodeServerPacket, Opcode } from "./index.js";
 
 test("Binary client input and loadout packets round-trip accurately", () => {

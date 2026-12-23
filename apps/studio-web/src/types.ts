@@ -5,8 +5,8 @@ import type {
   MonsterDef,
   WorldAssetDef,
   XpTableFile,
-} from "@eryndal/content-schema";
-import type { DirectionName, ForgeStats, SpriteArchetypeId } from "@eryndal/asset-forge";
+} from "@varendal/content-schema";
+import type { DirectionName, ForgeStats, SpriteArchetypeId } from "@varendal/asset-forge";
 
 export interface SupabaseStatus {
   configured: boolean;

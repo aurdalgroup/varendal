@@ -1,5 +1,5 @@
 {
-  "name": "@eryndal/world-server",
+  "name": "@varendal/world-server",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -11,10 +11,10 @@
     "test": "tsx --test src/**/*.test.ts"
   },
   "dependencies": {
-    "@eryndal/content-schema": "workspace:*",
-    "@eryndal/db": "workspace:*",
-    "@eryndal/protocol": "workspace:*",
-    "@eryndal/shared": "workspace:*",
+    "@varendal/content-schema": "workspace:*",
+    "@varendal/db": "workspace:*",
+    "@varendal/protocol": "workspace:*",
+    "@varendal/shared": "workspace:*",
     "ws": "^8.18.1"
   },
   "devDependencies": {

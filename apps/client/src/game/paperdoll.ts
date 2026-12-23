@@ -1,6 +1,6 @@
 import { Container, Sprite, Texture } from "pixi.js";
-import type { CosmeticDef, DyePalette } from "@eryndal/content-schema";
-import { Direction, PlayerAction, type CosmeticLoadout } from "@eryndal/shared";
+import type { CosmeticDef, DyePalette } from "@varendal/content-schema";
+import { Direction, PlayerAction, type CosmeticLoadout } from "@varendal/shared";
 import { DYE_MASK, PaletteDyeFilter } from "./dyeFilter.js";
 import {
   applyPixelOutline,

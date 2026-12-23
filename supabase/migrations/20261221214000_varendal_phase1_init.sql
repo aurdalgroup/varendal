@@ -1,5 +1,5 @@
 -- =============================================================================
--- Eryndal Phase 1 Schema — Game Configuration Store + Authoritative Player State
+-- Varendal Phase 1 Schema — Game Configuration Store + Authoritative Player State
 -- Target Project: hrrkqjxfjiqzbywvcows (Supabase Postgres 17)
 --
 -- Security & Performance Standards:
@@ -25,7 +25,7 @@ end;
 $$;
 
 -- =============================================================================
--- 1. GAME CONFIGURATION TABLES (Managed via Eryndal Admin Panel)
+-- 1. GAME CONFIGURATION TABLES (Managed via Varendal Admin Panel)
 -- =============================================================================
 
 create table if not exists public.game_settings (

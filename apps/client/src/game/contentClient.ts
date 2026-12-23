@@ -14,13 +14,13 @@ import {
   type ResourceNodeDef,
   type WorldAssetDef,
   type XpTableFile,
-} from "@eryndal/content-schema";
+} from "@varendal/content-schema";
 import {
   compileLdtkWorld,
   DEFAULT_COA_XP_TABLE,
   setActiveXpTable,
   type CompiledWorld,
-} from "@eryndal/shared";
+} from "@varendal/shared";
 
 export interface ClientGameContent {
   contentVersion: number;

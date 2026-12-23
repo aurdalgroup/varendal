@@ -16,7 +16,7 @@ import {
   type DirectionalMode,
   type ForgeOptions,
   type SpriteArchetypeId,
-} from "@eryndal/asset-forge";
+} from "@varendal/asset-forge";
 import {
   CosmeticsFileSchema,
   ItemDefSchema,
@@ -30,9 +30,9 @@ import {
   type MonsterDef,
   type WorldAssetDef,
   type XpTableFile,
-} from "@eryndal/content-schema";
-import { DEFAULT_COA_XP_TABLE } from "@eryndal/shared";
-import { EryndalSupabaseStore, loadSupabaseEnv } from "@eryndal/db";
+} from "@varendal/content-schema";
+import { DEFAULT_COA_XP_TABLE } from "@varendal/shared";
+import { VarendalSupabaseStore, loadSupabaseEnv } from "@varendal/db";
 import { compileNanoBananaPrompt, SPRITE_ARCHETYPES, type MotionStyle } from "../src/archetypes.js";
 import { rebuildLdtkAutoLayer } from "./ldtkAutoLayer.js";
 
@@ -44,11 +44,11 @@ const COSMETICS_PATH = resolve(CONTENT_ROOT, "cosmetics/cosmetics.json");
 const MONSTERS_PATH = resolve(CONTENT_ROOT, "monsters/monsters.json");
 const ITEMS_PATH = resolve(CONTENT_ROOT, "items/items.json");
 const WORLD_ASSETS_PATH = resolve(CONTENT_ROOT, "world/world-assets.json");
-const LDTK_PATH = resolve(CONTENT_ROOT, "world/eryndal.ldtk");
+const LDTK_PATH = resolve(CONTENT_ROOT, "world/varendal.ldtk");
 const XP_TABLE_PATH = resolve(CONTENT_ROOT, "config/xp-table.json");
 const MIGRATION_PATH = resolve(
   REPO_ROOT,
-  "supabase/migrations/20261221214000_eryndal_phase1_init.sql"
+  "supabase/migrations/20261221214000_varendal_phase1_init.sql"
 );
 const SPRITES_OUT_ROOT = resolve(CONTENT_ROOT, "sprites");
 const PORT = Number(process.env.STUDIO_API_PORT ?? 3002);
@@ -67,7 +67,7 @@ function readMigrationSql(): string {
 }
 
 const supabaseEnv = loadSupabaseEnv(REPO_ROOT);
-const supabaseStore = supabaseEnv ? new EryndalSupabaseStore(supabaseEnv) : null;
+const supabaseStore = supabaseEnv ? new VarendalSupabaseStore(supabaseEnv) : null;
 
 // =============================================================================
 // Local content/ JSON readers & writers (mirror for git + offline dev)
@@ -111,7 +111,7 @@ function writeLocalWorldAssets(assets: WorldAssetDef[]): void {
 
 /**
  * Keeps LDtk's Terrain IntGrid value table synchronized whenever a Ground Tile is added or edited
- * in Eryndal Admin, so LDtk immediately exposes new tiles & updated swatch colors for map building.
+ * in Varendal Admin, so LDtk immediately exposes new tiles & updated swatch colors for map building.
  */
 function syncGroundTileToLdtk(asset: WorldAssetDef): boolean {
   if (asset.kind !== "ground_tile" || !asset.ldtkIntGridId || !existsSync(LDTK_PATH)) {
@@ -747,7 +747,7 @@ const server = createServer(async (req, res) => {
       return;
     }
 
-    // One-click Seed / Sync local Eryndal config + sprites into Supabase Postgres & Storage
+    // One-click Seed / Sync local Varendal config + sprites into Supabase Postgres & Storage
     if (req.method === "POST" && url === "/api/admin/supabase/seed") {
       if (!supabaseStore) {
         sendJson(400, { error: "Supabase is not configured in .env" });
@@ -916,7 +916,7 @@ const server = createServer(async (req, res) => {
       return;
     }
 
-    // Rebuilds `content/world/eryndal_terrain_autotiles.png` and LDtk Auto-Layer border rules
+    // Rebuilds `content/world/varendal_terrain_autotiles.png` and LDtk Auto-Layer border rules
     if (req.method === "POST" && url === "/api/admin/ldtk/rebuild-autotiles") {
       const worldAssets = readLocalWorldAssets();
       const result = rebuildLdtkAutoLayer({ contentRoot: CONTENT_ROOT, worldAssets });
@@ -1149,7 +1149,7 @@ const server = createServer(async (req, res) => {
       writeFileSync(join(targetDir, `${slug}.png`), mainBuf);
       const savedFiles = [`${slug}.png`];
 
-      // Upload primary sprite to Supabase Storage `eryndal-sprites` bucket!
+      // Upload primary sprite to Supabase Storage `varendal-sprites` bucket!
       let storageUrl: string | null = null;
       if (supabaseStore) {
         storageUrl = await supabaseStore.uploadSpriteAsset(
@@ -1236,15 +1236,15 @@ const server = createServer(async (req, res) => {
 
     sendJson(404, { error: "Not found" });
   } catch (err) {
-    console.error("[eryndal-admin-api] error:", err);
+    console.error("[varendal-admin-api] error:", err);
     sendJson(500, { error: err instanceof Error ? err.message : String(err) });
   }
 });
 
 server.listen(PORT, () => {
-  console.log(`[Eryndal Admin API] running on http://localhost:${PORT}`);
+  console.log(`[Varendal Admin API] running on http://localhost:${PORT}`);
   console.log(
-    `[Eryndal Admin API] Supabase: ${
+    `[Varendal Admin API] Supabase: ${
       supabaseEnv ? `${supabaseEnv.projectId} (${supabaseEnv.url})` : "not configured"
     }`
   );

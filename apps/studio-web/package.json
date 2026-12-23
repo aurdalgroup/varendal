@@ -1,5 +1,5 @@
 {
-  "name": "@eryndal/studio-web",
+  "name": "@varendal/studio-web",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -11,10 +11,10 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@eryndal/asset-forge": "workspace:*",
-    "@eryndal/content-schema": "workspace:*",
-    "@eryndal/db": "workspace:*",
-    "@eryndal/shared": "workspace:*",
+    "@varendal/asset-forge": "workspace:*",
+    "@varendal/content-schema": "workspace:*",
+    "@varendal/db": "workspace:*",
+    "@varendal/shared": "workspace:*",
     "pngjs": "^7.0.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0"

@@ -175,13 +175,13 @@ importers:
 
   apps/client:
     dependencies:
-      '@eryndal/content-schema':
+      '@varendal/content-schema':
         specifier: workspace:*
         version: link:../../packages/content-schema
-      '@eryndal/protocol':
+      '@varendal/protocol':
         specifier: workspace:*
         version: link:../../packages/protocol
-      '@eryndal/shared':
+      '@varendal/shared':
         specifier: workspace:*
         version: link:../../packages/shared
       pixi.js:
@@ -215,16 +215,16 @@ importers:
 
   apps/studio-web:
     dependencies:
-      '@eryndal/asset-forge':
+      '@varendal/asset-forge':
         specifier: workspace:*
         version: link:../../tools/asset-forge
-      '@eryndal/content-schema':
+      '@varendal/content-schema':
         specifier: workspace:*
         version: link:../../packages/content-schema
-      '@eryndal/db':
+      '@varendal/db':
         specifier: workspace:*
         version: link:../../packages/db
-      '@eryndal/shared':
+      '@varendal/shared':
         specifier: workspace:*
         version: link:../../packages/shared
       pngjs:
@@ -267,16 +267,16 @@ importers:
 
   apps/world-server:
     dependencies:
-      '@eryndal/content-schema':
+      '@varendal/content-schema':
         specifier: workspace:*
         version: link:../../packages/content-schema
-      '@eryndal/db':
+      '@varendal/db':
         specifier: workspace:*
         version: link:../../packages/db
-      '@eryndal/protocol':
+      '@varendal/protocol':
         specifier: workspace:*
         version: link:../../packages/protocol
-      '@eryndal/shared':
+      '@varendal/shared':
         specifier: workspace:*
         version: link:../../packages/shared
       ws:
@@ -301,7 +301,7 @@ importers:
 
   packages/db:
     dependencies:
-      '@eryndal/content-schema':
+      '@varendal/content-schema':
         specifier: workspace:*
         version: link:../content-schema
       drizzle-orm:
@@ -314,7 +314,7 @@ importers:
 
   packages/protocol:
     dependencies:
-      '@eryndal/shared':
+      '@varendal/shared':
         specifier: workspace:*
         version: link:../shared
     devDependencies:
@@ -327,7 +327,7 @@ importers:
 
   packages/shared:
     dependencies:
-      '@eryndal/content-schema':
+      '@varendal/content-schema':
         specifier: workspace:*
         version: link:../content-schema
     devDependencies:

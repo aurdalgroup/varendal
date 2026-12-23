@@ -8,7 +8,7 @@
     "appVersion": "1.5.3",
     "url": "https://ldtk.io"
   },
-  "iid": "eryndal_world_001",
+  "iid": "varendal_world_001",
   "jsonVersion": "1.5.3",
   "appBuildId": 473703,
   "nextUid": 6000,
@@ -11457,9 +11457,9 @@
       {
         "__cWid": 21,
         "__cHei": 20,
-        "identifier": "EryndalTerrainAutoTiles",
+        "identifier": "VarendalTerrainAutoTiles",
         "uid": 50,
-        "relPath": "eryndal_terrain_autotiles.png",
+        "relPath": "varendal_terrain_autotiles.png",
         "embedAtlas": null,
         "pxWid": 336,
         "pxHei": 320,
@@ -11510,7 +11510,7 @@
         "defaultOverride": {
           "id": "V_String",
           "params": [
-            "Eryndal Glade"
+            "Varendal Glade"
           ]
         },
         "textLanguageMode": null,
@@ -11610,8 +11610,8 @@
   },
   "levels": [
     {
-      "identifier": "Eryndal_Crossing",
-      "iid": "lvl-eryndal-crossing",
+      "identifier": "Varendal_Crossing",
+      "iid": "lvl-varendal-crossing",
       "uid": 1,
       "worldX": 0,
       "worldY": 3296,
@@ -11632,7 +11632,7 @@
         {
           "__identifier": "zoneName",
           "__type": "String",
-          "__value": "Eryndal Capital",
+          "__value": "Varendal Capital",
           "__tile": null,
           "defUid": 201,
           "realEditorValues": []
@@ -11674,7 +11674,7 @@
           "__pxTotalOffsetY": 0,
           "__tilesetDefUid": null,
           "__tilesetRelPath": null,
-          "iid": "lvl-eryndal-crossing-entities",
+          "iid": "lvl-varendal-crossing-entities",
           "levelId": 1,
           "layerDefUid": 2,
           "pxOffsetX": 0,
@@ -12784,7 +12784,7 @@
                 {
                   "__identifier": "label",
                   "__type": "String",
-                  "__value": "Eryndal Royal Harbor",
+                  "__value": "Varendal Royal Harbor",
                   "__tile": null,
                   "defUid": 1402,
                   "realEditorValues": []
@@ -12911,7 +12911,7 @@
                 {
                   "__identifier": "label",
                   "__type": "String",
-                  "__value": "Eryndal Capital Square",
+                  "__value": "Varendal Capital Square",
                   "__tile": null,
                   "defUid": 1402,
                   "realEditorValues": []
@@ -14367,7 +14367,7 @@
                 {
                   "__identifier": "label",
                   "__type": "String",
-                  "__value": "Eryndal Vault Bank",
+                  "__value": "Varendal Vault Bank",
                   "__tile": null,
                   "defUid": 1402,
                   "realEditorValues": []
@@ -93082,8 +93082,8 @@
           "__pxTotalOffsetX": 0,
           "__pxTotalOffsetY": 0,
           "__tilesetDefUid": 50,
-          "__tilesetRelPath": "eryndal_terrain_autotiles.png",
-          "iid": "lvl-eryndal-crossing-terrain",
+          "__tilesetRelPath": "varendal_terrain_autotiles.png",
+          "iid": "lvl-varendal-crossing-terrain",
           "levelId": 1,
           "layerDefUid": 1,
           "pxOffsetX": 0,
@@ -157383,7 +157383,7 @@
           "__pxTotalOffsetX": 0,
           "__pxTotalOffsetY": 0,
           "__tilesetDefUid": 50,
-          "__tilesetRelPath": "eryndal_terrain_autotiles.png",
+          "__tilesetRelPath": "varendal_terrain_autotiles.png",
           "iid": "lvl-murkwood-swamp-terrain",
           "levelId": 2,
           "layerDefUid": 1,
@@ -189740,7 +189740,7 @@
           "__pxTotalOffsetX": 0,
           "__pxTotalOffsetY": 0,
           "__tilesetDefUid": 50,
-          "__tilesetRelPath": "eryndal_terrain_autotiles.png",
+          "__tilesetRelPath": "varendal_terrain_autotiles.png",
           "iid": "lvl-westreach-passage-terrain",
           "levelId": 3,
           "layerDefUid": 1,
@@ -218833,7 +218833,7 @@
           "__pxTotalOffsetX": 0,
           "__pxTotalOffsetY": 0,
           "__tilesetDefUid": 50,
-          "__tilesetRelPath": "eryndal_terrain_autotiles.png",
+          "__tilesetRelPath": "varendal_terrain_autotiles.png",
           "iid": "lvl-ashen-wasteland-terrain",
           "levelId": 4,
           "layerDefUid": 1,
@@ -242822,7 +242822,7 @@
           "__pxTotalOffsetX": 0,
           "__pxTotalOffsetY": 0,
           "__tilesetDefUid": 50,
-          "__tilesetRelPath": "eryndal_terrain_autotiles.png",
+          "__tilesetRelPath": "varendal_terrain_autotiles.png",
           "iid": "lvl-sunspire-dunes-terrain",
           "levelId": 5,
           "layerDefUid": 1,
@@ -289227,7 +289227,7 @@
           "__pxTotalOffsetX": 0,
           "__pxTotalOffsetY": 0,
           "__tilesetDefUid": 50,
-          "__tilesetRelPath": "eryndal_terrain_autotiles.png",
+          "__tilesetRelPath": "varendal_terrain_autotiles.png",
           "iid": "lvl-ironpeak-crags-terrain",
           "levelId": 6,
           "layerDefUid": 1,
@@ -321976,7 +321976,7 @@
           "__pxTotalOffsetX": 0,
           "__pxTotalOffsetY": 0,
           "__tilesetDefUid": 50,
-          "__tilesetRelPath": "eryndal_terrain_autotiles.png",
+          "__tilesetRelPath": "varendal_terrain_autotiles.png",
           "iid": "lvl-frosthold-pass-terrain",
           "levelId": 7,
           "layerDefUid": 1,
@@ -377501,7 +377501,7 @@
           "__pxTotalOffsetX": 0,
           "__pxTotalOffsetY": 0,
           "__tilesetDefUid": 50,
-          "__tilesetRelPath": "eryndal_terrain_autotiles.png",
+          "__tilesetRelPath": "varendal_terrain_autotiles.png",
           "iid": "lvl-frostveil-wilds-terrain",
           "levelId": 8,
           "layerDefUid": 1,
@@ -391625,8 +391625,8 @@
       "__neighbours": []
     },
     {
-      "identifier": "Eryndal_Underground",
-      "iid": "lvl-eryndal-underground",
+      "identifier": "Varendal_Underground",
+      "iid": "lvl-varendal-underground",
       "uid": 9,
       "worldX": 1056,
       "worldY": 3584,
@@ -391647,7 +391647,7 @@
         {
           "__identifier": "zoneName",
           "__type": "String",
-          "__value": "Eryndal Crypt & Cellars",
+          "__value": "Varendal Crypt & Cellars",
           "__tile": null,
           "defUid": 201,
           "realEditorValues": []
@@ -391689,7 +391689,7 @@
           "__pxTotalOffsetY": 0,
           "__tilesetDefUid": null,
           "__tilesetRelPath": null,
-          "iid": "lvl-eryndal-underground-entities",
+          "iid": "lvl-varendal-underground-entities",
           "levelId": 9,
           "layerDefUid": 2,
           "pxOffsetX": 0,
@@ -392674,8 +392674,8 @@
           "__pxTotalOffsetX": 0,
           "__pxTotalOffsetY": 0,
           "__tilesetDefUid": 50,
-          "__tilesetRelPath": "eryndal_terrain_autotiles.png",
-          "iid": "lvl-eryndal-underground-terrain",
+          "__tilesetRelPath": "varendal_terrain_autotiles.png",
+          "iid": "lvl-varendal-underground-terrain",
           "levelId": 9,
           "layerDefUid": 1,
           "pxOffsetX": 0,
@@ -394943,7 +394943,7 @@
           "__pxTotalOffsetX": 0,
           "__pxTotalOffsetY": 0,
           "__tilesetDefUid": 50,
-          "__tilesetRelPath": "eryndal_terrain_autotiles.png",
+          "__tilesetRelPath": "varendal_terrain_autotiles.png",
           "iid": "lvl-ironpeak-mine-terrain",
           "levelId": 10,
           "layerDefUid": 1,
@@ -400980,7 +400980,7 @@
           "__pxTotalOffsetX": 0,
           "__pxTotalOffsetY": 0,
           "__tilesetDefUid": 50,
-          "__tilesetRelPath": "eryndal_terrain_autotiles.png",
+          "__tilesetRelPath": "varendal_terrain_autotiles.png",
           "iid": "lvl-ironpeak-summit-terrain",
           "levelId": 11,
           "layerDefUid": 1,

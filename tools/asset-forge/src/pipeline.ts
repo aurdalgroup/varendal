@@ -52,7 +52,7 @@ export interface ForgeOptions {
   directionalMode?: DirectionalMode;
   /** Keep identical scale factor across all frames/directions so turning never shrinks/grows the sprite (default true for multi-frame) */
   uniformScale?: boolean;
-  /** Convert dominant chromatic color family into Eryndal GPU Dye Mask sentinels (#400040..#f800f8) */
+  /** Convert dominant chromatic color family into Varendal GPU Dye Mask sentinels (#400040..#f800f8) */
   generateDyeMask?: boolean;
   /** Extract high-luminance / glowing pixels into Pass 3 Emissive overlay PNG */
   extractEmissive?: boolean;
@@ -95,7 +95,7 @@ export interface ForgeResult {
   sheetRows: number;
   /** Canonical direction row labels if directionalMode != "none" */
   directions?: DirectionName[];
-  /** Optional GPU dye-mask version using Eryndal magenta sentinel ramp */
+  /** Optional GPU dye-mask version using Varendal magenta sentinel ramp */
   dyeMaskPng?: PNG;
   /** Optional Pass 3 emissive glow layer (only glowing pixels on transparent bg) */
   emissivePng?: PNG;
@@ -660,7 +660,7 @@ function addOutline(png: PNG, outlineHex: string): number {
 }
 
 /**
- * Auto-converts the sprite's dominant chromatic hue family into Eryndal's 4-tone GPU Dye Mask
+ * Auto-converts the sprite's dominant chromatic hue family into Varendal's 4-tone GPU Dye Mask
  * sentinel colors (#400040, #800080, #c000c0, #f800f8), preserving outlines, skin & neutral grays!
  */
 export function buildGpuDyeMask(src: PNG, outlineHex = "#141118"): PNG {
@@ -1339,7 +1339,7 @@ export function buildGridAtlasJson(params: {
     frames,
     ...(Object.keys(animations).length > 0 ? { animations } : {}),
     meta: {
-      app: "eryndal-asset-forge",
+      app: "varendal-asset-forge",
       version: "0.3.0",
       image: imageFileName,
       format: "RGBA8888",
@@ -1398,7 +1398,7 @@ export function packSpritesheetAtlas(
   const atlasJson = {
     frames,
     meta: {
-      app: "eryndal-asset-forge",
+      app: "varendal-asset-forge",
       version: "0.2.0",
       image: imageFileName,
       format: "RGBA8888",

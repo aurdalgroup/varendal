@@ -1,4 +1,4 @@
-import type { DirectionalMode, SpriteArchetypeId } from "@eryndal/asset-forge";
+import type { DirectionalMode, SpriteArchetypeId } from "@varendal/asset-forge";
 
 export interface SizeOption {
   label: string;
@@ -78,7 +78,7 @@ export const SPRITE_ARCHETYPES: SpriteArchetypeSpec[] = [
     howUsedInGame:
       "Socket-anchored onto the 32×32 hero at foot-center (16, 28). 3-panel turnaround (Front | Side | Back) auto-splits into zero-drift directional frames + optional GPU dye mask!",
     sizeOptions: [
-      { label: "32×32 (Helm / Chest / Cape)", width: 32, height: 32, note: "Fits Eryndal 32×32 chibi paperdoll" },
+      { label: "32×32 (Helm / Chest / Cape)", width: 32, height: 32, note: "Fits Varendal 32×32 chibi paperdoll" },
       { label: "22×22 (Main-Hand Weapon)", width: 22, height: 22, note: "Diagonal sword/axe/staff anchored at hilt" },
     ],
     defaultSizeIdx: 0,
@@ -348,7 +348,7 @@ export function compileNanoBananaPrompt(params: {
     chunkyDensityNote,
     "NO blurry gradients, NO anti-aliasing, NO drop shadows on the background, NO grid lines, NO labels, NO text, NO borders, NO watermarks.",
     useStyleAnchor
-      ? "Match the exact chunky pixel density, 3/4 top-down projection, outline weight, and warm fantasy color harmony of the attached Eryndal style anchor."
+      ? "Match the exact chunky pixel density, 3/4 top-down projection, outline weight, and warm fantasy color harmony of the attached Varendal style anchor."
       : "",
   ]
     .filter(Boolean)

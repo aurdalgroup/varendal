@@ -1,5 +1,5 @@
 import React from "react";
-import type { InteractPrompt } from "../game/EryndalEngine.js";
+import type { InteractPrompt } from "../game/VarendalEngine.js";
 
 interface ActionButtonsProps {
   weaponIconUrl: string;

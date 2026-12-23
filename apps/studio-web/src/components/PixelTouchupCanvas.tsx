@@ -127,10 +127,10 @@ export const PixelTouchupCanvas: React.FC<PixelTouchupCanvasProps> = ({
         />
       </div>
 
-      {/* Eryndal Locked 56-Color Master Palette Swatches */}
+      {/* Varendal Locked 56-Color Master Palette Swatches */}
       <div className="bg-slate-900/80 border border-slate-700/80 rounded-lg p-2">
         <div className="text-[11px] font-semibold text-slate-400 mb-1.5">
-          Eryndal Master 56 Palette (click to pick color)
+          Varendal Master 56 Palette (click to pick color)
         </div>
         <div className="grid grid-cols-14 gap-1">
           {paletteColors.map((hex) => (

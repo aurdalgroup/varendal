@@ -134,7 +134,7 @@ function main() {
       inputFiles = [args.inPath];
     }
   } else {
-    console.log(`Eryndal Asset Forge — Nano Banana -> Palette-Locked Pixel Sprites & PixiJS Atlas
+    console.log(`Varendal Asset Forge — Nano Banana -> Palette-Locked Pixel Sprites & PixiJS Atlas
 Usage:
   pnpm forge --demo
   pnpm forge --in <file-or-dir> --out <dir> [--size 32] [--chroma auto|#00ff00] [--no-outline] [--no-atlas]`);

@@ -1,4 +1,4 @@
-import type { XpLevelEntry, XpTableFile } from "@eryndal/content-schema";
+import type { XpLevelEntry, XpTableFile } from "@varendal/content-schema";
 import { MELEE_RANGE_TILES } from "./constants.js";
 
 /**
@@ -100,7 +100,7 @@ export function buildDefaultCoaXpTable(
       }
     }
   } else {
-    // Parametric Eryndal tuning mode (keeps Level 1 = 0, scales base step & doubling cadence)
+    // Parametric Varendal tuning mode (keeps Level 1 = 0, scales base step & doubling cadence)
     let running = 0;
     totals.push(0);
     for (let lvl = 2; lvl <= maxLevel; lvl++) {

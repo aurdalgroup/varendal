@@ -7,8 +7,8 @@ export interface SupabaseAuthSession {
   heroName?: string;
 }
 
-const SESSION_KEY = "eryndal_auth_session_v1";
-const HERO_NAME_KEY = "eryndal_hero_name_v1";
+const SESSION_KEY = "varendal_auth_session_v1";
+const HERO_NAME_KEY = "varendal_hero_name_v1";
 
 function getAuthConfig(): { url: string; publishableKey: string } | null {
   const url = String(import.meta.env.VITE_SUPABASE_URL ?? "")

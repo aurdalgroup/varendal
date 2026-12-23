@@ -1,11 +1,11 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
-import type { CosmeticSlot } from "@eryndal/content-schema";
+import type { CosmeticSlot } from "@varendal/content-schema";
 import {
   levelFromXp,
   levelProgressPercent,
   type CosmeticLoadout,
-} from "@eryndal/shared";
-import type { SelfPlayerState } from "@eryndal/protocol";
+} from "@varendal/shared";
+import type { SelfPlayerState } from "@varendal/protocol";
 import { getCoaUiKit, type CoaUiIconKey } from "../game/coaPixelUi.js";
 import type { ClientGameContent } from "../game/contentClient.js";
 import type { OpenModalKind } from "./BottomHudBar.js";
@@ -492,7 +492,7 @@ export const CharacterModal: React.FC<CharacterModalProps> = ({
                     ? "Crafting & Quests"
                     : activeTab === "boosts"
                     ? "Boosts & Daily Rewards"
-                    : "Eryndal Shard Shop"}
+                    : "Varendal Shard Shop"}
                 </div>
                 <p className="text-[18px] text-[#d6c9a8] max-w-sm leading-tight">
                   {activeTab === "pets"
@@ -718,7 +718,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
             </button>
             <button
               type="button"
-              onClick={() => onPlaceholderNotice("Eryndal Terms of Service (EULA) coming soon.")}
+              onClick={() => onPlaceholderNotice("Varendal Terms of Service (EULA) coming soon.")}
               className="text-[19px] text-white pixel-text hover:underline cursor-pointer text-center leading-none"
             >
               Terms of Service (EULA)

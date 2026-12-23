@@ -5,7 +5,7 @@ import type {
   TerrainEdgeStyle,
   WorldAssetDef,
   WorldAssetKind,
-} from "@eryndal/content-schema";
+} from "@varendal/content-schema";
 import {
   DEFAULT_TERRAIN_BLEND_RULES,
   renderAutoBorderedTile,
@@ -13,7 +13,7 @@ import {
   TileType,
   type TerrainBlendRule,
   type TileRgba,
-} from "@eryndal/shared";
+} from "@varendal/shared";
 import { SpriteGeneratorModal } from "../components/SpriteGeneratorModal.js";
 import { slugify, type SpriteLibraryEntry } from "../types.js";
 
@@ -32,7 +32,7 @@ interface WorldArtPageProps {
 }
 
 const BIOME_OPTIONS = [
-  { id: "overworld", label: "Overworld (Eryndal Glade)" },
+  { id: "overworld", label: "Overworld (Varendal Glade)" },
   { id: "cave", label: "Cave (Shadowglow Cavern)" },
   { id: "snow", label: "Snow (Northern Ridge)" },
   { id: "desert", label: "Desert" },
@@ -866,7 +866,7 @@ export const WorldArtPage: React.FC<WorldArtPageProps> = ({
       const out = await res.json();
       if (!res.ok) throw new Error(out.error || "LDtk rebuild failed");
       setLdtkNote(
-        `Synced eryndal_terrain_autotiles.png (${out.tilesetWidth}×${out.tilesetHeight}) & ${out.ruleCount} LDtk auto-border rules.`
+        `Synced varendal_terrain_autotiles.png (${out.tilesetWidth}×${out.tilesetHeight}) & ${out.ruleCount} LDtk auto-border rules.`
       );
     } catch (err) {
       setLdtkNote(err instanceof Error ? err.message : String(err));

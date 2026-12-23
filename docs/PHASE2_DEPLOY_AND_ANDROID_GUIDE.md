@@ -18,7 +18,7 @@ This guide documents the live 1-world-to-many-worlds architecture and zero-frict
 
 ### A. Run Phase 2 SQL Migration in Supabase
 Open Supabase SQL Editor (`hrrkqjxfjiqzbywvcows`) and run:
-- `supabase/migrations/20261223150000_eryndal_phase2_multiworld.sql`
+- `supabase/migrations/20261223150000_varendal_phase2_multiworld.sql`
 
 *(Adds `public.game_worlds`, `characters.floor`, public read RLS for the World Picker, and `content_reload_nonce`.)*
 

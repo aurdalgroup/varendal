@@ -1,4 +1,4 @@
-import type { MonsterDef, ResourceNodeDef } from "@eryndal/content-schema";
+import type { MonsterDef, ResourceNodeDef } from "@varendal/content-schema";
 import {
   ChatChannel,
   DEFAULT_LOADOUT,
@@ -22,7 +22,7 @@ import {
   xpForLevel,
   type CosmeticLoadout,
   type GridPoint,
-} from "@eryndal/shared";
+} from "@varendal/shared";
 import type {
   InventorySlotState,
   NetLootDrop,
@@ -31,8 +31,8 @@ import type {
   NetResourceNode,
   SelfPlayerState,
   WorldEvent,
-} from "@eryndal/protocol";
-import type { PersistedCharacterRecord } from "@eryndal/db";
+} from "@varendal/protocol";
+import type { PersistedCharacterRecord } from "@varendal/db";
 import type { LoadedGameContent } from "./contentLoader.js";
 
 export interface SimPlayer {
@@ -1555,7 +1555,7 @@ export class WorldSimulation {
     p.selfDirty = true;
     p.pendingPersonalEvents.push({
       kind: "toast",
-      text: `Defeated! Returned to Eryndal Glade (-${goldLost} gold).`,
+      text: `Defeated! Returned to Varendal Glade (-${goldLost} gold).`,
       tone: "warn",
     });
   }

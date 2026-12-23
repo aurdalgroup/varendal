@@ -1,7 +1,7 @@
 {
   "slug": "solstice_lantern",
   "archetypeId": "item_icon",
-  "prompt": "Limited seasonal keepsake celebrating the founding of Eryndal.",
+  "prompt": "Limited seasonal keepsake celebrating the founding of Varendal.",
   "engineeredPrompt": "",
   "width": 32,
   "height": 32,
@@ -10,7 +10,7 @@
   "sheetCols": 1,
   "sheetRows": 1,
   "directions": null,
-  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/item_icon/solstice_lantern/solstice_lantern.png",
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/item_icon/solstice_lantern/solstice_lantern.png",
   "tileGrid": null,
   "collisionGrid": null,
   "overheadSplitRow": null,

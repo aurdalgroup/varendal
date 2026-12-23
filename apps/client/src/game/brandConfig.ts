@@ -4,7 +4,7 @@
  * a custom domain requires changing ONE place (or setting VITE_* env vars).
  */
 export const BRAND_CONFIG = {
-  gameTitle: (import.meta.env.VITE_GAME_TITLE as string | undefined)?.trim() || "Eryndal",
+  gameTitle: (import.meta.env.VITE_GAME_TITLE as string | undefined)?.trim() || "Varendal",
   gameTagline:
     (import.meta.env.VITE_GAME_TAGLINE as string | undefined)?.trim() ||
     "2D Pixel-Art MMORPG",

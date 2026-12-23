@@ -1,15 +1,15 @@
-# Eryndal — Long-Term Game Design & Feature Expansion Plan
+# Varendal — Long-Term Game Design & Feature Expansion Plan
 
 > **Core Philosophy (Lucas & Founding Vision):**
 > *"If you copy the working core fundamentals from Curse of Aros, you have a rock-solid foundation. Layering these high-leverage retention, economic stability, and cosmetic monetization systems on top of a proven loop is pure gold."*
 
-This document captures Eryndal's **8 flagship differentiators** designed by Lucas to elevate retention, stabilize the player-driven economy (via durable gold/item sinks), and expand ethical non-P2W monetization beyond the Curse of Aros foundation.
+This document captures Varendal's **8 flagship differentiators** designed by Lucas to elevate retention, stabilize the player-driven economy (via durable gold/item sinks), and expand ethical non-P2W monetization beyond the Curse of Aros foundation.
 
 ---
 
 ## 1. Sailing — 3-Tier Ocean Depth Content Gating
 
-In *Curse of Aros*, Sailing sat as a permanent `"COMING SOON"` icon in the Skills grid. In **Eryndal**, Sailing is a first-class exploration, skilling, and **natural world progression / content-gating system** built around a **3-tier sea depth hierarchy**:
+In *Curse of Aros*, Sailing sat as a permanent `"COMING SOON"` icon in the Skills grid. In **Varendal**, Sailing is a first-class exploration, skilling, and **natural world progression / content-gating system** built around a **3-tier sea depth hierarchy**:
 
 | Tier | Ocean Depth Zone | Unlock / Gating Requirement | Content & Rewards |
 | :--- | :--- | :--- | :--- |
@@ -105,7 +105,7 @@ One of the highest-impact systems for **both loot excitement AND long-term econo
 
 ---
 
-## Phased Integration Into the Eryndal Roadmap
+## Phased Integration Into the Varendal Roadmap
 
 | Phase | Core Milestones | Lucas Pillars Introduced |
 | :--- | :--- | :--- |

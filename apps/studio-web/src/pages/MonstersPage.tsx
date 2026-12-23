@@ -6,8 +6,8 @@ import type {
   MonsterDeathSplat,
   MonsterDef,
   MonsterWalkStyle,
-} from "@eryndal/content-schema";
-import type { DirectionName } from "@eryndal/asset-forge";
+} from "@varendal/content-schema";
+import type { DirectionName } from "@varendal/asset-forge";
 import { slugify, type SpriteLibraryEntry } from "../types.js";
 import { SpriteGeneratorModal } from "../components/SpriteGeneratorModal.js";
 

@@ -1,6 +1,6 @@
-# Eryndal World Design & Pixel-Art Style Guide
+# Varendal World Design & Pixel-Art Style Guide
 
-This living reference captures every visual, architectural, cartographic, and technical principle established while crafting Eryndal so every future biome, dungeon, island, and town expansion maintains a unified, high-craft *Curse of Aros*-inspired MMORPG look and feel.
+This living reference captures every visual, architectural, cartographic, and technical principle established while crafting Varendal so every future biome, dungeon, island, and town expansion maintains a unified, high-craft *Curse of Aros*-inspired MMORPG look and feel.
 
 ---
 
@@ -25,7 +25,7 @@ This living reference captures every visual, architectural, cartographic, and te
 - **Zero Baked Cast Shadows:** All ground shadows are synthesized dynamically at runtime by our 3D zenith shadow projector (`buildAutoGroundShadow` in `apps/client/src/game/pixelArtFactory.ts`) so lighting direction, pixelation, and World Map shadow rendering stay 100% consistent.
 - **Horizontal Foreshortening & Alignment Rule:** Never apply 90° dihedral rotation (`rotSteps`) to horizontally foreshortened ground sprites (`subtle_stones`, `dune_grass`, `lush_fern`, `dirt_sprouts`, `stone_rubble`) — horizontal mirror (`flipX`) only, or flat pebbles turn into awkward vertical pills. Never rotate or flip rectangular interior rugs (`woven_rug`, `rug_blue_nordic`) so carpets stay aligned with room walls.
 - **Full-Bleed 3×3 Ground Tiles (`48×48`):** Ground terrain PNGs must fill 100% edge-to-edge with zero outlines and low-frequency tonal variation so `tileVariantHash()` tiles them across `3×3` tile blocks without visible 16×16 grid repeats.
-- **Zero-Invisible-Obstacle Invariant:** Every `prop.kind` emitted in `content/world/eryndal.ldtk` MUST exist in `content/world/world-assets.json` with a live `spriteUrl` synced to Supabase Storage (`eryndal-sprites`) and `game_world_assets` (enforced by unit test in `apps/world-server/src/simulation.test.ts`).
+- **Zero-Invisible-Obstacle Invariant:** Every `prop.kind` emitted in `content/world/varendal.ldtk` MUST exist in `content/world/world-assets.json` with a live `spriteUrl` synced to Supabase Storage (`varendal-sprites`) and `game_world_assets` (enforced by unit test in `apps/world-server/src/simulation.test.ts`).
 
 ---
 
@@ -72,7 +72,7 @@ This living reference captures every visual, architectural, cartographic, and te
   - `LevelCanvas.addProp`, `addLight`, `addResource`, and `addPortal` MUST mark `solidOccupied` / `decorOccupied` on **both** raw and `+0.5`-shifted footprint tiles, add a **1-tile `decorOccupied` clearance skirt** around blocking props, and enforce exact `hasNearbyProp(x, y, 0.96)` distance checks for non-rug decals.
   - `scatterBiomeFoliageAndDetails()` MUST check `!lc.isDecorOccupied(x, y)` AND `!lc.hasNearbyProp(x, y, 1.35)` before spawning any tree, boulder, or companion sapling so wild trees/boulders NEVER spawn on top of `wheat_patch`es, garden beds, or shrines.
 - **Water-Only Boats & Pure-Water Clearance (Critical Gotcha!):**
-  - Never hardcode `harbor_rowboat` coordinates near noise-warped shorelines — organic coves shift and strand rowboats on `Sand` or `Snow`! Always place rowboats via `LevelCanvas.placeWaterBoat()` requiring a full **`5×3` pure `TileType.Water` pad** (2-tile horizontal clearance so wide `32px` hulls never kiss beach/snow tiles), and guard floating bob animations in `EryndalEngine.ts` (`bobbingProps`) with a runtime `world.getTile(...) === TileType.Water` check.
+  - Never hardcode `harbor_rowboat` coordinates near noise-warped shorelines — organic coves shift and strand rowboats on `Sand` or `Snow`! Always place rowboats via `LevelCanvas.placeWaterBoat()` requiring a full **`5×3` pure `TileType.Water` pad** (2-tile horizontal clearance so wide `32px` hulls never kiss beach/snow tiles), and guard floating bob animations in `VarendalEngine.ts` (`bobbingProps`) with a runtime `world.getTile(...) === TileType.Water` check.
 - **3-Tier Tree Scale & Twin Clustering:** Mix grand, medium, and sapling trees (e.g., `snow_pine_grand` + `snow_pine` + `snow_pine_sapling`, or `tall_pine` / `oak_tree` + `oak_sapling` + `berry_bush`). Tuck a young sapling or shrub diagonally beside ~28–34% of tall trees for authentic clustered woods while keeping `hasNearbySolid(x, y, 1)` clear so players never get trapped.
 - **Boosted Seam Flora:** Increase walk-over border detail (`lush_fern`, `leaf_sprigs`, `dirt_sprouts`, `stone_rubble`) along terrain-change tiles (`nearOtherTerrain`) so transitions look lush and hand-painted.
 - **Strict Prop-Terrain & Production-Tone Invariants:**
@@ -130,7 +130,7 @@ This living reference captures every visual, architectural, cartographic, and te
 
 ## 6. World Map Performance & Input UX
 
-### 60 FPS Real-Sprite World Map Architecture (`EryndalEngine.ts`, `App.tsx`, `Modals.tsx`)
+### 60 FPS Real-Sprite World Map Architecture (`VarendalEngine.ts`, `App.tsx`, `Modals.tsx`)
 - **Stabilize All Modal Callbacks (`useCallback` / `useMemo`):** `App.tsx` updates HUD state every `80ms` (`12.5 Hz`). Passing inline arrow functions (`renderWorldMap={(...) => ...}`) into `<WorldMapModal>` recreates the prop reference 12.5× per second and triggers a full map canvas re-render on every HUD tick! Always stabilize `renderWorldMap` / `isTileExplored` with `useCallback` and memoize marker filtering (`bankProps`, `workshopProps`, `arcaneProps`) with `useMemo`.
 - **Cache the Static Map Base Canvas (`worldMapBaseCache`):** Bake terrain + flat decals + Y-sorted real miniature sprites + cast shadows once per `${floor}:${pixelsPerTile}` key (evicting LRU entries past 6 zoom/floor caches; invalidated on asset hot-reload).
   - Fill surface ocean water with a **single GPU-tiled `ctx.createPattern(..., "repeat")` `fillRect`** instead of iterating tens of thousands of per-tile `drawImage` calls, drawing only rare `SwampWater` / non-surface water tiles individually.
@@ -141,8 +141,8 @@ This living reference captures every visual, architectural, cartographic, and te
 
 ## 7. Operational Checklist & Gotchas for World Expansions
 1. **Batch AI Image Generation:** Launch at most **3 concurrent `image-generator` subagents** at once to avoid transient `503` capacity errors. Always visually inspect both raw images AND forged PNGs via `read_file`.
-2. **Chunked GPU Ground Textures:** `EryndalEngine` automatically slices baked ground & shoreline canvases into `64×64`-tile (`1024×1024 px`) GPU chunks per floor and caches them per `floor`, so elongated continents (`> 256` tiles tall) and multi-floor dungeons never exceed `4096 px` WebGL2 texture limits.
+2. **Chunked GPU Ground Textures:** `VarendalEngine` automatically slices baked ground & shoreline canvases into `64×64`-tile (`1024×1024 px`) GPU chunks per floor and caches them per `floor`, so elongated continents (`> 256` tiles tall) and multi-floor dungeons never exceed `4096 px` WebGL2 texture limits.
 3. **Organic Coastline Anchors:** Never clamp `islandLandMargin` with hard rectangular boxes near shorelines (they create boxy square coast corners!). Always use smooth elliptical SDFs (`ellipseSdf`) when guaranteeing land beneath towns or quays.
 4. **Automated QA + 1:1 Close-Up Visual Inspection Before Shipping:** Run both full-continent satellite renders AND **1:1 (`16px/tile`) close-up crops** of towns, house interiors, harbors, and biome transitions — visually inspect via `read_file` to catch wall-poking tall furniture, shore-kissing boats, or empty quay stretches that coordinate checks miss. Keep automated invariants green in `apps/world-server/src/simulation.test.ts` (`0` boats on land, `0` non-aquatic props on water/walls, `0` overlapping props `d < 0.85`, `0` debug/WIP labels, `0` invisible obstacles, and 100% BFS interior reachability).
-5. **Supabase Project Separation:** Never touch the global `supabase_mcp` server; sync sprites & `game_world_assets` strictly through `@eryndal/db` using `.env`.
-6. **Rebuild Order:** `@eryndal/shared build` → `buildEryndalWorld.ts` → `pnpm -r build` → `pnpm -r typecheck` → `pnpm -r test` → Supabase upload → restart `world-server`.
+5. **Supabase Project Separation:** Never touch the global `supabase_mcp` server; sync sprites & `game_world_assets` strictly through `@varendal/db` using `.env`.
+6. **Rebuild Order:** `@varendal/shared build` → `buildVarendalWorld.ts` → `pnpm -r build` → `pnpm -r typecheck` → `pnpm -r test` → Supabase upload → restart `world-server`.

@@ -281,7 +281,7 @@ export const TitleOverlay: React.FC<TitleOverlayProps> = ({
                     type="email"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    placeholder="adventurer@eryndal.gg"
+                    placeholder="adventurer@varendal.com"
                     className="coa-well px-2 py-1 text-[13px] text-[#fff6db] focus:outline-none"
                   />
                 </label>

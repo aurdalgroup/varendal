@@ -12,7 +12,7 @@ import {
 } from "drizzle-orm/pg-core";
 
 // =============================================================================
-// 1. Game Configuration Tables (Managed via Eryndal Admin Panel)
+// 1. Game Configuration Tables (Managed via Varendal Admin Panel)
 // =============================================================================
 
 export const gameSettings = pgTable("game_settings", {

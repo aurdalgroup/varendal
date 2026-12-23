@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
-import type { DyePalette, ItemDef, ItemTopCategory } from "@eryndal/content-schema";
+import type { DyePalette, ItemDef, ItemTopCategory } from "@varendal/content-schema";
 import { ITEM_TOP_CATEGORIES, slugify, type SpriteLibraryEntry } from "../types.js";
 import { SpriteGeneratorModal } from "../components/SpriteGeneratorModal.js";
 

@@ -6,8 +6,8 @@
  * Brand / App ID can be updated in ONE place before generating the final Play Store `.aab`
  * via CAP_APP_ID and CAP_APP_NAME (or editing the defaults below).
  */
-const appId = process.env.CAP_APP_ID || "com.aurdalgroup.eryndal";
-const appName = process.env.CAP_APP_NAME || "Eryndal";
+const appId = process.env.CAP_APP_ID || "com.aurdalgroup.varendal";
+const appName = process.env.CAP_APP_NAME || "Varendal";
 
 const config = {
   appId,

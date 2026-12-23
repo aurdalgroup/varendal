@@ -1,4 +1,4 @@
-import type { LdtkEntityInstance, LdtkFieldInstance, LdtkProject } from "@eryndal/content-schema";
+import type { LdtkEntityInstance, LdtkFieldInstance, LdtkProject } from "@varendal/content-schema";
 import { isWalkableTileType, TILE_SIZE, TileType } from "./constants.js";
 
 export interface WorldZone {
@@ -505,7 +505,7 @@ export function compileLdtkWorld(project: LdtkProject): CompiledWorld {
 
   const defaultZone: WorldZone = surfaceFloor.zones[0] ?? {
     id: "overworld",
-    name: "Eryndal Glade",
+    name: "Varendal Glade",
     biome: "overworld",
     ambientColor: "#ffffff",
     floor: 0,

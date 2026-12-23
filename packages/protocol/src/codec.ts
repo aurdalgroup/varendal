@@ -1,4 +1,4 @@
-import type { ChatChannel, CosmeticLoadout, Direction, MonsterState, PlayerAction } from "@eryndal/shared";
+import type { ChatChannel, CosmeticLoadout, Direction, MonsterState, PlayerAction } from "@varendal/shared";
 import {
   Opcode,
   type ClientPacket,

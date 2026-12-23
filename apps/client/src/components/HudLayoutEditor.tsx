@@ -17,7 +17,7 @@ export const DEFAULT_HUD_LAYOUT: HudLayoutConfig = {
   actions: { dx: 0, dy: 0, scale: 1 },
 };
 
-const STORAGE_KEY = "eryndal_hud_layout_v1";
+const STORAGE_KEY = "varendal_hud_layout_v1";
 
 const WIDGET_META: Record<
   HudWidgetId,

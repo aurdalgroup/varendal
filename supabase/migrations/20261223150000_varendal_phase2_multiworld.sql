@@ -1,5 +1,5 @@
 -- =============================================================================
--- Eryndal Phase 2 Schema — Multi-World Directory, Coordinated Content Reloads
+-- Varendal Phase 2 Schema — Multi-World Directory, Coordinated Content Reloads
 -- & Multi-Floor Character Persistence
 -- Target Project: hrrkqjxfjiqzbywvcows (Supabase Postgres 17)
 -- =============================================================================

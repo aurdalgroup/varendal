@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
-import type { DyePalette, MonsterWalkStyle } from "@eryndal/content-schema";
-import type { DirectionName, SpriteArchetypeId } from "@eryndal/asset-forge";
+import type { DyePalette, MonsterWalkStyle } from "@varendal/content-schema";
+import type { DirectionName, SpriteArchetypeId } from "@varendal/asset-forge";
 
 interface LiveWorldPreviewProps {
   archetypeId: SpriteArchetypeId;
@@ -35,7 +35,7 @@ function hexToRgb(hex: string): [number, number, number] {
   return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
 }
 
-/** Draws a crisp pixelated rounded oval shadow with fading edge pixels matching in-game Eryndal shadows */
+/** Draws a crisp pixelated rounded oval shadow with fading edge pixels matching in-game Varendal shadows */
 function drawPixelShadowZoomed(
   ctx: CanvasRenderingContext2D,
   cx: number,
@@ -136,8 +136,8 @@ function computeMobPatrolState(
 }
 
 /**
- * Interactive In-World Eryndal Preview Canvas:
- * - Sunny Eryndal Glade vs Dark Shadowglow Cavern (with flickering torch + Pass 3 Emissive glow!)
+ * Interactive In-World Varendal Preview Canvas:
+ * - Sunny Varendal Glade vs Dark Shadowglow Cavern (with flickering torch + Pass 3 Emissive glow!)
  * - Context-aware showcase: Backpack + Floating Drop (items), Hero Paperdoll + 10 GPU Dyes (armor),
  *   4-Direction Patrol + 1:1 Hero Size Reference (mobs), 5x5 Seamless Floor (tiles), Walk-Behind Demo (structures)!
  */
@@ -217,7 +217,7 @@ export const LiveWorldPreview: React.FC<LiveWorldPreviewProps> = ({
         const t = (now - start) / 1000;
         ctx.imageSmoothingEnabled = false;
 
-        // 1. Background terrain (Eryndal Glade cobble/grass OR Shadowglow Cavern slate)
+        // 1. Background terrain (Varendal Glade cobble/grass OR Shadowglow Cavern slate)
         if (archetypeId === "ground_tile") {
           const tileZoom = frameWidth <= 16 ? 3 : 2;
           const drawW = frameWidth * tileZoom;
@@ -586,7 +586,7 @@ export const LiveWorldPreview: React.FC<LiveWorldPreviewProps> = ({
                 : "bg-slate-800 border-slate-700 text-slate-400 hover:text-slate-200"
             }`}
           >
-            ☀️ Eryndal Glade (Day)
+            ☀️ Varendal Glade (Day)
           </button>
           <button
             type="button"

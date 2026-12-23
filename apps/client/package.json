@@ -1,5 +1,5 @@
 {
-  "name": "@eryndal/client",
+  "name": "@varendal/client",
   "version": "0.2.0",
   "private": true,
   "type": "module",
@@ -13,9 +13,9 @@
     "mobile:android": "pnpm mobile:sync && npx --yes @capacitor/cli open android"
   },
   "dependencies": {
-    "@eryndal/content-schema": "workspace:*",
-    "@eryndal/protocol": "workspace:*",
-    "@eryndal/shared": "workspace:*",
+    "@varendal/content-schema": "workspace:*",
+    "@varendal/protocol": "workspace:*",
+    "@varendal/shared": "workspace:*",
     "pixi.js": "^8.9.1",
     "react": "^19.1.0",
     "react-dom": "^19.1.0"

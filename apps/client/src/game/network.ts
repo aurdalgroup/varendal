@@ -1,4 +1,4 @@
-import type { ChatChannel, CosmeticLoadout, Direction } from "@eryndal/shared";
+import type { ChatChannel, CosmeticLoadout, Direction } from "@varendal/shared";
 import {
   decodeServerPacket,
   encodeClientPacket,
@@ -7,7 +7,7 @@ import {
   type SelfPlayerState,
   type ServerPacket,
   type WorldEvent,
-} from "@eryndal/protocol";
+} from "@varendal/protocol";
 import { resolveServerWsUrl } from "./contentClient.js";
 
 export interface NetworkCallbacks {

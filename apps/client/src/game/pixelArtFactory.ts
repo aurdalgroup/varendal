@@ -1,5 +1,5 @@
 import { Texture } from "pixi.js";
-import { Direction, TileType } from "@eryndal/shared";
+import { Direction, TileType } from "@varendal/shared";
 
 const OUTLINE = "#141118";
 

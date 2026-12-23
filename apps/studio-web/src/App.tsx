@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from "react";
-import type { ItemDef, MonsterDef, WorldAssetDef, XpTableFile } from "@eryndal/content-schema";
+import type { ItemDef, MonsterDef, WorldAssetDef, XpTableFile } from "@varendal/content-schema";
 import { NANO_BANANA_MODELS, resolveAdminApiBase, type AdminBootstrapData } from "./types.js";
 import { ExperiencePage } from "./pages/ExperiencePage.js";
 import { MonstersPage } from "./pages/MonstersPage.js";
@@ -22,14 +22,14 @@ export const App: React.FC = () => {
   const [showSupabaseModal, setShowSupabaseModal] = useState(false);
   const [showSettingsModal, setShowSettingsModal] = useState(false);
 
-  const [apiKey, setApiKey] = useState(() => localStorage.getItem("eryndal_gemini_key") ?? "");
+  const [apiKey, setApiKey] = useState(() => localStorage.getItem("varendal_gemini_key") ?? "");
   const [model, setModel] = useState(
-    () => localStorage.getItem("eryndal_nb_model") ?? "gemini-nano-banana-3"
+    () => localStorage.getItem("varendal_nb_model") ?? "gemini-nano-banana-3"
   );
 
   const handleChangeModel = useCallback((nextModel: string) => {
     setModel(nextModel);
-    localStorage.setItem("eryndal_nb_model", nextModel);
+    localStorage.setItem("varendal_nb_model", nextModel);
   }, []);
 
   const notify = useCallback((msg: string) => {
@@ -169,7 +169,7 @@ export const App: React.FC = () => {
           {/* Brand */}
           <div className="px-2 pt-1 flex items-center justify-between">
             <div>
-              <div className="text-sm font-semibold tracking-tight text-[#18181B]">Eryndal</div>
+              <div className="text-sm font-semibold tracking-tight text-[#18181B]">Varendal</div>
               <div className="text-[11px] text-[#71717A]">Game Config Admin</div>
             </div>
             <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-[#E6E3DC] text-[#52525B]">
@@ -306,7 +306,7 @@ export const App: React.FC = () => {
               <span className="w-2 h-2 rounded-full bg-amber-400" />
               <span>
                 Connected to Supabase (<code className="font-mono">{sb.projectId}</code>) &amp;{" "}
-                <code className="font-mono">eryndal-sprites</code> storage. Run the one-time SQL
+                <code className="font-mono">varendal-sprites</code> storage. Run the one-time SQL
                 migration to activate Postgres tables.
               </span>
             </div>
@@ -322,7 +322,7 @@ export const App: React.FC = () => {
 
         {loading || !data ? (
           <div className="max-w-5xl mx-auto py-20 text-center text-xs text-[#71717A]">
-            Loading Eryndal configuration...
+            Loading Varendal configuration...
           </div>
         ) : (
           <>
@@ -425,7 +425,7 @@ export const App: React.FC = () => {
                 value={apiKey}
                 onChange={(e) => {
                   setApiKey(e.target.value);
-                  localStorage.setItem("eryndal_gemini_key", e.target.value);
+                  localStorage.setItem("varendal_gemini_key", e.target.value);
                 }}
                 placeholder="AIzaSy..."
                 className="px-3 py-2 rounded-lg border border-[#DCD9D0] text-xs font-mono"

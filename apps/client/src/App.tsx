@@ -5,8 +5,8 @@ import {
   Direction,
   vectorToDirection,
   type CosmeticLoadout,
-} from "@eryndal/shared";
-import type { SelfPlayerState } from "@eryndal/protocol";
+} from "@varendal/shared";
+import type { SelfPlayerState } from "@varendal/protocol";
 import { ActionButtons } from "./components/ActionButtons.js";
 import { BottomHudBar, type OpenModalKind } from "./components/BottomHudBar.js";
 import { ChatModal, ChatPreviewOverlay, type ChatEntry } from "./components/ChatOverlay.js";
@@ -32,7 +32,7 @@ import {
   setActiveWorldServer,
   type ClientGameContent,
 } from "./game/contentClient.js";
-import { EryndalEngine, type HudFrameSync } from "./game/EryndalEngine.js";
+import { VarendalEngine, type HudFrameSync } from "./game/VarendalEngine.js";
 import { WorldNetworkClient } from "./game/network.js";
 import { checkAndApplyOtaUpdate, type OtaUpdateState } from "./game/otaUpdater.js";
 import {
@@ -98,7 +98,7 @@ export const App: React.FC = () => {
   // Ensure 2x-baked 9-slice CoA pixel UI CSS variables & icons are injected immediately on frame 0
   const coaUi = getCoaUiKit();
   const canvasHostRef = useRef<HTMLDivElement | null>(null);
-  const engineRef = useRef<EryndalEngine | null>(null);
+  const engineRef = useRef<VarendalEngine | null>(null);
   const netRef = useRef<WorldNetworkClient | null>(null);
 
   const [content, setContent] = useState<ClientGameContent | null>(null);
@@ -127,7 +127,7 @@ export const App: React.FC = () => {
 
   // Live HUD & Modal state
   const [hud, setHud] = useState<HudFrameSync>({
-    zoneName: "Eryndal Glade",
+    zoneName: "Varendal Glade",
     zoneBiome: "overworld",
     playerFloor: 0,
     playerHp: 420,
@@ -242,7 +242,7 @@ export const App: React.FC = () => {
   useEffect(() => {
     if (!content || !canvasHostRef.current) return;
 
-    const engine = new EryndalEngine(
+    const engine = new VarendalEngine(
       canvasHostRef.current,
       content,
       (sync) => setHud(sync),
@@ -597,13 +597,13 @@ export const App: React.FC = () => {
       {/* Loading / Error Banner */}
       {!content && !loadError && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#0b0e18] text-[#f5d061] text-sm pixel-text">
-          Loading Eryndal LDtk World & Content...
+          Loading Varendal LDtk World & Content...
         </div>
       )}
       {loadError && (
         <div className="fixed inset-0 z-50 flex flex-col items-center justify-center gap-3 bg-[#0b0e18] p-6 text-center">
           <div className="text-red-400 font-bold text-sm">
-            Could not connect to Eryndal World Server
+            Could not connect to Varendal World Server
           </div>
           <div className="text-xs text-slate-300 max-w-md">{loadError}</div>
           <div className="text-[11px] text-amber-300">

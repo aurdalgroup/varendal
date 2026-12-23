@@ -13,7 +13,7 @@ interface OtaManifest {
   notes?: string;
 }
 
-const APPLIED_OTA_VERSION_KEY = "eryndal_ota_version_v1";
+const APPLIED_OTA_VERSION_KEY = "varendal_ota_version_v1";
 
 /**
  * Self-hosted Capacitor OTA updater (zero SaaS fees!).

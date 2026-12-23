@@ -1,4 +1,4 @@
-import type { TerrainEdgeStyle } from "@eryndal/content-schema";
+import type { TerrainEdgeStyle } from "@varendal/content-schema";
 import { TILE_SIZE, TileType } from "./constants.js";
 
 /** Pure platform-agnostic RGBA pixel buffer (works identically in Browser Canvas & Node PNG) */
@@ -1747,7 +1747,7 @@ export function renderAutoBorderedTile(params: AutoBorderRenderParams): TileRgba
 
 /**
  * Renders one standalone 16x16 transparent OpenTibia / LDtk Auto-Layer border overlay piece
- * from a terrain's sample texture + edge style. Used to bake `eryndal_terrain_autotiles.png`!
+ * from a terrain's sample texture + edge style. Used to bake `varendal_terrain_autotiles.png`!
  */
 export function renderAutoBorderPiece(
   hiTile: TileRgba,

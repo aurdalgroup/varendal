@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import type { DyePalette } from "@eryndal/content-schema";
-import type { SpriteArchetypeId } from "@eryndal/asset-forge";
+import type { DyePalette } from "@varendal/content-schema";
+import type { SpriteArchetypeId } from "@varendal/asset-forge";
 import { getArchetypeSpec, getLayoutSpec, type MotionStyle } from "../archetypes.js";
 import { NANO_BANANA_MODELS, normalizeToPngDataUrl, type ForgedOutput } from "../types.js";
 import { PixelTouchupCanvas } from "./PixelTouchupCanvas.js";
@@ -284,7 +284,7 @@ export const SpriteGeneratorModal: React.FC<SpriteGeneratorModalProps> = ({
               Sprite — {entityName}
             </h3>
             <p className="text-xs text-[#71717A] mt-0.5">
-              Generate with AI, or paste / upload a sprite sheet to snap onto Eryndal's palette.
+              Generate with AI, or paste / upload a sprite sheet to snap onto Varendal's palette.
             </p>
           </div>
           <button

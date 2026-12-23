@@ -412,7 +412,7 @@
     ]
   },
   "meta": {
-    "app": "eryndal-asset-forge",
+    "app": "varendal-asset-forge",
     "version": "0.3.0",
     "image": "cave_bat.png",
     "format": "RGBA8888",

@@ -35,7 +35,7 @@
       "goldMax": 1,
       "spriteKey": "cave_bat",
       "spriteSize": 32,
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/mob_character/cave_bat/cave_bat.png",
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/mob_character/cave_bat/cave_bat.png",
       "isDummy": false,
       "dropTable": []
     },
@@ -73,7 +73,7 @@
       "goldMax": 10,
       "spriteKey": "glade_chicken",
       "spriteSize": 16,
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/mob_character/glade_chicken/glade_chicken.png",
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/mob_character/glade_chicken/glade_chicken.png",
       "isDummy": false,
       "dropTable": []
     },
@@ -111,7 +111,7 @@
       "goldMax": 3,
       "spriteKey": "moss_slime",
       "spriteSize": 16,
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/mob_character/moss_slime/moss_slime.png",
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/mob_character/moss_slime/moss_slime.png",
       "isDummy": false,
       "dropTable": []
     },
@@ -149,7 +149,7 @@
       "goldMax": 6,
       "spriteKey": "fishing_spider",
       "spriteSize": 20,
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/mob_character/fishing_spider/fishing_spider.png",
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/mob_character/fishing_spider/fishing_spider.png",
       "isDummy": false,
       "dropTable": []
     },
@@ -187,7 +187,7 @@
       "goldMax": 7,
       "spriteKey": "mushroom",
       "spriteSize": 16,
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/mob_character/mushroom/mushroom.png",
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/mob_character/mushroom/mushroom.png",
       "isDummy": false,
       "dropTable": []
     },
@@ -225,7 +225,7 @@
       "goldMax": 10,
       "spriteKey": "baby_seedling",
       "spriteSize": 16,
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/mob_character/baby_seedling/baby_seedling.png",
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/mob_character/baby_seedling/baby_seedling.png",
       "isDummy": false,
       "dropTable": []
     }

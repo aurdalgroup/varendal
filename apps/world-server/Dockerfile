@@ -15,7 +15,7 @@ COPY packages/db/package.json ./packages/db/
 COPY packages/shared/package.json ./packages/shared/
 COPY packages/protocol/package.json ./packages/protocol/
 COPY apps/world-server/package.json ./apps/world-server/
-RUN pnpm install --filter @eryndal/world-server... --no-frozen-lockfile
+RUN pnpm install --filter @varendal/world-server... --no-frozen-lockfile
 
 # 2. Lean runtime image (direct Node PID 1 so SIGTERM triggers graceful player drain immediately!)
 FROM base AS runner

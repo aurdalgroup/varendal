@@ -16,7 +16,7 @@
       "shadowStyle": "none",
       "locked": true,
       "prompt": "Seamless top-down 16-bit pixel art sunny meadow grass terrain texture (Curse of Aros style), bright airy lime-meadow green (#92c956) with calm low-contrast turf dappling (#85bd4a, #a2d663), tileable edge-to-edge",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_grass/tile_grass.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/ground_tile/tile_grass/tile_grass.png"
     },
     {
       "id": "tile_dirt_autumn",
@@ -33,7 +33,7 @@
       "shadowStyle": "none",
       "locked": true,
       "prompt": "Seamless top-down 16-bit pixel art smooth warm terracotta clay-earth dirt texture (Curse of Aros style), calm muted brown (#8c634d) with very soft low-contrast mottling, tileable edge-to-edge",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_dirt_autumn/tile_dirt_autumn.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/ground_tile/tile_dirt_autumn/tile_dirt_autumn.png"
     },
     {
       "id": "tile_cobble_path",
@@ -50,7 +50,7 @@
       "shadowStyle": "none",
       "locked": true,
       "prompt": "Seamless top-down 16-bit pixel art organic worn medieval stone-gravel village road texture (Curse of Aros style), rounded irregular warm-grey cobblestones and gravel pebbles (#949790), calm contrast, tileable edge-to-edge",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_cobble_path/tile_cobble_path.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/ground_tile/tile_cobble_path/tile_cobble_path.png"
     },
     {
       "id": "tile_snow",
@@ -67,7 +67,7 @@
       "shadowStyle": "none",
       "locked": true,
       "prompt": "Seamless top-down 16-bit pixel art luminous pure-white winter snow ground texture (Curse of Aros style) with sparse delicate ice-blue snow hollows",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_snow/tile_snow.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/ground_tile/tile_snow/tile_snow.png"
     },
     {
       "id": "tile_cave_floor",
@@ -84,7 +84,7 @@
       "shadowStyle": "none",
       "locked": true,
       "prompt": "Seamless top-down 16-bit pixel art dark dungeon cavern rock floor texture (Curse of Aros / Tibia cave style), deep slate-indigo stone slabs with fine cracks and tiny rocky pebbles, flat orthographic overhead view, tileable edge-to-edge",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_cave_floor/tile_cave_floor.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/ground_tile/tile_cave_floor/tile_cave_floor.png"
     },
     {
       "id": "tile_cave_rune_path",
@@ -101,7 +101,7 @@
       "shadowStyle": "none",
       "locked": true,
       "prompt": "Seamless top-down 16-bit pixel art ancient carved slate dungeon walkway tile with subtle inlaid cyan runic stone accents, flat orthographic overhead view",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_cave_rune_path/tile_cave_rune_path.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/ground_tile/tile_cave_rune_path/tile_cave_rune_path.png"
     },
     {
       "id": "tile_water",
@@ -118,7 +118,7 @@
       "shadowStyle": "none",
       "locked": true,
       "prompt": "Seamless top-down 16-bit pixel art luminous sky-turquoise RPG pond water tile (Curse of Aros style) with bright cyan-white circular pixel ripples",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_water/tile_water.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/ground_tile/tile_water/tile_water.png"
     },
     {
       "id": "tile_cliff_wall",
@@ -135,7 +135,7 @@
       "shadowStyle": "none",
       "locked": true,
       "prompt": "Top-down 3/4 pixel art rocky overworld cliff wall tile with earthy moss crest along the top and craggy brown-gray vertical rock face",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_cliff_wall/tile_cliff_wall.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/ground_tile/tile_cliff_wall/tile_cliff_wall.png"
     },
     {
       "id": "tile_cave_wall",
@@ -152,7 +152,7 @@
       "shadowStyle": "none",
       "locked": true,
       "prompt": "Top-down 3/4 pixel art deep midnight-indigo cavern rock wall tile with crisp beveled upper rim and dark rugged cliff face",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_cave_wall/tile_cave_wall.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/ground_tile/tile_cave_wall/tile_cave_wall.png"
     },
     {
       "id": "tile_cave_archway",
@@ -169,7 +169,7 @@
       "shadowStyle": "none",
       "locked": true,
       "prompt": "Seamless top-down 16-bit pixel art worn ancient grey stone entrance threshold flagstones leading into a dungeon cave",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_cave_archway/tile_cave_archway.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/ground_tile/tile_cave_archway/tile_cave_archway.png"
     },
     {
       "id": "blacksmith_cottage",
@@ -187,7 +187,7 @@
       "locked": false,
       "overheadSplitRow": 2,
       "prompt": "Cozy medieval fantasy RPG blacksmith workshop cottage (Curse of Aros 3/4 straight orthographic top-down style, 4x4 tiles = 64x64px), warm timber-framed plaster walls, pitched blue-slate shingled roof, stone chimney, wooden door, warm glowing orange forge hearth & small anvil by the front, flat horizontal base aligned to square tile grid, crisp #141118 outline",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/blacksmith_cottage/blacksmith_cottage.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/blacksmith_cottage/blacksmith_cottage.png"
     },
     {
       "id": "pine_tree",
@@ -205,7 +205,7 @@
       "locked": false,
       "overheadSplitRow": 2,
       "prompt": "Chunky 16-bit 3/4 top-down fantasy RPG evergreen pine tree (Curse of Aros style), layered rich dark-to-bright green conifer boughs over a sturdy brown wooden trunk, crisp #141118 pixel outline, isolated on lime-green background",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/pine_tree/pine_tree.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/pine_tree/pine_tree.png"
     },
     {
       "id": "snow_pine",
@@ -223,7 +223,7 @@
       "locked": false,
       "overheadSplitRow": 2,
       "prompt": "Chunky 16-bit 3/4 top-down fantasy RPG snow-covered evergreen pine tree (Curse of Aros winter style), thick white and ice-blue snow caps resting on dark spruce boughs, crisp #141118 outline",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/snow_pine/snow_pine.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/snow_pine/snow_pine.png"
     },
     {
       "id": "oak_tree",
@@ -241,7 +241,7 @@
       "locked": false,
       "overheadSplitRow": 2,
       "prompt": "Chunky 16-bit 3/4 top-down fantasy RPG leafy woodland oak tree (Curse of Aros style), lush multi-clustered emerald-and-sunlit-lime canopy, warm textured brown trunk with flared roots, crisp #141118 outline",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/oak_tree/oak_tree.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/oak_tree/oak_tree.png"
     },
     {
       "id": "apple_tree",
@@ -259,7 +259,7 @@
       "locked": false,
       "overheadSplitRow": 2,
       "prompt": "Chunky 16-bit 3/4 top-down fantasy RPG round leafy apple tree with bright red pixel apples and warm flared-root trunk (Curse of Aros style), crisp #141118 outline",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/apple_tree/apple_tree.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/apple_tree/apple_tree.png"
     },
     {
       "id": "bank_chest",
@@ -276,7 +276,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Chunky 16-bit 3/4 top-down fantasy RPG iron-bound oak bank vault treasure chest with golden clasp lock, crisp #141118 outline",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/bank_chest/bank_chest.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/bank_chest/bank_chest.png"
     },
     {
       "id": "signpost",
@@ -293,7 +293,7 @@
       "shadowStyle": "flat",
       "locked": false,
       "prompt": "Chunky 16-bit 3/4 top-down medieval wooden roadside signpost with plank board, crisp #141118 outline",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/signpost/signpost.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/signpost/signpost.png"
     },
     {
       "id": "boulder",
@@ -310,7 +310,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Chunky 16-bit 3/4 top-down weathered grey fantasy RPG rock boulder with subtle moss flecks, crisp #141118 outline",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/boulder/boulder.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/boulder/boulder.png"
     },
     {
       "id": "cave_crystal_prop",
@@ -327,7 +327,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Chunky 16-bit 3/4 top-down glowing amethyst and cyan crystal cluster growing from cavern floor, crisp #141118 outline",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/cave_crystal_prop/cave_crystal_prop.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/cave_crystal_prop/cave_crystal_prop.png"
     },
     {
       "id": "copper_vein",
@@ -344,7 +344,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Chunky 16-bit 3/4 top-down RPG mining rock outcrop embedded with gleaming orange copper ore veins, crisp #141118 outline",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/copper_vein/copper_vein.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/copper_vein/copper_vein.png"
     },
     {
       "id": "iron_vein",
@@ -361,7 +361,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Chunky 16-bit 3/4 top-down RPG dark cavern rock outcrop embedded with gleaming silver iron ore veins, crisp #141118 outline",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/iron_vein/iron_vein.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/iron_vein/iron_vein.png"
     },
     {
       "id": "shadow_crystal_vein",
@@ -378,7 +378,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Chunky 16-bit 3/4 top-down RPG obsidian rock outcrop bursting with glowing cyan shadow crystals, crisp #141118 outline",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/shadow_crystal_vein/shadow_crystal_vein.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/shadow_crystal_vein/shadow_crystal_vein.png"
     },
     {
       "id": "wildflower",
@@ -395,7 +395,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Delicate 16-bit top-down Curse of Aros walk-over cluster of tiny white meadow daisies with golden yellow centers",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/wildflower/wildflower.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/wildflower/wildflower.png"
     },
     {
       "id": "grass_tuft",
@@ -412,7 +412,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Crisp 16-bit top-down Curse of Aros walk-over tuft of bright green meadow grass straw blades",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/grass_tuft/grass_tuft.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/grass_tuft/grass_tuft.png"
     },
     {
       "id": "pebble_cluster",
@@ -429,7 +429,7 @@
       "shadowStyle": "subtle",
       "locked": false,
       "prompt": "Small 16-bit top-down Curse of Aros walk-over pair of rounded grey path pebbles on dirt or grass",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/pebble_cluster/pebble_cluster.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/pebble_cluster/pebble_cluster.png"
     },
     {
       "id": "mushroom",
@@ -446,7 +446,7 @@
       "shadowStyle": "subtle",
       "locked": false,
       "prompt": "Cute 16-bit top-down Curse of Aros walk-over pair of spotted red-and-white woodland toadstool mushrooms",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/mushroom/mushroom.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/mushroom/mushroom.png"
     },
     {
       "id": "tan_mushroom",
@@ -463,7 +463,7 @@
       "shadowStyle": "subtle",
       "locked": false,
       "prompt": "Small 16-bit top-down Curse of Aros walk-over cluster of warm brown forest mushrooms on dirt",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/tan_mushroom/tan_mushroom.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/tan_mushroom/tan_mushroom.png"
     },
     {
       "id": "rose_bush",
@@ -480,7 +480,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Tall 16-bit 3/4 top-down Curse of Aros flowering crimson rose stalk with lush green leaves and 3 bright red blooms, crisp #141118 outline",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/rose_bush/rose_bush.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/rose_bush/rose_bush.png"
     },
     {
       "id": "sunflower",
@@ -497,7 +497,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Tall 16-bit 3/4 top-down Curse of Aros golden meadow sunflower with bright yellow petals and brown seeded center, crisp #141118 outline",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/sunflower/sunflower.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/sunflower/sunflower.png"
     },
     {
       "id": "glow_mushroom",
@@ -514,7 +514,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Luminous 16-bit top-down cyan glowing cavern mushroom pair for dark dungeons",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/glow_mushroom/glow_mushroom.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/glow_mushroom/glow_mushroom.png"
     },
     {
       "id": "light_lantern",
@@ -531,7 +531,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Chunky 16-bit 3/4 top-down medieval wooden town lantern post with wrought-iron frame and glowing warm golden flame inside, crisp #141118 outline",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/light_lantern/light_lantern.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/light_lantern/light_lantern.png"
     },
     {
       "id": "light_torch",
@@ -548,7 +548,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Chunky 16-bit 3/4 top-down dungeon iron torch sconce with bright flickering orange-gold fire, crisp #141118 outline",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/light_torch/light_torch.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/light_torch/light_torch.png"
     },
     {
       "id": "light_brazier",
@@ -565,7 +565,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Chunky 16-bit 3/4 top-down carved stone dungeon fire brazier bowl with blazing orange and yellow embers, crisp #141118 outline",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/light_brazier/light_brazier.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/light_brazier/light_brazier.png"
     },
     {
       "id": "tree_stump",
@@ -582,7 +582,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Chunky 16-bit 3/4 top-down freshly chopped woodland tree stump showing pale wood rings and flared roots, crisp #141118 outline",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/tree_stump/tree_stump.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/tree_stump/tree_stump.png"
     },
     {
       "id": "depleted_ore",
@@ -599,7 +599,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Chunky 16-bit 3/4 top-down mined-out low grey rock base left behind after harvesting an ore vein, crisp #141118 outline",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/depleted_ore/depleted_ore.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/depleted_ore/depleted_ore.png"
     },
     {
       "id": "tile_wasteland",
@@ -616,7 +616,7 @@
       "shadowStyle": "none",
       "locked": true,
       "prompt": "Seamless top-down 16-bit pixel art dry dusky umber-brown scorched wasteland earth with calm clay mottling and fine cracked-earth grain",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_wasteland/tile_wasteland.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/ground_tile/tile_wasteland/tile_wasteland.png"
     },
     {
       "id": "tile_sand",
@@ -633,7 +633,7 @@
       "shadowStyle": "none",
       "locked": true,
       "prompt": "Seamless top-down 16-bit pixel art warm sunlit golden-amber sand texture with gentle wind-ripple dappling",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_sand/tile_sand.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/ground_tile/tile_sand/tile_sand.png"
     },
     {
       "id": "tile_town_plaza",
@@ -650,7 +650,7 @@
       "shadowStyle": "none",
       "locked": true,
       "prompt": "Seamless top-down 16-bit pixel art worn medieval village plaza flagstones with rounded warm-taupe stones and tiny moss specks",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_town_plaza/tile_town_plaza.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/ground_tile/tile_town_plaza/tile_town_plaza.png"
     },
     {
       "id": "tile_wood_floor",
@@ -667,7 +667,7 @@
       "shadowStyle": "none",
       "locked": true,
       "prompt": "Seamless top-down 16-bit pixel art weathered warm oak horizontal boardwalk wooden floorboards with tiny nail dots",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_wood_floor/tile_wood_floor.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/ground_tile/tile_wood_floor/tile_wood_floor.png"
     },
     {
       "id": "subtle_stones",
@@ -684,7 +684,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Subtle low-contrast 16-bit top-down walk-over cluster of 3 smooth warm grey-taupe ground pebbles with soft muted edging",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/subtle_stones/subtle_stones.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/subtle_stones/subtle_stones.png"
     },
     {
       "id": "mud_hollow",
@@ -701,7 +701,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Organic round 16-bit top-down woodland mud depression / shallow dirt crater with concentric earth rings",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/mud_hollow/mud_hollow.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/mud_hollow/mud_hollow.png"
     },
     {
       "id": "notice_board",
@@ -718,7 +718,7 @@
       "shadowStyle": "flat",
       "locked": false,
       "prompt": "Rustic 16-bit 3/4 top-down wooden village bulletin notice board with pinned parchment quest flyers",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/notice_board/notice_board.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/notice_board/notice_board.png"
     },
     {
       "id": "birch_tree",
@@ -736,7 +736,7 @@
       "locked": false,
       "overheadSplitRow": 2,
       "prompt": "Slender 16-bit 3/4 top-down white-bark birch tree with charcoal bark dashes and fresh spring-green foliage",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/birch_tree/birch_tree.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/birch_tree/birch_tree.png"
     },
     {
       "id": "autumn_tree",
@@ -754,7 +754,7 @@
       "locked": false,
       "overheadSplitRow": 2,
       "prompt": "Vibrant 16-bit 3/4 top-down golden-amber and crimson-orange deciduous autumn maple tree",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/autumn_tree/autumn_tree.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/autumn_tree/autumn_tree.png"
     },
     {
       "id": "willow_tree",
@@ -772,7 +772,7 @@
       "locked": false,
       "overheadSplitRow": 2,
       "prompt": "Lush 16-bit 3/4 top-down lakeside weeping willow with cascading pale-green drooping vine foliage",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/willow_tree/willow_tree.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/willow_tree/willow_tree.png"
     },
     {
       "id": "dead_tree",
@@ -789,7 +789,7 @@
       "shadowStyle": "canopy",
       "locked": false,
       "prompt": "Gnarled 16-bit 3/4 top-down barren dark brown dead tree with crooked skeletal branches for Ashen Wasteland",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/dead_tree/dead_tree.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/dead_tree/dead_tree.png"
     },
     {
       "id": "berry_bush",
@@ -806,7 +806,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Tall conical 16-bit 3/4 top-down deep-emerald woodland hedge shrub speckled with bright violet-magenta berries",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/berry_bush/berry_bush.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/berry_bush/berry_bush.png"
     },
     {
       "id": "frostberry_bush",
@@ -823,11 +823,11 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Gnarled 16-bit 3/4 top-down dark winter shrub dotted with glowing sky-blue frost berries and white frost tips",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/frostberry_bush/frostberry_bush.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/frostberry_bush/frostberry_bush.png"
     },
     {
       "id": "well_shrine",
-      "name": "Eryndal Wishing Well",
+      "name": "Varendal Wishing Well",
       "kind": "structure",
       "ldtkPropKind": "well_shrine",
       "biome": "overworld",
@@ -840,7 +840,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Iconic 16-bit 3/4 top-down octagonal mossy stone village wishing well fountain with glowing emerald-turquoise water and carved runic arch",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/well_shrine/well_shrine.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/well_shrine/well_shrine.png"
     },
     {
       "id": "merchant_wagon",
@@ -858,7 +858,7 @@
       "locked": false,
       "overheadSplitRow": 2,
       "prompt": "Cozy 16-bit 3/4 top-down covered blue-shingled medieval wooden merchant trading wagon with golden scales crest and spoked wheels",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/merchant_wagon/merchant_wagon.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/merchant_wagon/merchant_wagon.png"
     },
     {
       "id": "wood_fence_h",
@@ -875,7 +875,7 @@
       "shadowStyle": "flat",
       "locked": false,
       "prompt": "Horizontal 16-bit 3/4 top-down medieval wooden 3-post farm fence with twin rails and iron nails",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/wood_fence_h/wood_fence_h.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/wood_fence_h/wood_fence_h.png"
     },
     {
       "id": "campfire",
@@ -892,7 +892,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Crackling 16-bit 3/4 top-down stone-ringed firewood campfire with glowing golden-orange pixel flames",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/campfire/campfire.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/campfire/campfire.png"
     },
     {
       "id": "winter_snowdrop",
@@ -909,7 +909,7 @@
       "shadowStyle": "subtle",
       "locked": false,
       "prompt": "Delicate tall 16-bit 3/4 top-down winter frostbell snowdrop flower plant with sage leaves and drooping white bells",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/winter_snowdrop/winter_snowdrop.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/winter_snowdrop/winter_snowdrop.png"
     },
     {
       "id": "crates_barrels",
@@ -926,7 +926,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Medieval 16-bit 3/4 top-down cluster of iron-banded oak wooden barrel and nailed supply crates",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/crates_barrels/crates_barrels.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/crates_barrels/crates_barrels.png"
     },
     {
       "id": "snow_boulder",
@@ -943,7 +943,7 @@
       "shadowStyle": "subtle",
       "locked": false,
       "prompt": "Subtle low-contrast 16-bit 3/4 top-down smooth rounded snow-capped winter highland rock",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/snow_boulder/snow_boulder.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/snow_boulder/snow_boulder.png"
     },
     {
       "id": "tile_wood_wall",
@@ -960,7 +960,7 @@
       "shadowStyle": "none",
       "locked": true,
       "prompt": "16-bit 3/4 top-down medieval open-wall wooden crafting workshop wall tile with top beam and vertical oak planks",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_wood_wall/tile_wood_wall.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/ground_tile/tile_wood_wall/tile_wood_wall.png"
     },
     {
       "id": "tile_stone_wall",
@@ -977,7 +977,7 @@
       "shadowStyle": "none",
       "locked": true,
       "prompt": "16-bit 3/4 top-down medieval open-wall carved grey stone masonry sanctum wall tile",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_stone_wall/tile_stone_wall.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/ground_tile/tile_stone_wall/tile_stone_wall.png"
     },
     {
       "id": "snow_footprints",
@@ -994,7 +994,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Subtle walk-over 16-bit top-down pale ice-blue indented snow boot footprints without black outlines",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/snow_footprints/snow_footprints.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/snow_footprints/snow_footprints.png"
     },
     {
       "id": "forge_anvil",
@@ -1011,7 +1011,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "16-bit 3/4 top-down interior blacksmith stone hearth furnace with glowing embers and iron anvil on oak stump",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/forge_anvil/forge_anvil.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/forge_anvil/forge_anvil.png"
     },
     {
       "id": "craft_workbench",
@@ -1028,7 +1028,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "16-bit 3/4 top-down interior oak crafting workbench with spools, leather, hammer, saw, and hanging tool rack",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/craft_workbench/craft_workbench.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/craft_workbench/craft_workbench.png"
     },
     {
       "id": "arcane_table",
@@ -1045,7 +1045,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "16-bit 3/4 top-down interior enchanting desk with open spellbook, crystals, and bubbling emerald cauldron",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/arcane_table/arcane_table.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/arcane_table/arcane_table.png"
     },
     {
       "id": "tall_pine",
@@ -1063,7 +1063,7 @@
       "locked": false,
       "overheadSplitRow": 3,
       "prompt": "Tall rugged 16-bit 3/4 top-down northern spruce pine tree with asymmetric jagged drooping boughs and rough bark trunk",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/tall_pine/tall_pine.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/tall_pine/tall_pine.png"
     },
     {
       "id": "flowering_bush",
@@ -1080,7 +1080,7 @@
       "shadowStyle": "canopy",
       "locked": false,
       "prompt": "Tall conical 16-bit 3/4 top-down dark-green woodland shrub dotted with bright magenta-pink blossoms",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/flowering_bush/flowering_bush.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/flowering_bush/flowering_bush.png"
     },
     {
       "id": "lemon_tree",
@@ -1098,7 +1098,7 @@
       "locked": false,
       "overheadSplitRow": 2,
       "prompt": "Lush 16-bit 3/4 top-down sun-dappled leafy orchard tree with bright golden citrus fruits and flared roots",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/lemon_tree/lemon_tree.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/lemon_tree/lemon_tree.png"
     },
     {
       "id": "fallen_leaves",
@@ -1115,7 +1115,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Subtle walk-over 16-bit top-down scatter of fallen autumn leaves and twigs without black outlines",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/fallen_leaves/fallen_leaves.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/fallen_leaves/fallen_leaves.png"
     },
     {
       "id": "clover_fern",
@@ -1132,7 +1132,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Walk-over 16-bit top-down leafy woodland clover, grass blades, and tiny curled fern sprig",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/clover_fern/clover_fern.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/clover_fern/clover_fern.png"
     },
     {
       "id": "snow_footprints_b",
@@ -1149,7 +1149,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Subtle walk-over 16-bit top-down curved arc of pale ice-blue snow boot tracks without black outlines",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/snow_footprints_b/snow_footprints_b.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/snow_footprints_b/snow_footprints_b.png"
     },
     {
       "id": "snow_footprints_c",
@@ -1166,7 +1166,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Subtle walk-over 16-bit top-down cluster of pale ice-blue snow tracks and wind dimples without black outlines",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/snow_footprints_c/snow_footprints_c.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/snow_footprints_c/snow_footprints_c.png"
     },
     {
       "id": "leaf_sprigs",
@@ -1183,7 +1183,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Subtle walk-over 16-bit top-down green woodland leaf sprigs and tiny amber petal without black outlines",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/leaf_sprigs/leaf_sprigs.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/leaf_sprigs/leaf_sprigs.png"
     },
     {
       "id": "subtle_stones_b",
@@ -1200,7 +1200,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Subtle walk-over 16-bit top-down low-contrast scattered slate pebbles and gravel flecks without black outlines",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/subtle_stones_b/subtle_stones_b.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/subtle_stones_b/subtle_stones_b.png"
     },
     {
       "id": "fallen_leaves_b",
@@ -1217,7 +1217,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Subtle walk-over 16-bit top-down golden-ochre fallen leaves, clover bits, and tiny twig without black outlines",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/fallen_leaves_b/fallen_leaves_b.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/fallen_leaves_b/fallen_leaves_b.png"
     },
     {
       "id": "snow_pine_grand",
@@ -1235,7 +1235,7 @@
       "locked": false,
       "overheadSplitRow": 2,
       "prompt": "Tall wide ancient 16-bit 3/4 top-down frosted evergreen pine tree with patchy white snow clumps on rugged dark-green boughs",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/snow_pine_grand/snow_pine_grand.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/snow_pine_grand/snow_pine_grand.png"
     },
     {
       "id": "snow_pine_sapling",
@@ -1252,7 +1252,7 @@
       "shadowStyle": "canopy",
       "locked": false,
       "prompt": "Small rugged 16-bit 3/4 top-down young frosted pine sapling dusted with uneven white snow needles",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/snow_pine_sapling/snow_pine_sapling.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/snow_pine_sapling/snow_pine_sapling.png"
     },
     {
       "id": "winter_notice_board",
@@ -1269,7 +1269,7 @@
       "shadowStyle": "flat",
       "locked": false,
       "prompt": "Rustic 16-bit 3/4 top-down wooden winter notice board topped with a thick snowdrift cap, hanging blue icicles, and pinned parchment quest notes",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/winter_notice_board/winter_notice_board.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/winter_notice_board/winter_notice_board.png"
     },
     {
       "id": "slate_boulder",
@@ -1286,7 +1286,7 @@
       "shadowStyle": "subtle",
       "locked": false,
       "prompt": "Compact smooth low dark-slate grey 16-bit 3/4 top-down roadside boulder stone (Curse of Aros style)",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/slate_boulder/slate_boulder.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/slate_boulder/slate_boulder.png"
     },
     {
       "id": "frost_mushroom",
@@ -1303,7 +1303,7 @@
       "shadowStyle": "subtle",
       "locked": false,
       "prompt": "Tiny pair of side-by-side bright cobalt-blue winter frost mushrooms dotted with white snow specks",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/frost_mushroom/frost_mushroom.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/frost_mushroom/frost_mushroom.png"
     },
     {
       "id": "dirt_sprouts",
@@ -1320,7 +1320,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Tiny fresh bright mint-emerald 4-leaf sprout sprigs growing flat on brown dirt trails (outlineless CoA style)",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/dirt_sprouts/dirt_sprouts.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/dirt_sprouts/dirt_sprouts.png"
     },
     {
       "id": "oak_sapling",
@@ -1337,7 +1337,7 @@
       "shadowStyle": "canopy",
       "locked": false,
       "prompt": "Compact young 16-bit 3/4 top-down deciduous oak sapling with vibrant layered green foliage and slender brown trunk",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/oak_sapling/oak_sapling.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/oak_sapling/oak_sapling.png"
     },
     {
       "id": "palm_tree",
@@ -1355,7 +1355,7 @@
       "locked": false,
       "overheadSplitRow": 2,
       "prompt": "Curving 16-bit 3/4 top-down coastal palm tree with ringed sandy-brown trunk and lush arching emerald-olive fronds",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/palm_tree/palm_tree.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/palm_tree/palm_tree.png"
     },
     {
       "id": "dune_grass",
@@ -1372,7 +1372,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Delicate outlineless golden-olive coastal sea-oat dune grass tuft growing on warm beach sand",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/dune_grass/dune_grass.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/dune_grass/dune_grass.png"
     },
     {
       "id": "dead_sapling",
@@ -1389,7 +1389,7 @@
       "shadowStyle": "canopy",
       "locked": false,
       "prompt": "Compact narrow gnarled leafless brown dead conifer sapling with jagged dry branches",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/dead_sapling/dead_sapling.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/dead_sapling/dead_sapling.png"
     },
     {
       "id": "lush_fern",
@@ -1406,7 +1406,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Feathery outlineless sunlit-lime and deep-emerald woodland fern cluster along meadow borders",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/lush_fern/lush_fern.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/lush_fern/lush_fern.png"
     },
     {
       "id": "sea_rock",
@@ -1423,7 +1423,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Weathered mossy ocean reef boulder jutting out of coastal sea water with pale turquoise surf foam",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/sea_rock/sea_rock.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/sea_rock/sea_rock.png"
     },
     {
       "id": "water_reeds",
@@ -1440,7 +1440,7 @@
       "shadowStyle": "subtle",
       "locked": false,
       "prompt": "Lush emerald lakeside reeds with twin brown cattail heads growing along pond and river banks",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/water_reeds/water_reeds.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/water_reeds/water_reeds.png"
     },
     {
       "id": "log_pile",
@@ -1457,7 +1457,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Stacked pyramid of six rustic chopped oak timber logs with warm cream cut rings and rough brown bark",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/log_pile/log_pile.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/log_pile/log_pile.png"
     },
     {
       "id": "hay_bale",
@@ -1474,7 +1474,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Compact golden tied straw hay bale bound with two brown twine ropes for farmsteads and merchant yards",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/hay_bale/hay_bale.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/hay_bale/hay_bale.png"
     },
     {
       "id": "driftwood_log",
@@ -1491,7 +1491,7 @@
       "shadowStyle": "subtle",
       "locked": false,
       "prompt": "Sun-bleached horizontal coastal driftwood log with tiny cream seashells resting on sandy beaches",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/driftwood_log/driftwood_log.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/driftwood_log/driftwood_log.png"
     },
     {
       "id": "ruined_pillar",
@@ -1508,7 +1508,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Weathered crumbling ancient stone fluted ruin pillar with cracked top, stepped pedestal, and dry moss",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/ruined_pillar/ruined_pillar.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/ruined_pillar/ruined_pillar.png"
     },
     {
       "id": "tile_highland_rock",
@@ -1525,7 +1525,7 @@
       "shadowStyle": "none",
       "locked": true,
       "prompt": "Seamless top-down 16-bit pixel art rugged highland granite bedrock and alpine slate gravel scree, tileable 3x3 edge-to-edge",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_highland_rock/tile_highland_rock.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/ground_tile/tile_highland_rock/tile_highland_rock.png"
     },
     {
       "id": "tile_mountain_moss",
@@ -1542,7 +1542,7 @@
       "shadowStyle": "none",
       "locked": true,
       "prompt": "Seamless top-down 16-bit pixel art muted sage-olive highland mountain moss and alpine heather turf with subtle grey pebbles",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_mountain_moss/tile_mountain_moss.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/ground_tile/tile_mountain_moss/tile_mountain_moss.png"
     },
     {
       "id": "crag_spire",
@@ -1559,7 +1559,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Rugged jagged dark-slate highland granite crag spire outcrop with faceted stone ledges and olive alpine moss",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/crag_spire/crag_spire.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/crag_spire/crag_spire.png"
     },
     {
       "id": "alpine_pine",
@@ -1576,7 +1576,7 @@
       "shadowStyle": "canopy",
       "locked": false,
       "prompt": "Windswept highland alpine mountain spruce pine with gnarled dark bark and layered bluish-emerald boughs",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/alpine_pine/alpine_pine.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/alpine_pine/alpine_pine.png"
     },
     {
       "id": "mountain_shrub",
@@ -1593,7 +1593,7 @@
       "shadowStyle": "canopy",
       "locked": false,
       "prompt": "Compact hardy highland alpine heather bush with olive-green foliage, dusty lavender blossoms, and base pebbles",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/mountain_shrub/mountain_shrub.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/mountain_shrub/mountain_shrub.png"
     },
     {
       "id": "rock_cairn",
@@ -1610,7 +1610,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Hand-stacked traveler mountain trail cairn of five balanced slate stones with a fleck of olive lichen",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/rock_cairn/rock_cairn.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/rock_cairn/rock_cairn.png"
     },
     {
       "id": "market_stall",
@@ -1627,7 +1627,7 @@
       "shadowStyle": "building",
       "locked": false,
       "prompt": "Medieval wooden town market stall with red-and-cream striped pitched awning, apple crates, and bread baskets",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/market_stall/market_stall.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/market_stall/market_stall.png"
     },
     {
       "id": "stone_fountain",
@@ -1644,7 +1644,7 @@
       "shadowStyle": "flush",
       "locked": false,
       "prompt": "Carved octagonal grey-stone medieval plaza fountain with tiered spout and sparkling turquoise water ripples",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/stone_fountain/stone_fountain.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/stone_fountain/stone_fountain.png"
     },
     {
       "id": "town_bench",
@@ -1661,7 +1661,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Medieval warm oak plank and dark wrought-iron front-facing town park bench",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/town_bench/town_bench.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/town_bench/town_bench.png"
     },
     {
       "id": "harbor_rowboat",
@@ -1678,7 +1678,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Weathered oak wooden fishing rowboat with twin seats, oars, coiled bow rope, and pale waterline ripples",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/harbor_rowboat/harbor_rowboat.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/harbor_rowboat/harbor_rowboat.png"
     },
     {
       "id": "flower_planter",
@@ -1695,7 +1695,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Rectangular stone-and-timber medieval town street flower planter box overflowing with colorful blossoms",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/flower_planter/flower_planter.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/flower_planter/flower_planter.png"
     },
     {
       "id": "stone_rubble",
@@ -1712,7 +1712,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Subtle low-profile outlineless scatter of flat weathered alpine slate chips and mountain scree",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/stone_rubble/stone_rubble.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/stone_rubble/stone_rubble.png"
     },
     {
       "id": "stone_gate_arch",
@@ -1729,7 +1729,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Fortified medieval stone city gateway arch with twin crenellated gatehouse towers, portcullis teeth, and crimson heraldic banners",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/stone_gate_arch/stone_gate_arch.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/stone_gate_arch/stone_gate_arch.png"
     },
     {
       "id": "watchtower_turret",
@@ -1746,7 +1746,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Sturdy round grey granite medieval city wall corner watchtower bastion with crenellated battlements and oak roof hatch",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/watchtower_turret/watchtower_turret.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/watchtower_turret/watchtower_turret.png"
     },
     {
       "id": "church_altar",
@@ -1763,7 +1763,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Carved pale sandstone monastery altar draped in crimson-and-gold cloth with twin lit golden triple-candelabras and gilded scripture",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/church_altar/church_altar.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/church_altar/church_altar.png"
     },
     {
       "id": "wooden_pew",
@@ -1780,7 +1780,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Symmetrical carved medieval dark oak church pew bench with Gothic paneled backrest and sculpted ends",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/wooden_pew/wooden_pew.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/wooden_pew/wooden_pew.png"
     },
     {
       "id": "tavern_bar",
@@ -1797,7 +1797,7 @@
       "shadowStyle": "building",
       "locked": false,
       "prompt": "Wide horizontal medieval oak tavern bar counter with brass-tapped ale keg, two frothy tankards, glowing lantern, and side wine cask",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/tavern_bar/tavern_bar.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/tavern_bar/tavern_bar.png"
     },
     {
       "id": "weapon_rack",
@@ -1814,7 +1814,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Medieval town guard barracks oak weapon rack displaying three steel longswords, a halberd, and twin blue-and-gold lion kite shields",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/weapon_rack/weapon_rack.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/weapon_rack/weapon_rack.png"
     },
     {
       "id": "harbor_crane",
@@ -1831,7 +1831,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Medieval wooden harbor dockside cargo crane with cobblestone swivel base, iron winch pulley, hemp rope, and suspended cargo crate",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/harbor_crane/harbor_crane.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/harbor_crane/harbor_crane.png"
     },
     {
       "id": "stairs_stone_down",
@@ -1848,7 +1848,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Carved grey granite stone stairwell rim framing 5 descending stone steps leading down into underground cellar or crypt",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/stairs_stone_down/stairs_stone_down.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/stairs_stone_down/stairs_stone_down.png"
     },
     {
       "id": "stairs_stone_up",
@@ -1865,7 +1865,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Sunlit ascending carved weathered granite stone staircase with low side walls and subtle moss climbing up to a higher layer",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/stairs_stone_up/stairs_stone_up.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/stairs_stone_up/stairs_stone_up.png"
     },
     {
       "id": "mine_ladder_down",
@@ -1882,7 +1882,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Weathered oak timber mine shaft opening with iron brackets, rough grey rock edges, and sturdy wooden ladder rungs descending down",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/mine_ladder_down/mine_ladder_down.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/mine_ladder_down/mine_ladder_down.png"
     },
     {
       "id": "abandoned_shed",
@@ -1899,7 +1899,7 @@
       "shadowStyle": "building",
       "locked": false,
       "prompt": "Atmospheric weathered abandoned medieval woodcutter shed with slumped mossy shingle roof, ajar door, boarded window, and rusted axe in stump",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/abandoned_shed/abandoned_shed.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/abandoned_shed/abandoned_shed.png"
     },
     {
       "id": "ancient_monolith",
@@ -1916,7 +1916,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Tall weathered granite standing stone obelisk on moss-covered stepped pedestal etched with glowing cyan-blue arcane runes",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/ancient_monolith/ancient_monolith.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/ancient_monolith/ancient_monolith.png"
     },
     {
       "id": "frozen_shipwreck",
@@ -1933,7 +1933,7 @@
       "shadowStyle": "building",
       "locked": false,
       "prompt": "Shattered frost-rimed medieval Viking dragon longship hull tilted in snow with icicles, snapped mast, tattered sail, and fallen oars",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/frozen_shipwreck/frozen_shipwreck.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/frozen_shipwreck/frozen_shipwreck.png"
     },
     {
       "id": "obsidian_shrine",
@@ -1950,7 +1950,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Jagged charcoal-black volcanic obsidian monolith shrine on stepped scorched stone base with glowing molten orange-red runes and ember basin",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/obsidian_shrine/obsidian_shrine.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/obsidian_shrine/obsidian_shrine.png"
     },
     {
       "id": "desert_obelisk",
@@ -1967,7 +1967,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Tall sun-weathered carved golden sandstone desert obelisk on stepped plinth etched with ancient sun hieroglyphs and gilded sun disc",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/desert_obelisk/desert_obelisk.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/desert_obelisk/desert_obelisk.png"
     },
     {
       "id": "ship_bow",
@@ -1984,7 +1984,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Modular medieval galleon sailing ship bow with dragon figurehead, bowsprit, and foremast",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/ship_bow/ship_bow.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/ship_bow/ship_bow.png"
     },
     {
       "id": "ship_mid_mast",
@@ -2001,7 +2001,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Modular medieval galleon sailing ship oak main deck with cannons, cargo crates, crow's nest, and rigging",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/ship_mid_mast/ship_mid_mast.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/ship_mid_mast/ship_mid_mast.png"
     },
     {
       "id": "ship_stern_cabin",
@@ -2018,7 +2018,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Modular medieval galleon sailing ship elevated captain's stern cabin with glowing windows, helm wheel, and pennant",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/ship_stern_cabin/ship_stern_cabin.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/ship_stern_cabin/ship_stern_cabin.png"
     },
     {
       "id": "tile_swamp_ground",
@@ -2035,7 +2035,7 @@
       "shadowStyle": "none",
       "locked": true,
       "prompt": "Seamless top-down 16-bit pixel art damp mossy peat bog ground texture for Murkwood Swamp",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_swamp_ground/tile_swamp_ground.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/ground_tile/tile_swamp_ground/tile_swamp_ground.png"
     },
     {
       "id": "tile_swamp_water",
@@ -2052,7 +2052,7 @@
       "shadowStyle": "none",
       "locked": true,
       "prompt": "Seamless top-down 16-bit pixel art poisonous dark-emerald swamp pond liquid with glowing chartreuse algae ripples and acid bubbles",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_swamp_water/tile_swamp_water.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/ground_tile/tile_swamp_water/tile_swamp_water.png"
     },
     {
       "id": "swamp_willow",
@@ -2069,7 +2069,7 @@
       "shadowStyle": "canopy",
       "locked": false,
       "prompt": "Gnarled weeping swamp willow tree with mossy roots and hanging Spanish moss",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/swamp_willow/swamp_willow.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/swamp_willow/swamp_willow.png"
     },
     {
       "id": "swamp_cypress",
@@ -2086,7 +2086,7 @@
       "shadowStyle": "canopy",
       "locked": false,
       "prompt": "Ancient buttressed swamp bald-cypress tree with dark mossy roots and trailing moss",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/swamp_cypress/swamp_cypress.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/swamp_cypress/swamp_cypress.png"
     },
     {
       "id": "giant_swamp_mushroom",
@@ -2103,7 +2103,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Giant glowing bioluminescent purple-and-neon-lime spotted swamp toadstool cluster",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/giant_swamp_mushroom/giant_swamp_mushroom.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/giant_swamp_mushroom/giant_swamp_mushroom.png"
     },
     {
       "id": "swamp_cattails",
@@ -2120,7 +2120,7 @@
       "shadowStyle": "subtle",
       "locked": false,
       "prompt": "Marsh cluster of tall brown cattails and dark emerald bog reeds",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/swamp_cattails/swamp_cattails.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/swamp_cattails/swamp_cattails.png"
     },
     {
       "id": "swamp_lilypads",
@@ -2137,7 +2137,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Floating emerald lily pad cluster topped with a blooming pink lotus flower",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/swamp_lilypads/swamp_lilypads.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/swamp_lilypads/swamp_lilypads.png"
     },
     {
       "id": "poison_bog_vent",
@@ -2154,7 +2154,7 @@
       "shadowStyle": "flush",
       "locked": false,
       "prompt": "Bubbling mossy sunken stone swamp cauldron filled with glowing toxic neon-lime acid",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/poison_bog_vent/poison_bog_vent.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/poison_bog_vent/poison_bog_vent.png"
     },
     {
       "id": "swamp_totem",
@@ -2171,7 +2171,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Ancient mossy carved wooden swamp totem idol wrapped in vines with glowing emerald eyes",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/swamp_totem/swamp_totem.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/swamp_totem/swamp_totem.png"
     },
     {
       "id": "swamp_glow_shrooms",
@@ -2188,7 +2188,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Compact cluster of small glowing bioluminescent neon-cyan and lime swamp toadstools",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/swamp_glow_shrooms/swamp_glow_shrooms.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/swamp_glow_shrooms/swamp_glow_shrooms.png"
     },
     {
       "id": "flower_garden_bed",
@@ -2205,7 +2205,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Medieval stone-bordered town flower garden bed bursting with tulips, daisies, marigolds, and lavender",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/flower_garden_bed/flower_garden_bed.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/flower_garden_bed/flower_garden_bed.png"
     },
     {
       "id": "herb_garden_box",
@@ -2222,7 +2222,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Raised wooden herb garden planter box with green herbs, berries, and tiny clay pots",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/herb_garden_box/herb_garden_box.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/herb_garden_box/herb_garden_box.png"
     },
     {
       "id": "wheat_patch",
@@ -2239,7 +2239,7 @@
       "shadowStyle": "subtle",
       "locked": false,
       "prompt": "Lush golden medieval farm wheat crop sheaf cluster",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/wheat_patch/wheat_patch.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/wheat_patch/wheat_patch.png"
     },
     {
       "id": "scarecrow",
@@ -2256,11 +2256,11 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Charming medieval farm scarecrow in straw hat and patched tunic on wooden cross-post",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/scarecrow/scarecrow.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/scarecrow/scarecrow.png"
     },
     {
       "id": "town_banner_post",
-      "name": "Royal Eryndal Banner Post",
+      "name": "Royal Varendal Banner Post",
       "kind": "structure",
       "ldtkPropKind": "town_banner_post",
       "biome": "overworld",
@@ -2273,7 +2273,7 @@
       "shadowStyle": "flat",
       "locked": false,
       "prompt": "Tall medieval timber heraldic banner pole flying a waving royal-blue and gold city pennant",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/town_banner_post/town_banner_post.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/town_banner_post/town_banner_post.png"
     },
     {
       "id": "bakery_oven",
@@ -2290,7 +2290,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Cozy medieval stone-and-brick village bakery bread oven with glowing fiery hearth and stacked firewood",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/bakery_oven/bakery_oven.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/bakery_oven/bakery_oven.png"
     },
     {
       "id": "bookshelf_desk",
@@ -2307,7 +2307,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Cozy medieval carved oak bookcase filled with leather books paired with candlelit writing desk",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/bookshelf_desk/bookshelf_desk.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/bookshelf_desk/bookshelf_desk.png"
     },
     {
       "id": "cozy_bed",
@@ -2324,7 +2324,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Rustic carved wooden medieval cottage bed with crimson-and-cream patchwork quilt and pillow",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/cozy_bed/cozy_bed.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/cozy_bed/cozy_bed.png"
     },
     {
       "id": "wooden_cart",
@@ -2341,11 +2341,11 @@
       "shadowStyle": "building",
       "locked": false,
       "prompt": "Two-wheeled wooden farm handcart overflowing with grain sacks, pumpkins, and cabbages",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/wooden_cart/wooden_cart.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/wooden_cart/wooden_cart.png"
     },
     {
       "id": "windmill_tower",
-      "name": "Eryndal Village Windmill",
+      "name": "Varendal Village Windmill",
       "kind": "structure",
       "ldtkPropKind": "windmill_tower",
       "biome": "overworld",
@@ -2358,7 +2358,7 @@
       "shadowStyle": "building",
       "locked": false,
       "prompt": "Charming medieval stone-and-timber village windmill tower with terracotta roof and lattice sails",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/windmill_tower/windmill_tower.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/windmill_tower/windmill_tower.png"
     },
     {
       "id": "meadow_wildflowers_lush",
@@ -2375,7 +2375,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Outlineless vibrant meadow wildflower clump with bluebells, buttercups, and pink daisies",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/meadow_wildflowers_lush/meadow_wildflowers_lush.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/meadow_wildflowers_lush/meadow_wildflowers_lush.png"
     },
     {
       "id": "ice_crystal_spire",
@@ -2392,7 +2392,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Jagged glowing translucent glacial blue-cyan ice crystal cluster on frosty stone base",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/ice_crystal_spire/ice_crystal_spire.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/ice_crystal_spire/ice_crystal_spire.png"
     },
     {
       "id": "frost_banner_post",
@@ -2409,7 +2409,7 @@
       "shadowStyle": "flat",
       "locked": false,
       "prompt": "Snow-dusted wrought-iron northern banner pole flying an icy-blue and silver pennant",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/frost_banner_post/frost_banner_post.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/frost_banner_post/frost_banner_post.png"
     },
     {
       "id": "fur_rack",
@@ -2426,7 +2426,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Rugged wooden northern trapper pelt drying rack draped with stitched animal furs and snow",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/fur_rack/fur_rack.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/fur_rack/fur_rack.png"
     },
     {
       "id": "frozen_well",
@@ -2443,7 +2443,7 @@
       "shadowStyle": "flush",
       "locked": false,
       "prompt": "Circular snow-capped northern stone well basin with frost-cyan water and hanging icicles",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/frozen_well/frozen_well.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/frozen_well/frozen_well.png"
     },
     {
       "id": "desert_cactus",
@@ -2460,7 +2460,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Ribbed green desert saguaro cactus with two curved arms and bright yellow blossoms",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/desert_cactus/desert_cactus.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/desert_cactus/desert_cactus.png"
     },
     {
       "id": "wasteland_bones",
@@ -2477,7 +2477,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Sun-bleached giant beast ribcage and weathered horned skull in scorched wasteland",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/wasteland_bones/wasteland_bones.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/wasteland_bones/wasteland_bones.png"
     },
     {
       "id": "woodworking_bench",
@@ -2494,7 +2494,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Medieval carpenter oak woodworking bench with vise, hand saw, mallet, wood plane, and wood shavings",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/woodworking_bench/woodworking_bench.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/woodworking_bench/woodworking_bench.png"
     },
     {
       "id": "tool_rack",
@@ -2511,7 +2511,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Rustic medieval craftsman wooden tool rack displaying tongs, hammer, axe, saw, and rope coil",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/tool_rack/tool_rack.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/tool_rack/tool_rack.png"
     },
     {
       "id": "dining_table_feast",
@@ -2528,7 +2528,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Cozy medieval oak dining table set with frothy ale tankards, goblet, crusty loaf of bread, and cheese",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/dining_table_feast/dining_table_feast.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/dining_table_feast/dining_table_feast.png"
     },
     {
       "id": "alchemist_shelf",
@@ -2545,7 +2545,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Medieval apothecary cabinet shelf crowded with glowing red, green, and blue potion vials, mortar and pestle, and dried herbs",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/alchemist_shelf/alchemist_shelf.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/alchemist_shelf/alchemist_shelf.png"
     },
     {
       "id": "hearth_fireplace",
@@ -2562,7 +2562,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Cozy medieval cobblestone cottage fireplace hearth with wooden mantle, burning logs, and hanging iron stew kettle",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/hearth_fireplace/hearth_fireplace.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/hearth_fireplace/hearth_fireplace.png"
     },
     {
       "id": "wooden_wardrobe",
@@ -2579,7 +2579,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Tall carved dark-oak medieval wardrobe cupboard with iron hinges, brass handles, and folded linens",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/wooden_wardrobe/wooden_wardrobe.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/wooden_wardrobe/wooden_wardrobe.png"
     },
     {
       "id": "woven_rug",
@@ -2596,7 +2596,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Flat top-down rectangular medieval crimson-and-gold woven floor tapestry rug with cream fringe tassels",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/woven_rug/woven_rug.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/woven_rug/woven_rug.png"
     },
     {
       "id": "rug_blue_nordic",
@@ -2613,7 +2613,7 @@
       "shadowStyle": "none",
       "locked": false,
       "prompt": "Flat top-down rectangular Nordic frost-blue and silver geometric woven wool floor rug with white fringe",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/rug_blue_nordic/rug_blue_nordic.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/rug_blue_nordic/rug_blue_nordic.png"
     },
     {
       "id": "ale_keg_stand",
@@ -2630,7 +2630,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Sturdy oak tavern barrel rack holding two brass-tapped ale kegs and stacked pewter cups",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/ale_keg_stand/ale_keg_stand.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/ale_keg_stand/ale_keg_stand.png"
     },
     {
       "id": "cottage_table_mugs",
@@ -2647,7 +2647,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Round rustic wooden cottage table with two frothy mugs, lit candle, and open ledger",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/cottage_table_mugs/cottage_table_mugs.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/cottage_table_mugs/cottage_table_mugs.png"
     },
     {
       "id": "sack_grain_pile",
@@ -2664,7 +2664,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Cozy pantry cluster of plump burlap flour sacks, wicker basket of apples and bread, and terracotta pitcher",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/sack_grain_pile/sack_grain_pile.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/sack_grain_pile/sack_grain_pile.png"
     },
     {
       "id": "armor_stand",
@@ -2681,7 +2681,7 @@
       "shadowStyle": "compact",
       "locked": false,
       "prompt": "Carved oak medieval armor stand displaying polished steel knight breastplate, horned helmet, and gauntlets",
-      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/armor_stand/armor_stand.png"
+      "spriteUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/large_structure/armor_stand/armor_stand.png"
     }
   ]
 }

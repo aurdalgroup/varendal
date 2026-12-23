@@ -93,7 +93,7 @@ export const SupabaseSetupModal: React.FC<SupabaseSetupModalProps> = ({
                     status.storageReady ? "bg-emerald-500" : "bg-amber-400"
                   }`}
                 />
-                {status.storageReady ? "eryndal-sprites" : "Missing bucket"}
+                {status.storageReady ? "varendal-sprites" : "Missing bucket"}
               </div>
             </div>
             <div className="rounded-lg border border-[#ECEAE4] bg-[#FAF9F6] p-3">
@@ -113,7 +113,7 @@ export const SupabaseSetupModal: React.FC<SupabaseSetupModalProps> = ({
             <div className="rounded-lg border border-emerald-200 bg-emerald-50/70 p-3.5 flex items-center justify-between gap-3">
               <div>
                 <div className="font-semibold text-emerald-900">
-                  Supabase Postgres is live and backing Eryndal
+                  Supabase Postgres is live and backing Varendal
                 </div>
                 <div className="text-emerald-800/80 mt-0.5 num">
                   {status.counts.xpLevels} XP levels · {status.counts.monsters} monsters ·{" "}
@@ -139,7 +139,7 @@ export const SupabaseSetupModal: React.FC<SupabaseSetupModalProps> = ({
                 One-time step: Create Phase 1 tables in Supabase
               </div>
               <p className="text-amber-900/85 leading-relaxed">
-                Your API connection and <code className="font-mono">eryndal-sprites</code> Storage
+                Your API connection and <code className="font-mono">varendal-sprites</code> Storage
                 bucket are ready. Run the migration SQL once in your Supabase SQL Editor, then click{" "}
                 <strong>Verify &amp; Seed</strong>. Until then, edits still save cleanly to local{" "}
                 <code className="font-mono">content/</code> files.
@@ -185,7 +185,7 @@ export const SupabaseSetupModal: React.FC<SupabaseSetupModalProps> = ({
 
           <div>
             <div className="text-[11px] font-medium text-[#71717A] mb-1.5">
-              supabase/migrations/20261221214000_eryndal_phase1_init.sql
+              supabase/migrations/20261221214000_varendal_phase1_init.sql
             </div>
             <pre className="p-3 rounded-lg bg-[#18181B] text-[#E4E4E7] font-mono text-[10px] leading-relaxed max-h-56 overflow-auto">
               {migrationSql}

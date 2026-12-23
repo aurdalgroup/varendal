@@ -1,7 +1,7 @@
 {
   "slug": "copper_ore",
   "archetypeId": "item_icon",
-  "prompt": "Raw copper chunk mined in Eryndal Glade.",
+  "prompt": "Raw copper chunk mined in Varendal Glade.",
   "engineeredPrompt": "",
   "width": 32,
   "height": 32,
@@ -10,7 +10,7 @@
   "sheetCols": 1,
   "sheetRows": 1,
   "directions": null,
-  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/item_icon/copper_ore/copper_ore.png",
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/item_icon/copper_ore/copper_ore.png",
   "tileGrid": null,
   "collisionGrid": null,
   "overheadSplitRow": null,

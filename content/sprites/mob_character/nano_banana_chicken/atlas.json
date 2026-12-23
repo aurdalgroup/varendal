@@ -212,7 +212,7 @@
     ]
   },
   "meta": {
-    "app": "eryndal-asset-forge",
+    "app": "varendal-asset-forge",
     "version": "0.3.0",
     "image": "nano_banana_chicken.png",
     "format": "RGBA8888",

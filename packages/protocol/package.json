@@ -1,5 +1,5 @@
 {
-  "name": "@eryndal/protocol",
+  "name": "@varendal/protocol",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -18,7 +18,7 @@
     "test": "tsx --test src/**/*.test.ts"
   },
   "dependencies": {
-    "@eryndal/shared": "workspace:*"
+    "@varendal/shared": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "^22.15.3",

@@ -27,14 +27,14 @@ import {
   type TerrainBlendRule,
   type TileRgba,
   type WorldLight,
-} from "@eryndal/shared";
+} from "@varendal/shared";
 import type {
   NetLootDrop,
   NetMonster,
   NetPlayer,
   NetResourceNode,
   WorldEvent,
-} from "@eryndal/protocol";
+} from "@varendal/protocol";
 import { resolveServerHttpBase, type ClientGameContent } from "./contentClient.js";
 import { buildPaperdollAtlas, PaperdollRig, type PaperdollAtlas } from "./paperdoll.js";
 import {
@@ -243,12 +243,12 @@ function rgbToHexNum(r: number, g: number, b: number): number {
 }
 
 /**
- * Eryndal PixiJS v8 Landscape-First 3-Pass Renderer:
+ * Varendal PixiJS v8 Landscape-First 3-Pass Renderer:
  *   Pass 1: Crisp 16x16 nearest-neighbor World + Y-sorted 32x32 Paperdolls/Mobs/Props + Overhead Arch
  *   Pass 2: Half-Res Lightmap RenderTexture (0.6s ambient zone lerp + flickering LDtk torches) x 'multiply'
  *   Pass 3: Emissive Overlay ('add' blend mode ABOVE darkness mask!) + Pooled floating combat text
  */
-export class EryndalEngine {
+export class VarendalEngine {
   private app: Application;
   private worldAtlas!: WorldAtlas;
   private paperdollAtlas!: PaperdollAtlas;
@@ -394,13 +394,13 @@ export class EryndalEngine {
     this.hideNames = hide;
   }
 
-  private static readonly EXPLORE_STORAGE_KEY = "eryndal_explored_chunks_v4";
+  private static readonly EXPLORE_STORAGE_KEY = "varendal_explored_chunks_v4";
   private static readonly EXPLORE_CHUNK_SIZE = 2;
 
   private initExploredMap(): void {
     this.exploredChunks.clear();
     try {
-      const saved = window.localStorage.getItem(EryndalEngine.EXPLORE_STORAGE_KEY);
+      const saved = window.localStorage.getItem(VarendalEngine.EXPLORE_STORAGE_KEY);
       if (saved) {
         const arr = JSON.parse(saved) as unknown;
         if (Array.isArray(arr)) {
@@ -424,7 +424,7 @@ export class EryndalEngine {
     persist = true,
     floor = this.currentFloor
   ): void {
-    const cs = EryndalEngine.EXPLORE_CHUNK_SIZE;
+    const cs = VarendalEngine.EXPLORE_CHUNK_SIZE;
     const cxCenter = Math.floor(tileX / cs);
     const cyCenter = Math.floor(tileY / cs);
     const keyNow = `${floor}:${cxCenter},${cyCenter},${radiusTiles}`;
@@ -454,7 +454,7 @@ export class EryndalEngine {
     this.exploredDirty = false;
     try {
       window.localStorage.setItem(
-        EryndalEngine.EXPLORE_STORAGE_KEY,
+        VarendalEngine.EXPLORE_STORAGE_KEY,
         JSON.stringify(Array.from(this.exploredChunks))
       );
     } catch {
@@ -463,7 +463,7 @@ export class EryndalEngine {
   }
 
   isWorldTileExplored(tx: number, ty: number, floor = this.currentFloor): boolean {
-    const cs = EryndalEngine.EXPLORE_CHUNK_SIZE;
+    const cs = VarendalEngine.EXPLORE_CHUNK_SIZE;
     return this.exploredChunks.has(`${floor}:${Math.floor(tx / cs)},${Math.floor(ty / cs)}`);
   }
 
@@ -716,7 +716,7 @@ export class EryndalEngine {
       fctx.fillRect(0, 0, fogCanvas.width, fogCanvas.height);
 
       fctx.globalCompositeOperation = "destination-out";
-      const cs = EryndalEngine.EXPLORE_CHUNK_SIZE;
+      const cs = VarendalEngine.EXPLORE_CHUNK_SIZE;
       const prefix = `${fl.floor}:`;
       for (const k of this.exploredChunks) {
         if (!k.startsWith(prefix)) continue;
@@ -1746,7 +1746,7 @@ export class EryndalEngine {
 
   /**
    * Loads forged ground tiles (16x16 or 48x48 3x3 seamless sheets) and multi-tile structures
-   * configured in Eryndal Admin (`worldAssets`), re-baking the seamless ground texture and
+   * configured in Varendal Admin (`worldAssets`), re-baking the seamless ground texture and
    * hot-swapping matching LDtk prop sprites in place!
    */
   private async loadForgedWorldAssets(rebuildExisting = true): Promise<void> {
@@ -2230,7 +2230,7 @@ export class EryndalEngine {
     heightTiles: number,
     skipEmpty: boolean
   ): Array<{ tex: Texture; xPx: number; yPx: number }> {
-    const chunkTiles = EryndalEngine.GROUND_CHUNK_TILES;
+    const chunkTiles = VarendalEngine.GROUND_CHUNK_TILES;
     const chunks: Array<{ tex: Texture; xPx: number; yPx: number }> = [];
     const srcCtx = skipEmpty ? src.getContext("2d") : null;
 

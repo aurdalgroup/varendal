@@ -1,7 +1,7 @@
 {
   "slug": "starter_wooden_blade",
   "archetypeId": "item_icon",
-  "prompt": "Balanced ironwood training sword given to every new adventurer in Eryndal.",
+  "prompt": "Balanced ironwood training sword given to every new adventurer in Varendal.",
   "engineeredPrompt": "",
   "width": 32,
   "height": 32,
@@ -10,7 +10,7 @@
   "sheetCols": 1,
   "sheetRows": 1,
   "directions": null,
-  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/item_icon/starter_wooden_blade/starter_wooden_blade.png",
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/varendal-sprites/item_icon/starter_wooden_blade/starter_wooden_blade.png",
   "tileGrid": null,
   "collisionGrid": null,
   "overheadSplitRow": null,

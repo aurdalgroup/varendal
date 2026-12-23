@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from "react";
-import type { XpTableFile } from "@eryndal/content-schema";
-import { buildDefaultCoaXpTable } from "@eryndal/shared";
+import type { XpTableFile } from "@varendal/content-schema";
+import { buildDefaultCoaXpTable } from "@varendal/shared";
 
 interface ExperiencePageProps {
   xpTable: XpTableFile;

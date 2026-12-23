@@ -1,17 +1,17 @@
 {
-  "name": "eryndal",
+  "name": "varendal",
   "private": true,
   "packageManager": "pnpm@12.18.0",
   "scripts": {
     "dev": "turbo run dev",
-    "dev:server": "pnpm --filter @eryndal/world-server dev",
-    "dev:client": "pnpm --filter @eryndal/client dev",
-    "dev:studio": "pnpm --filter @eryndal/studio-web dev",
-    "dev:studio-api": "pnpm --filter @eryndal/studio-web dev:api",
+    "dev:server": "pnpm --filter @varendal/world-server dev",
+    "dev:client": "pnpm --filter @varendal/client dev",
+    "dev:studio": "pnpm --filter @varendal/studio-web dev",
+    "dev:studio-api": "pnpm --filter @varendal/studio-web dev:api",
     "build": "turbo run build",
     "typecheck": "turbo run typecheck",
     "test": "turbo run test",
-    "forge": "pnpm --filter @eryndal/asset-forge start --"
+    "forge": "pnpm --filter @varendal/asset-forge start --"
   },
   "devDependencies": {
     "turbo": "^2.5.4",
