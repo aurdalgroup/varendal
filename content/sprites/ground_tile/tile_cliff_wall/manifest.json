@@ -1,0 +1,22 @@
+{
+  "slug": "tile_cliff_wall",
+  "archetypeId": "ground_tile",
+  "prompt": "Top-down 3/4 pixel art rocky overworld cliff wall tile with earthy moss crest along the top and craggy brown-gray vertical rock face",
+  "engineeredPrompt": "",
+  "width": 48,
+  "height": 48,
+  "frameWidth": 48,
+  "frameHeight": 48,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_cliff_wall/tile_cliff_wall.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "tile_cliff_wall.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:28:01.696Z"
+}

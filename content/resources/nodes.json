@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "nodes": [
+    {
+      "id": "copper_vein",
+      "name": "Copper Vein",
+      "skill": "mining",
+      "yieldItemId": "copper_ore",
+      "xpReward": 18,
+      "harvestTicks": 10,
+      "maxCharges": 5,
+      "respawnSec": 14,
+      "spriteKey": "ore_copper"
+    },
+    {
+      "id": "iron_vein",
+      "name": "Iron Vein",
+      "skill": "mining",
+      "yieldItemId": "iron_ore",
+      "xpReward": 36,
+      "harvestTicks": 12,
+      "maxCharges": 5,
+      "respawnSec": 18,
+      "spriteKey": "ore_iron"
+    },
+    {
+      "id": "shadow_crystal_vein",
+      "name": "Shadow Crystal",
+      "skill": "mining",
+      "yieldItemId": "shadow_crystal",
+      "xpReward": 68,
+      "harvestTicks": 14,
+      "maxCharges": 4,
+      "respawnSec": 22,
+      "spriteKey": "ore_crystal",
+      "emissiveHex": "#38d9ff"
+    },
+    {
+      "id": "oak_tree",
+      "name": "Oak Tree",
+      "skill": "woodcutting",
+      "yieldItemId": "oak_log",
+      "xpReward": 20,
+      "harvestTicks": 10,
+      "maxCharges": 5,
+      "respawnSec": 15,
+      "spriteKey": "tree_oak"
+    },
+    {
+      "id": "pine_tree",
+      "name": "Frost Pine",
+      "skill": "woodcutting",
+      "yieldItemId": "pine_log",
+      "xpReward": 34,
+      "harvestTicks": 12,
+      "maxCharges": 5,
+      "respawnSec": 18,
+      "spriteKey": "tree_pine"
+    }
+  ]
+}

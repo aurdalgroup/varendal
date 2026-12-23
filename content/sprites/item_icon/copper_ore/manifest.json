@@ -1,0 +1,22 @@
+{
+  "slug": "copper_ore",
+  "archetypeId": "item_icon",
+  "prompt": "Raw copper chunk mined in Eryndal Glade.",
+  "engineeredPrompt": "",
+  "width": 32,
+  "height": 32,
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/item_icon/copper_ore/copper_ore.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "copper_ore.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:28:50.871Z"
+}

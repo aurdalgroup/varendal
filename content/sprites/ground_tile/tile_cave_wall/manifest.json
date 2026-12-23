@@ -1,0 +1,22 @@
+{
+  "slug": "tile_cave_wall",
+  "archetypeId": "ground_tile",
+  "prompt": "Top-down 3/4 pixel art deep midnight-indigo cavern rock wall tile with crisp beveled upper rim and dark rugged cliff face",
+  "engineeredPrompt": "",
+  "width": 48,
+  "height": 48,
+  "frameWidth": 48,
+  "frameHeight": 48,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_cave_wall/tile_cave_wall.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "tile_cave_wall.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:28:02.676Z"
+}

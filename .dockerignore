@@ -1,0 +1,16 @@
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+.turbo
+node_modules
+**/node_modules
+**/dist
+**/*.log
+.DS_Store
+docs
+apps/client
+apps/studio-web
+tools
+supabase

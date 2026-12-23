@@ -1,0 +1,24 @@
+{
+  "slug": "snow_pine",
+  "archetypeId": "large_structure",
+  "prompt": "Chunky 16-bit 3/4 top-down fantasy RPG snow-covered evergreen pine tree (Curse of Aros winter style), thick white and ice-blue snow caps resting on dark spruce boughs, crisp #141118 outline",
+  "engineeredPrompt": "",
+  "width": 32,
+  "height": 48,
+  "frameWidth": 32,
+  "frameHeight": 48,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/snow_pine/snow_pine.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": 2,
+  "files": [
+    "snow_pine.png",
+    "snow_pine_base.png",
+    "snow_pine_overhead.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:09:55.763Z"
+}

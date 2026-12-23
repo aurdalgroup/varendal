@@ -1,0 +1,22 @@
+{
+  "slug": "mana_vial",
+  "archetypeId": "item_icon",
+  "prompt": "Chilled tonic restoring 110 Health.",
+  "engineeredPrompt": "",
+  "width": 32,
+  "height": 32,
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/item_icon/mana_vial/mana_vial.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "mana_vial.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:28:42.776Z"
+}

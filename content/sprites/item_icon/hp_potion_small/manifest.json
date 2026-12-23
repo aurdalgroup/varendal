@@ -1,0 +1,22 @@
+{
+  "slug": "hp_potion_small",
+  "archetypeId": "item_icon",
+  "prompt": "Restores 90 Health immediately.",
+  "engineeredPrompt": "",
+  "width": 32,
+  "height": 32,
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/item_icon/hp_potion_small/hp_potion_small.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "hp_potion_small.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:28:36.483Z"
+}

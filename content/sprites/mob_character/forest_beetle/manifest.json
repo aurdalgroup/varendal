@@ -1,0 +1,27 @@
+{
+  "slug": "forest_beetle",
+  "archetypeId": "mob_character",
+  "prompt": "Timber Beetle, chunky 3/4 top-down 2D pixel RPG creature matching Curse of Aros proportions",
+  "engineeredPrompt": "",
+  "width": 64,
+  "height": 128,
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "sheetCols": 2,
+  "sheetRows": 4,
+  "directions": [
+    "down",
+    "up",
+    "left",
+    "right"
+  ],
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/mob_character/forest_beetle/forest_beetle.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "forest_beetle.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-21T22:27:45.364Z"
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "pine_tree",
+  "archetypeId": "large_structure",
+  "prompt": "Chunky 16-bit 3/4 top-down fantasy RPG evergreen pine tree (Curse of Aros style), layered rich dark-to-bright green conifer boughs over a sturdy brown wooden trunk, crisp #141118 pixel outline, isolated on lime-green background",
+  "engineeredPrompt": "",
+  "width": 32,
+  "height": 48,
+  "frameWidth": 32,
+  "frameHeight": 48,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/pine_tree/pine_tree.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": 2,
+  "files": [
+    "pine_tree.png",
+    "pine_tree_base.png",
+    "pine_tree_overhead.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T08:51:02.351Z"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "sunflower",
+  "archetypeId": "large_structure",
+  "prompt": "Tall 16-bit 3/4 top-down Curse of Aros golden meadow sunflower with bright yellow petals and brown seeded center, crisp #141118 outline",
+  "engineeredPrompt": "",
+  "width": 16,
+  "height": 32,
+  "frameWidth": 16,
+  "frameHeight": 32,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/sunflower/sunflower.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "sunflower.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:28:26.193Z"
+}

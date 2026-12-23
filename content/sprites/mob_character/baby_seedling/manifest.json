@@ -1,0 +1,27 @@
+{
+  "slug": "baby_seedling",
+  "archetypeId": "mob_character",
+  "prompt": "Curse of Aros Level 10 Baby Seedling 4-dir sheet",
+  "engineeredPrompt": "",
+  "width": 32,
+  "height": 64,
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "sheetCols": 2,
+  "sheetRows": 4,
+  "directions": [
+    "down",
+    "up",
+    "left",
+    "right"
+  ],
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/mob_character/baby_seedling/baby_seedling.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "baby_seedling.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T11:34:41.389Z"
+}

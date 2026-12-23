@@ -1,0 +1,322 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #0b0e18;
+    font-family: "Jersey 10", "Silkscreen", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-variant-ligatures: none;
+    font-feature-settings: "liga" 0, "calt" 0;
+    -webkit-font-smoothing: none;
+    -moz-osx-font-smoothing: grayscale;
+    font-smooth: never;
+    -webkit-user-select: none;
+    user-select: none;
+    touch-action: none;
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+    padding-left: env(safe-area-inset-left, 0px);
+    padding-right: env(safe-area-inset-right, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  canvas,
+  img.pixel-img {
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* =============================================================================
+   Unified 3× Pixel-Locked Curse of Aros 9-Slice UI System
+   CRITICAL INVARIANT: border-width === border-image-slice (exact 1:1 ratio,
+   ZERO fractional scaling or anti-aliasing — every UI pixel is 3×3 screen px,
+   identical to the PixiJS game world sprites!)
+   ============================================================================= */
+
+.coa-panel {
+  border-style: solid;
+  border-width: 15px;
+  border-image-source: var(--coa-frame-modal);
+  border-image-slice: 15 fill;
+  border-image-repeat: stretch;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 9px 18px rgba(0, 0, 0, 0.72));
+}
+
+.coa-panel-inner {
+  border-style: solid;
+  border-width: 9px;
+  border-image-source: var(--coa-frame-modal-inner);
+  border-image-slice: 9 fill;
+  border-image-repeat: stretch;
+  image-rendering: pixelated;
+}
+
+.coa-trough {
+  border-style: solid;
+  border-width: 9px;
+  border-image-source: var(--coa-header-trough);
+  border-image-slice: 9 fill;
+  border-image-repeat: stretch;
+  image-rendering: pixelated;
+}
+
+.coa-header-pill {
+  border-style: solid;
+  border-width: 9px;
+  border-image-source: var(--coa-header-pill);
+  border-image-slice: 9 fill;
+  border-image-repeat: stretch;
+  image-rendering: pixelated;
+  color: #f7e6b2;
+  text-shadow: 0 3px 0 #14110d;
+}
+
+.coa-well {
+  border-style: solid;
+  border-width: 9px;
+  border-image-source: var(--coa-well);
+  border-image-slice: 9 fill;
+  border-image-repeat: stretch;
+  image-rendering: pixelated;
+}
+
+.coa-stat-card {
+  border-style: solid;
+  border-width: 6px;
+  border-image-source: var(--coa-stat-card);
+  border-image-slice: 6 fill;
+  border-image-repeat: stretch;
+  image-rendering: pixelated;
+}
+
+.coa-stat-pill {
+  border-style: solid;
+  border-width: 6px;
+  border-image-source: var(--coa-stat-pill);
+  border-image-slice: 6 fill;
+  border-image-repeat: stretch;
+  image-rendering: pixelated;
+}
+
+.coa-hud-bar {
+  border-style: solid;
+  border-width: 9px;
+  border-image-source: var(--coa-frame-hud);
+  border-image-slice: 9 fill;
+  border-image-repeat: stretch;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.65));
+}
+
+.coa-slot {
+  border-style: solid;
+  border-width: 9px;
+  border-image-source: var(--coa-slot-dark);
+  border-image-slice: 9 fill;
+  border-image-repeat: stretch;
+  image-rendering: pixelated;
+}
+
+.coa-slot-light {
+  border-style: solid;
+  border-width: 9px;
+  border-image-source: var(--coa-slot-light);
+  border-image-slice: 9 fill;
+  border-image-repeat: stretch;
+  image-rendering: pixelated;
+}
+
+.coa-slot-cyan {
+  border-style: solid;
+  border-width: 9px;
+  border-image-source: var(--coa-slot-cyan);
+  border-image-slice: 9 fill;
+  border-image-repeat: stretch;
+  image-rendering: pixelated;
+}
+
+.coa-setting-label {
+  border-style: solid;
+  border-width: 9px;
+  border-image-source: var(--coa-setting-label);
+  border-image-slice: 9 fill;
+  border-image-repeat: stretch;
+  image-rendering: pixelated;
+  color: #fff8e7;
+  text-shadow: 0 2px 0 rgba(13, 10, 8, 0.6);
+}
+
+.coa-setting-value {
+  border-style: solid;
+  border-width: 9px;
+  border-image-source: var(--coa-setting-value);
+  border-image-slice: 9 fill;
+  border-image-repeat: stretch;
+  image-rendering: pixelated;
+  color: #ffe44d;
+  text-shadow: 0 2px 0 rgba(13, 10, 8, 0.7);
+}
+
+.coa-btn-green {
+  border-style: solid;
+  border-width: 12px;
+  border-image-source: var(--coa-btn-green);
+  border-image-slice: 12 fill;
+  border-image-repeat: stretch;
+  image-rendering: pixelated;
+  color: #ffffff;
+  text-shadow: 2px 2px 0 #0d0a08;
+}
+
+.coa-btn-red {
+  border-style: solid;
+  border-width: 12px;
+  border-image-source: var(--coa-btn-red);
+  border-image-slice: 12 fill;
+  border-image-repeat: stretch;
+  image-rendering: pixelated;
+  color: #ffffff;
+  text-shadow: 2px 2px 0 rgba(13, 10, 8, 0.65);
+}
+
+.coa-btn-pink {
+  border-style: solid;
+  border-width: 12px;
+  border-image-source: var(--coa-btn-pink);
+  border-image-slice: 12 fill;
+  border-image-repeat: stretch;
+  image-rendering: pixelated;
+  color: #ffffff;
+  text-shadow: 2px 2px 0 #0d0a08;
+}
+
+.coa-btn-stone {
+  border-style: solid;
+  border-width: 9px;
+  border-image-source: var(--coa-btn-stone);
+  border-image-slice: 9 fill;
+  border-image-repeat: stretch;
+  image-rendering: pixelated;
+}
+
+.coa-action-btn {
+  border-style: solid;
+  border-width: 12px;
+  border-image-source: var(--coa-attack-btn);
+  border-image-slice: 12 fill;
+  border-image-repeat: stretch;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.72));
+}
+
+.coa-action-btn:active,
+.coa-action-btn[data-active="true"] {
+  transform: scale(0.95);
+  border-image-source: var(--coa-attack-btn-active);
+}
+
+.coa-tab-left {
+  border-style: solid;
+  border-width: 12px;
+  border-image-source: var(--coa-tab-left-idle);
+  border-image-slice: 12 fill;
+  border-image-repeat: stretch;
+  image-rendering: pixelated;
+}
+
+.coa-tab-left[data-active="true"] {
+  border-image-source: var(--coa-tab-left-active);
+}
+
+.coa-tab-right {
+  border-style: solid;
+  border-width: 12px;
+  border-image-source: var(--coa-tab-right-idle);
+  border-image-slice: 12 fill;
+  border-image-repeat: stretch;
+  image-rendering: pixelated;
+}
+
+.coa-tab-right[data-active="true"] {
+  border-image-source: var(--coa-tab-right-active);
+}
+
+/* Chunky 3× pixel HP bar matching Screenshot 3 */
+.coa-hp-track {
+  background: #1a1410;
+  border: 3px solid #0d0a08;
+  clip-path: polygon(
+    3px 0,
+    calc(100% - 3px) 0,
+    100% 3px,
+    100% calc(100% - 3px),
+    calc(100% - 3px) 100%,
+    3px 100%,
+    0 calc(100% - 3px),
+    0 3px
+  );
+}
+
+.coa-hp-fill {
+  background: #d9261c;
+  box-shadow:
+    inset 0 3px 0 #ff6b52,
+    inset 0 -3px 0 #8f140d;
+}
+
+.pixel-text {
+  font-weight: 400 !important;
+  letter-spacing: 0.03em;
+  text-shadow:
+    -2px 0 0 #0d0a08,
+    2px 0 0 #0d0a08,
+    0 -2px 0 #0d0a08,
+    0 2px 0 #0d0a08,
+    -2px -2px 0 #0d0a08,
+    2px -2px 0 #0d0a08,
+    -2px 2px 0 #0d0a08,
+    2px 2px 0 #0d0a08;
+}
+
+.pixel-img {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Chunky 3× dark pixel scrollbar inside CoA chat & settings wells */
+.coa-scroll::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+.coa-scroll::-webkit-scrollbar-track {
+  background: #332a1d;
+  border-left: 3px solid #0d0a08;
+}
+
+.coa-scroll::-webkit-scrollbar-thumb {
+  background: #8c7a56;
+  border: 3px solid #0d0a08;
+}
+
+/* Smooth CoA circling yellow arrows orbiting around the player head on the World Map */
+@keyframes coa-orbit-arrows {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+.coa-orbit-arrows {
+  animation: coa-orbit-arrows 7.4s linear infinite;
+}

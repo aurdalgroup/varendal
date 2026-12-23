@@ -1,0 +1,22 @@
+{
+  "slug": "tile_cave_rune_path",
+  "archetypeId": "ground_tile",
+  "prompt": "Seamless top-down 16-bit pixel art ancient carved slate dungeon walkway tile with subtle inlaid cyan runic stone accents, flat orthographic overhead view",
+  "engineeredPrompt": "",
+  "width": 16,
+  "height": 16,
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_cave_rune_path/tile_cave_rune_path.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "tile_cave_rune_path.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:28:27.792Z"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "pebble_cluster",
+  "archetypeId": "large_structure",
+  "prompt": "Small 16-bit top-down Curse of Aros walk-over pair of rounded grey path pebbles on dirt or grass",
+  "engineeredPrompt": "",
+  "width": 16,
+  "height": 16,
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/pebble_cluster/pebble_cluster.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "pebble_cluster.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:28:21.805Z"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "golem_core",
+  "archetypeId": "item_icon",
+  "prompt": "Pulsing arcane heart carved from a Cavern Golem.",
+  "engineeredPrompt": "",
+  "width": 32,
+  "height": 32,
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/item_icon/golem_core/golem_core.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "golem_core.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:28:59.926Z"
+}

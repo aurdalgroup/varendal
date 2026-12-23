@@ -1,0 +1,24 @@
+{
+  "slug": "oak_tree",
+  "archetypeId": "large_structure",
+  "prompt": "Chunky 16-bit 3/4 top-down fantasy RPG leafy woodland oak tree (Curse of Aros style), lush multi-clustered emerald-and-sunlit-lime canopy, warm textured brown trunk with flared roots, crisp #141118 outline",
+  "engineeredPrompt": "",
+  "width": 32,
+  "height": 48,
+  "frameWidth": 32,
+  "frameHeight": 48,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/oak_tree/oak_tree.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": 2,
+  "files": [
+    "oak_tree.png",
+    "oak_tree_base.png",
+    "oak_tree_overhead.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:09:52.124Z"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "pine_log",
+  "archetypeId": "item_icon",
+  "prompt": "Resinous cold-weather timber chopped along Snow Ridge.",
+  "engineeredPrompt": "",
+  "width": 32,
+  "height": 32,
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/item_icon/pine_log/pine_log.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "pine_log.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:28:54.657Z"
+}

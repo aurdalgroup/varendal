@@ -1,0 +1,23 @@
+{
+  "slug": "light_lantern",
+  "archetypeId": "large_structure",
+  "prompt": "Chunky 16-bit 3/4 top-down medieval wooden town lantern post with wrought-iron frame and glowing warm golden flame inside, crisp #141118 outline",
+  "engineeredPrompt": "",
+  "width": 16,
+  "height": 24,
+  "frameWidth": 16,
+  "frameHeight": 24,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/light_lantern/light_lantern.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "light_lantern.png",
+    "light_lantern_emissive.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:28:10.173Z"
+}

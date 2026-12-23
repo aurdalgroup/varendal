@@ -1,0 +1,27 @@
+{
+  "slug": "glade_chicken",
+  "archetypeId": "mob_character",
+  "prompt": "Tiny cute chunky cream-white CoA farm chicken with red comb, orange T-beak, warm tan shaded belly, stubby orange feet (4-direction 16x16 walk sheet)",
+  "engineeredPrompt": "",
+  "width": 32,
+  "height": 64,
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "sheetCols": 2,
+  "sheetRows": 4,
+  "directions": [
+    "down",
+    "up",
+    "left",
+    "right"
+  ],
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/mob_character/glade_chicken/glade_chicken.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "glade_chicken.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:28:32.757Z"
+}

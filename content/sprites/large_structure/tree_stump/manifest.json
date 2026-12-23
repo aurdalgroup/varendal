@@ -1,0 +1,22 @@
+{
+  "slug": "tree_stump",
+  "archetypeId": "large_structure",
+  "prompt": "Chunky 16-bit 3/4 top-down freshly chopped woodland tree stump showing pale wood rings and flared roots, crisp #141118 outline",
+  "engineeredPrompt": "",
+  "width": 24,
+  "height": 24,
+  "frameWidth": 24,
+  "frameHeight": 24,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/tree_stump/tree_stump.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "tree_stump.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:28:07.719Z"
+}

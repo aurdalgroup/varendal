@@ -1,0 +1,27 @@
+{
+  "slug": "cavern_golem",
+  "archetypeId": "mob_character",
+  "prompt": "Runestone Golem, chunky 3/4 top-down 2D pixel RPG creature matching Curse of Aros proportions",
+  "engineeredPrompt": "",
+  "width": 64,
+  "height": 128,
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "sheetCols": 2,
+  "sheetRows": 4,
+  "directions": [
+    "down",
+    "up",
+    "left",
+    "right"
+  ],
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/mob_character/cavern_golem/cavern_golem.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "cavern_golem.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-21T22:29:11.247Z"
+}

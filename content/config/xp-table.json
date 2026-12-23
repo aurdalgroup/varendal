@@ -1,0 +1,609 @@
+{
+  "version": 1,
+  "maxCombatLevel": 120,
+  "maxSkillLevel": 120,
+  "maxPetLevel": 110,
+  "petXpRatio": 0.2,
+  "levels": [
+    {
+      "level": 1,
+      "totalXp": 0,
+      "xpToNext": 46
+    },
+    {
+      "level": 2,
+      "totalXp": 46,
+      "xpToNext": 53
+    },
+    {
+      "level": 3,
+      "totalXp": 99,
+      "xpToNext": 60
+    },
+    {
+      "level": 4,
+      "totalXp": 159,
+      "xpToNext": 70
+    },
+    {
+      "level": 5,
+      "totalXp": 229,
+      "xpToNext": 80
+    },
+    {
+      "level": 6,
+      "totalXp": 309,
+      "xpToNext": 92
+    },
+    {
+      "level": 7,
+      "totalXp": 401,
+      "xpToNext": 106
+    },
+    {
+      "level": 8,
+      "totalXp": 507,
+      "xpToNext": 121
+    },
+    {
+      "level": 9,
+      "totalXp": 628,
+      "xpToNext": 140
+    },
+    {
+      "level": 10,
+      "totalXp": 768,
+      "xpToNext": 160
+    },
+    {
+      "level": 11,
+      "totalXp": 928,
+      "xpToNext": 184
+    },
+    {
+      "level": 12,
+      "totalXp": 1112,
+      "xpToNext": 212
+    },
+    {
+      "level": 13,
+      "totalXp": 1324,
+      "xpToNext": 243
+    },
+    {
+      "level": 14,
+      "totalXp": 1567,
+      "xpToNext": 280
+    },
+    {
+      "level": 15,
+      "totalXp": 1847,
+      "xpToNext": 321
+    },
+    {
+      "level": 16,
+      "totalXp": 2168,
+      "xpToNext": 369
+    },
+    {
+      "level": 17,
+      "totalXp": 2537,
+      "xpToNext": 424
+    },
+    {
+      "level": 18,
+      "totalXp": 2961,
+      "xpToNext": 487
+    },
+    {
+      "level": 19,
+      "totalXp": 3448,
+      "xpToNext": 560
+    },
+    {
+      "level": 20,
+      "totalXp": 4008,
+      "xpToNext": 643
+    },
+    {
+      "level": 21,
+      "totalXp": 4651,
+      "xpToNext": 738
+    },
+    {
+      "level": 22,
+      "totalXp": 5389,
+      "xpToNext": 848
+    },
+    {
+      "level": 23,
+      "totalXp": 6237,
+      "xpToNext": 975
+    },
+    {
+      "level": 24,
+      "totalXp": 7212,
+      "xpToNext": 1120
+    },
+    {
+      "level": 25,
+      "totalXp": 8332,
+      "xpToNext": 1286
+    },
+    {
+      "level": 26,
+      "totalXp": 9618,
+      "xpToNext": 1477
+    },
+    {
+      "level": 27,
+      "totalXp": 11095,
+      "xpToNext": 1697
+    },
+    {
+      "level": 28,
+      "totalXp": 12792,
+      "xpToNext": 1950
+    },
+    {
+      "level": 29,
+      "totalXp": 14742,
+      "xpToNext": 2240
+    },
+    {
+      "level": 30,
+      "totalXp": 16982,
+      "xpToNext": 2573
+    },
+    {
+      "level": 31,
+      "totalXp": 19555,
+      "xpToNext": 2955
+    },
+    {
+      "level": 32,
+      "totalXp": 22510,
+      "xpToNext": 3395
+    },
+    {
+      "level": 33,
+      "totalXp": 25905,
+      "xpToNext": 3900
+    },
+    {
+      "level": 34,
+      "totalXp": 29805,
+      "xpToNext": 4480
+    },
+    {
+      "level": 35,
+      "totalXp": 34285,
+      "xpToNext": 5146
+    },
+    {
+      "level": 36,
+      "totalXp": 39431,
+      "xpToNext": 5911
+    },
+    {
+      "level": 37,
+      "totalXp": 45342,
+      "xpToNext": 6790
+    },
+    {
+      "level": 38,
+      "totalXp": 52132,
+      "xpToNext": 7800
+    },
+    {
+      "level": 39,
+      "totalXp": 59932,
+      "xpToNext": 8960
+    },
+    {
+      "level": 40,
+      "totalXp": 68892,
+      "xpToNext": 10292
+    },
+    {
+      "level": 41,
+      "totalXp": 79184,
+      "xpToNext": 11822
+    },
+    {
+      "level": 42,
+      "totalXp": 91006,
+      "xpToNext": 13580
+    },
+    {
+      "level": 43,
+      "totalXp": 104586,
+      "xpToNext": 15600
+    },
+    {
+      "level": 44,
+      "totalXp": 120186,
+      "xpToNext": 17920
+    },
+    {
+      "level": 45,
+      "totalXp": 138106,
+      "xpToNext": 20584
+    },
+    {
+      "level": 46,
+      "totalXp": 158690,
+      "xpToNext": 23645
+    },
+    {
+      "level": 47,
+      "totalXp": 182335,
+      "xpToNext": 27161
+    },
+    {
+      "level": 48,
+      "totalXp": 209496,
+      "xpToNext": 31200
+    },
+    {
+      "level": 49,
+      "totalXp": 240696,
+      "xpToNext": 35840
+    },
+    {
+      "level": 50,
+      "totalXp": 276536,
+      "xpToNext": 41169
+    },
+    {
+      "level": 51,
+      "totalXp": 317705,
+      "xpToNext": 47291
+    },
+    {
+      "level": 52,
+      "totalXp": 364996,
+      "xpToNext": 54323
+    },
+    {
+      "level": 53,
+      "totalXp": 419319,
+      "xpToNext": 62401
+    },
+    {
+      "level": 54,
+      "totalXp": 481720,
+      "xpToNext": 71680
+    },
+    {
+      "level": 55,
+      "totalXp": 553400,
+      "xpToNext": 82338
+    },
+    {
+      "level": 56,
+      "totalXp": 635738,
+      "xpToNext": 94582
+    },
+    {
+      "level": 57,
+      "totalXp": 730320,
+      "xpToNext": 108646
+    },
+    {
+      "level": 58,
+      "totalXp": 838966,
+      "xpToNext": 124802
+    },
+    {
+      "level": 59,
+      "totalXp": 963768,
+      "xpToNext": 143360
+    },
+    {
+      "level": 60,
+      "totalXp": 1107128,
+      "xpToNext": 164677
+    },
+    {
+      "level": 61,
+      "totalXp": 1271805,
+      "xpToNext": 189164
+    },
+    {
+      "level": 62,
+      "totalXp": 1460969,
+      "xpToNext": 217293
+    },
+    {
+      "level": 63,
+      "totalXp": 1678262,
+      "xpToNext": 249604
+    },
+    {
+      "level": 64,
+      "totalXp": 1927866,
+      "xpToNext": 286720
+    },
+    {
+      "level": 65,
+      "totalXp": 2214586,
+      "xpToNext": 329354
+    },
+    {
+      "level": 66,
+      "totalXp": 2543940,
+      "xpToNext": 378329
+    },
+    {
+      "level": 67,
+      "totalXp": 2922269,
+      "xpToNext": 434586
+    },
+    {
+      "level": 68,
+      "totalXp": 3356855,
+      "xpToNext": 499208
+    },
+    {
+      "level": 69,
+      "totalXp": 3856063,
+      "xpToNext": 573439
+    },
+    {
+      "level": 70,
+      "totalXp": 4429502,
+      "xpToNext": 658709
+    },
+    {
+      "level": 71,
+      "totalXp": 5088211,
+      "xpToNext": 756658
+    },
+    {
+      "level": 72,
+      "totalXp": 5844869,
+      "xpToNext": 869172
+    },
+    {
+      "level": 73,
+      "totalXp": 6714041,
+      "xpToNext": 998416
+    },
+    {
+      "level": 74,
+      "totalXp": 7712457,
+      "xpToNext": 1146879
+    },
+    {
+      "level": 75,
+      "totalXp": 8859336,
+      "xpToNext": 1317418
+    },
+    {
+      "level": 76,
+      "totalXp": 10176754,
+      "xpToNext": 1513316
+    },
+    {
+      "level": 77,
+      "totalXp": 11690070,
+      "xpToNext": 1738343
+    },
+    {
+      "level": 78,
+      "totalXp": 13428413,
+      "xpToNext": 1996832
+    },
+    {
+      "level": 79,
+      "totalXp": 15425245,
+      "xpToNext": 2293758
+    },
+    {
+      "level": 80,
+      "totalXp": 17719003,
+      "xpToNext": 2634836
+    },
+    {
+      "level": 81,
+      "totalXp": 20353839,
+      "xpToNext": 3026631
+    },
+    {
+      "level": 82,
+      "totalXp": 23380470,
+      "xpToNext": 3476686
+    },
+    {
+      "level": 83,
+      "totalXp": 26857156,
+      "xpToNext": 3993664
+    },
+    {
+      "level": 84,
+      "totalXp": 30850820,
+      "xpToNext": 4587515
+    },
+    {
+      "level": 85,
+      "totalXp": 35438335,
+      "xpToNext": 5269671
+    },
+    {
+      "level": 86,
+      "totalXp": 40708006,
+      "xpToNext": 6053263
+    },
+    {
+      "level": 87,
+      "totalXp": 46761269,
+      "xpToNext": 6953373
+    },
+    {
+      "level": 88,
+      "totalXp": 53714642,
+      "xpToNext": 7987328
+    },
+    {
+      "level": 89,
+      "totalXp": 61701970,
+      "xpToNext": 9175031
+    },
+    {
+      "level": 90,
+      "totalXp": 70877001,
+      "xpToNext": 10539342
+    },
+    {
+      "level": 91,
+      "totalXp": 81416343,
+      "xpToNext": 12106525
+    },
+    {
+      "level": 92,
+      "totalXp": 93522868,
+      "xpToNext": 13906746
+    },
+    {
+      "level": 93,
+      "totalXp": 107429614,
+      "xpToNext": 15974656
+    },
+    {
+      "level": 94,
+      "totalXp": 123404270,
+      "xpToNext": 18350061
+    },
+    {
+      "level": 95,
+      "totalXp": 141754331,
+      "xpToNext": 21078685
+    },
+    {
+      "level": 96,
+      "totalXp": 162833016,
+      "xpToNext": 24213051
+    },
+    {
+      "level": 97,
+      "totalXp": 187046067,
+      "xpToNext": 27813492
+    },
+    {
+      "level": 98,
+      "totalXp": 214859559,
+      "xpToNext": 31949312
+    },
+    {
+      "level": 99,
+      "totalXp": 246808871,
+      "xpToNext": 36700122
+    },
+    {
+      "level": 100,
+      "totalXp": 283508993,
+      "xpToNext": 42157370
+    },
+    {
+      "level": 101,
+      "totalXp": 325666363,
+      "xpToNext": 48426101
+    },
+    {
+      "level": 102,
+      "totalXp": 374092464,
+      "xpToNext": 55626983
+    },
+    {
+      "level": 103,
+      "totalXp": 429719447,
+      "xpToNext": 63898624
+    },
+    {
+      "level": 104,
+      "totalXp": 493618071,
+      "xpToNext": 73400244
+    },
+    {
+      "level": 105,
+      "totalXp": 567018315,
+      "xpToNext": 84314740
+    },
+    {
+      "level": 106,
+      "totalXp": 651333055,
+      "xpToNext": 96852203
+    },
+    {
+      "level": 107,
+      "totalXp": 748185258,
+      "xpToNext": 111253966
+    },
+    {
+      "level": 108,
+      "totalXp": 859439224,
+      "xpToNext": 127797248
+    },
+    {
+      "level": 109,
+      "totalXp": 987236472,
+      "xpToNext": 146800489
+    },
+    {
+      "level": 110,
+      "totalXp": 1134036961,
+      "xpToNext": 168629480
+    },
+    {
+      "level": 111,
+      "totalXp": 1302666441,
+      "xpToNext": 193704406
+    },
+    {
+      "level": 112,
+      "totalXp": 1496370847,
+      "xpToNext": 222507932
+    },
+    {
+      "level": 113,
+      "totalXp": 1718878779,
+      "xpToNext": 255594496
+    },
+    {
+      "level": 114,
+      "totalXp": 1974473275,
+      "xpToNext": 293600977
+    },
+    {
+      "level": 115,
+      "totalXp": 2268074252,
+      "xpToNext": 337258959
+    },
+    {
+      "level": 116,
+      "totalXp": 2605333211,
+      "xpToNext": 387408812
+    },
+    {
+      "level": 117,
+      "totalXp": 2992742023,
+      "xpToNext": 445015865
+    },
+    {
+      "level": 118,
+      "totalXp": 3437757888,
+      "xpToNext": 511188992
+    },
+    {
+      "level": 119,
+      "totalXp": 3948946880,
+      "xpToNext": 587201954
+    },
+    {
+      "level": 120,
+      "totalXp": 4536148834,
+      "xpToNext": 0
+    }
+  ]
+}

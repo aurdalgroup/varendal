@@ -1,0 +1,22 @@
+{
+  "slug": "glacial_greatsword",
+  "archetypeId": "item_icon",
+  "prompt": "Crystalline azure greatsword forged from frosted cavern ore.",
+  "engineeredPrompt": "",
+  "width": 32,
+  "height": 32,
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/item_icon/glacial_greatsword/glacial_greatsword.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "glacial_greatsword.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:28:45.777Z"
+}

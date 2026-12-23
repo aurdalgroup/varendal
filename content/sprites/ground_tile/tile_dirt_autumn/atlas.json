@@ -1,0 +1,41 @@
+{
+  "frames": {
+    "tile_dirt_autumn": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.85
+      }
+    }
+  },
+  "meta": {
+    "app": "eryndal-asset-forge",
+    "version": "0.3.0",
+    "image": "tile_dirt_autumn.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 48,
+      "h": 48
+    },
+    "scale": "1",
+    "sheetCols": 1,
+    "sheetRows": 1
+  }
+}

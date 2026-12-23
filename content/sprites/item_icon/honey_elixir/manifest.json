@@ -1,0 +1,22 @@
+{
+  "slug": "honey_elixir",
+  "archetypeId": "item_icon",
+  "prompt": "Sweet restorative brew that heals 145 Health.",
+  "engineeredPrompt": "",
+  "width": 32,
+  "height": 32,
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/item_icon/honey_elixir/honey_elixir.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "honey_elixir.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:28:41.816Z"
+}

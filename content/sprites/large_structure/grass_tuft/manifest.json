@@ -1,0 +1,22 @@
+{
+  "slug": "grass_tuft",
+  "archetypeId": "large_structure",
+  "prompt": "Crisp 16-bit top-down Curse of Aros walk-over tuft of bright green meadow grass straw blades",
+  "engineeredPrompt": "",
+  "width": 16,
+  "height": 16,
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/grass_tuft/grass_tuft.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "grass_tuft.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:28:19.500Z"
+}

@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "dyes": [
+    {
+      "id": "dye_frost_azure",
+      "name": "Glacial Cobalt",
+      "swatchHex": "#38bdf8",
+      "ramp": ["#123b70", "#2576d6", "#4cc3ff", "#c4f1ff"]
+    },
+    {
+      "id": "dye_crimson_ember",
+      "name": "Inferno Crimson",
+      "swatchHex": "#ef4444",
+      "ramp": ["#5c1118", "#b91c1c", "#f43f5e", "#fda4af"]
+    },
+    {
+      "id": "dye_emerald_warden",
+      "name": "Sylvan Emerald",
+      "swatchHex": "#22c55e",
+      "ramp": ["#114628", "#1f8a4c", "#4ade80", "#bbf7d0"]
+    },
+    {
+      "id": "dye_royal_amethyst",
+      "name": "Void Amethyst",
+      "swatchHex": "#a855f7",
+      "ramp": ["#3b1263", "#7e22ce", "#c084fc", "#f3e8ff"]
+    },
+    {
+      "id": "dye_sunforged_gold",
+      "name": "Sunforged Gold",
+      "swatchHex": "#f59e0b",
+      "ramp": ["#6b3908", "#c27803", "#fbbf24", "#fef08a"]
+    },
+    {
+      "id": "dye_obsidian_ash",
+      "name": "Obsidian Ash",
+      "swatchHex": "#64748b",
+      "ramp": ["#1e2430", "#3b4658", "#74849c", "#cbd5e1"]
+    },
+    {
+      "id": "dye_sakura_rose",
+      "name": "Blossom Rose",
+      "swatchHex": "#f472b6",
+      "ramp": ["#6c1d45", "#c23b7a", "#f472b6", "#fce7f3"]
+    },
+    {
+      "id": "dye_toxic_jade",
+      "name": "Venom Teal",
+      "swatchHex": "#14b8a6",
+      "ramp": ["#0f4240", "#0d8a81", "#2dd4bf", "#ccfbf1"]
+    },
+    {
+      "id": "dye_arctic_pearl",
+      "name": "Arctic Pearl",
+      "swatchHex": "#e2e8f0",
+      "ramp": ["#526075", "#94a3b8", "#dbe7f5", "#ffffff"]
+    },
+    {
+      "id": "dye_copper_rust",
+      "name": "Forge Bronze",
+      "swatchHex": "#d97742",
+      "ramp": ["#5a2815", "#a34d28", "#e0844f", "#fed7aa"]
+    }
+  ],
+  "cosmetics": [
+    {
+      "id": "helm_horned_frost",
+      "name": "Horned Vanguard Helm",
+      "slot": "helm",
+      "styleKey": "horned",
+      "dyeable": true,
+      "description": "Iconic winged-horn battle helm tinted by your active dye."
+    },
+    {
+      "id": "helm_shadow_crown",
+      "name": "Runic Crown",
+      "slot": "helm",
+      "styleKey": "crown",
+      "dyeable": true,
+      "emissiveHex": "#38d9ff",
+      "glowIntensity": 0.8,
+      "description": "Spiked royal circlet with an arcane brow gem."
+    },
+    {
+      "id": "helm_ranger_hood",
+      "name": "Woodland Hood",
+      "slot": "helm",
+      "styleKey": "hood",
+      "dyeable": true,
+      "description": "Cowl worn by Eryndal scouts and miners."
+    },
+    {
+      "id": "helm_none",
+      "name": "Bare Head",
+      "slot": "helm",
+      "styleKey": "none",
+      "dyeable": false,
+      "description": "Show your character's hair without headgear."
+    },
+    {
+      "id": "chest_knight_plate",
+      "name": "Vanguard Plate",
+      "slot": "chest",
+      "styleKey": "plate",
+      "dyeable": true,
+      "description": "Forged breastplate and greaves with GPU dye channels."
+    },
+    {
+      "id": "chest_runic_robe",
+      "name": "Spellweaver Tunic",
+      "slot": "chest",
+      "styleKey": "robe",
+      "dyeable": true,
+      "description": "Trimmed mantle favoured by cavern explorers."
+    },
+    {
+      "id": "chest_shadow_mail",
+      "name": "Shadow Scale Mail",
+      "slot": "chest",
+      "styleKey": "scale",
+      "dyeable": true,
+      "description": "Layered monster-scale mail with reinforced shoulders."
+    },
+    {
+      "id": "cape_royal_cloak",
+      "name": "Adventurer Cloak",
+      "slot": "cape",
+      "styleKey": "royal",
+      "dyeable": true,
+      "description": "Flowing cloth cloak billowing behind you as you run."
+    },
+    {
+      "id": "cape_ember_mantle",
+      "name": "Drakeling Wings",
+      "slot": "cape",
+      "styleKey": "wings",
+      "dyeable": true,
+      "emissiveHex": "#ff8844",
+      "glowIntensity": 0.6,
+      "description": "Compact rune-etched wings that shimmer in dark caves."
+    },
+    {
+      "id": "cape_none",
+      "name": "No Cloak",
+      "slot": "cape",
+      "styleKey": "none",
+      "dyeable": false,
+      "description": "Travel light without a cape."
+    },
+    {
+      "id": "weapon_glacial_blade",
+      "name": "Glacial Greatsword",
+      "slot": "weapon",
+      "styleKey": "glacial",
+      "dyeable": true,
+      "emissiveHex": "#38d9ff",
+      "glowIntensity": 1.15,
+      "attackPowerBonus": 24,
+      "description": "Crystalline azure greatsword that radiates frost light in caves."
+    },
+    {
+      "id": "weapon_inferno_edge",
+      "name": "Inferno Cleaver",
+      "slot": "weapon",
+      "styleKey": "inferno",
+      "dyeable": false,
+      "emissiveHex": "#ff6b2b",
+      "glowIntensity": 1.25,
+      "attackPowerBonus": 26,
+      "description": "Molten-edged blade blazing brightly through cavern darkness."
+    },
+    {
+      "id": "weapon_void_reaver",
+      "name": "Void Reaver",
+      "slot": "weapon",
+      "styleKey": "void",
+      "dyeable": false,
+      "emissiveHex": "#d946ef",
+      "glowIntensity": 1.2,
+      "attackPowerBonus": 25,
+      "description": "Amethyst runeblade humming with shadowfire energy."
+    },
+    {
+      "id": "weapon_emerald_fang",
+      "name": "Verdant Fang",
+      "slot": "weapon",
+      "styleKey": "emerald",
+      "dyeable": false,
+      "emissiveHex": "#4ade80",
+      "glowIntensity": 1.1,
+      "attackPowerBonus": 22,
+      "description": "Bioluminescent blade forged from glade essence."
+    },
+    {
+      "id": "weapon_iron_sword",
+      "name": "Tempered Broadsword",
+      "slot": "weapon",
+      "styleKey": "steel",
+      "dyeable": false,
+      "attackPowerBonus": 18,
+      "description": "Classic iron adventurer blade with crisp steel edge."
+    },
+    {
+      "id": "shield_crimson_kite",
+      "name": "Vanguard Kite Shield",
+      "slot": "shield",
+      "styleKey": "kite",
+      "dyeable": true,
+      "description": "Sturdy heraldic shield matching your armor dye."
+    },
+    {
+      "id": "shield_aegis_round",
+      "name": "Runic Buckler",
+      "slot": "shield",
+      "styleKey": "round",
+      "dyeable": true,
+      "emissiveHex": "#38d9ff",
+      "glowIntensity": 0.6,
+      "description": "Round runestone buckler with a faint arcane core."
+    },
+    {
+      "id": "shield_none",
+      "name": "No Shield",
+      "slot": "shield",
+      "styleKey": "none",
+      "dyeable": false,
+      "description": "Leave off-hand free."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "tile_snow",
+  "archetypeId": "ground_tile",
+  "prompt": "Seamless top-down 16-bit pixel art crisp winter snow ground texture (Curse of Aros style), bright cool white snow with soft pale ice-blue wind drifts and subtle sparkle pixels, flat orthographic overhead view",
+  "engineeredPrompt": "",
+  "width": 16,
+  "height": 16,
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_snow/tile_snow.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "tile_snow.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:28:27.046Z"
+}

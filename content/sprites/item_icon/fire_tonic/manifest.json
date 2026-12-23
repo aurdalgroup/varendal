@@ -1,0 +1,22 @@
+{
+  "slug": "fire_tonic",
+  "archetypeId": "item_icon",
+  "prompt": "Increases melee damage by 28% for 30 seconds.",
+  "engineeredPrompt": "",
+  "width": 32,
+  "height": 32,
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/item_icon/fire_tonic/fire_tonic.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "fire_tonic.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:28:39.630Z"
+}

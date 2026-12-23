@@ -1,0 +1,24 @@
+{
+  "slug": "blacksmith_cottage",
+  "archetypeId": "large_structure",
+  "prompt": "Cozy medieval fantasy RPG blacksmith workshop cottage (Curse of Aros 3/4 straight orthographic top-down style, 4x4 tiles = 64x64px), warm timber-framed plaster walls, pitched blue-slate shingled roof, stone chimney, wooden door, warm glowing orange forge hearth & small anvil by the front, flat horizontal base aligned to square tile grid, crisp #141118 outline",
+  "engineeredPrompt": "",
+  "width": 64,
+  "height": 64,
+  "frameWidth": 64,
+  "frameHeight": 64,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/blacksmith_cottage/blacksmith_cottage.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": 2,
+  "files": [
+    "blacksmith_cottage.png",
+    "blacksmith_cottage_base.png",
+    "blacksmith_cottage_overhead.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T07:28:37.244Z"
+}

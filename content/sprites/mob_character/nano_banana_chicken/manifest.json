@@ -1,0 +1,23 @@
+{
+  "slug": "nano_banana_chicken",
+  "archetypeId": "mob_character",
+  "prompt": "Tiny cute chunky cream-white CoA farm chicken with red comb, orange T-beak, warm tan shaded belly, stubby orange feet (4-direction 16x16 walk sheet)",
+  "width": 32,
+  "height": 64,
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "sheetCols": 2,
+  "sheetRows": 4,
+  "directions": [
+    "down",
+    "up",
+    "left",
+    "right"
+  ],
+  "files": [
+    "nano_banana_chicken.png",
+    "atlas.json",
+    "manifest.json"
+  ],
+  "createdAt": "2026-12-21T20:10:44.261Z"
+}

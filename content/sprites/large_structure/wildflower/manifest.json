@@ -1,0 +1,22 @@
+{
+  "slug": "wildflower",
+  "archetypeId": "large_structure",
+  "prompt": "Delicate 16-bit top-down Curse of Aros walk-over cluster of tiny white meadow daisies with golden yellow centers",
+  "engineeredPrompt": "",
+  "width": 16,
+  "height": 16,
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/wildflower/wildflower.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "wildflower.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:28:16.570Z"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "tile_cobble_path",
+  "archetypeId": "ground_tile",
+  "prompt": "Seamless top-down 16-bit pixel art organic worn medieval stone-gravel village road texture (Curse of Aros style), rounded irregular warm-grey cobblestones and gravel pebbles (#949790), calm contrast, tileable edge-to-edge",
+  "engineeredPrompt": "",
+  "width": 48,
+  "height": 48,
+  "frameWidth": 48,
+  "frameHeight": 48,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/ground_tile/tile_cobble_path/tile_cobble_path.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "tile_cobble_path.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:09:50.789Z"
+}

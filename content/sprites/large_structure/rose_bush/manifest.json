@@ -1,0 +1,22 @@
+{
+  "slug": "rose_bush",
+  "archetypeId": "large_structure",
+  "prompt": "Tall 16-bit 3/4 top-down Curse of Aros flowering crimson rose stalk with lush green leaves and 3 bright red blooms, crisp #141118 outline",
+  "engineeredPrompt": "",
+  "width": 16,
+  "height": 32,
+  "frameWidth": 16,
+  "frameHeight": 32,
+  "sheetCols": 1,
+  "sheetRows": 1,
+  "directions": null,
+  "storageUrl": "https://hrrkqjxfjiqzbywvcows.supabase.co/storage/v1/object/public/eryndal-sprites/large_structure/rose_bush/rose_bush.png",
+  "tileGrid": null,
+  "collisionGrid": null,
+  "overheadSplitRow": null,
+  "files": [
+    "rose_bush.png",
+    "atlas.json"
+  ],
+  "createdAt": "2026-12-22T09:28:25.397Z"
+}
