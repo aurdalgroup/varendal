@@ -119,8 +119,8 @@ export const TitleOverlay: React.FC<TitleOverlayProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-[#0b0f1e]/68 backdrop-blur-[1px] flex flex-col items-center justify-center p-4">
-      <div className="flex flex-col items-center gap-3.5 max-w-md w-full">
+    <div className="fixed inset-0 z-50 bg-[#0b0f1e]/68 backdrop-blur-[1px] overflow-y-auto flex flex-col items-center justify-center px-4 py-3">
+      <div className="flex flex-col items-center gap-2 sm:gap-3.5 max-w-md w-full my-auto">
         {/* Pixel-fantasy Title Emblem (centralized via BRAND_CONFIG) */}
         <div className="text-center">
           <div className="text-[11px] uppercase tracking-[0.26em] text-[#7dd3fc] pixel-text">

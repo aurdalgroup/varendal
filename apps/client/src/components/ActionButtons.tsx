@@ -38,10 +38,12 @@ export const ActionButtons: React.FC<ActionButtonsProps> = ({
   return (
     <div
       style={{
+        right: "calc(18px + env(safe-area-inset-right, 0px))",
+        bottom: "calc(14px + env(safe-area-inset-bottom, 0px))",
         transform: `translate(${dx}px, ${dy}px) scale(${scale})`,
         transformOrigin: "bottom right",
       }}
-      className="fixed right-6 bottom-5 z-20 flex flex-col items-end gap-2 pointer-events-none"
+      className="fixed z-20 flex flex-col items-end gap-2 pointer-events-none"
     >
       {/* Upper Button: Context-Sensitive Interact (AUTO-HIDES when out of range!) */}
       {interactPrompt && (

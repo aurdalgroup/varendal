@@ -24,6 +24,7 @@ import {
   WorldMapModal,
   type CharacterTabKind,
 } from "./components/Modals.js";
+import { RotateLandscapeOverlay } from "./components/RotateLandscapeOverlay.js";
 import { TitleOverlay } from "./components/TitleOverlay.js";
 import { VirtualJoystick } from "./components/VirtualJoystick.js";
 import { getCoaUiKit } from "./game/coaPixelUi.js";
@@ -34,7 +35,11 @@ import {
 } from "./game/contentClient.js";
 import { VarendalEngine, type HudFrameSync } from "./game/VarendalEngine.js";
 import { WorldNetworkClient } from "./game/network.js";
-import { checkAndApplyOtaUpdate, type OtaUpdateState } from "./game/otaUpdater.js";
+import {
+  applyPwaUpdateNow,
+  checkAndApplyOtaUpdate,
+  type OtaUpdateState,
+} from "./game/otaUpdater.js";
 import {
   getSavedHeroName,
   getStoredAuthSession,
@@ -94,9 +99,36 @@ function isCharacterTab(modal: OpenModalKind): modal is CharacterTabKind {
   return modal !== null && CHARACTER_TABS.has(modal);
 }
 
+function readViewportMetrics() {
+  const w = window.visualViewport?.width ?? window.innerWidth;
+  const h = window.visualViewport?.height ?? window.innerHeight;
+  const isTouchLike =
+    Math.min(w, h) < 768 || Boolean(window.matchMedia?.("(pointer: coarse)").matches);
+  const isPortraitBlocked = isTouchLike && h > w + 24;
+  // Scale HUD cleanly on short phone landscape screens (~360-430px tall) to match CoA mobile proportions
+  const autoHudScale = h < 540 ? Math.max(0.64, Math.min(0.92, h / 515)) : 1;
+  return { width: w, height: h, isPortraitBlocked, autoHudScale };
+}
+
+function tryLockLandscape(): void {
+  try {
+    const orientation = window.screen?.orientation as
+      | { lock?: (mode: string) => Promise<void> }
+      | undefined;
+    if (orientation?.lock) {
+      void orientation.lock("landscape").catch(() => {
+        // Browsers (especially iOS Safari / desktop) reject lock outside fullscreen — RotateLandscapeOverlay covers them cleanly
+      });
+    }
+  } catch {
+    // ignore unsupported orientation API
+  }
+}
+
 export const App: React.FC = () => {
   // Ensure 2x-baked 9-slice CoA pixel UI CSS variables & icons are injected immediately on frame 0
   const coaUi = getCoaUiKit();
+  const [viewport, setViewport] = useState(readViewportMetrics);
   const canvasHostRef = useRef<HTMLDivElement | null>(null);
   const engineRef = useRef<VarendalEngine | null>(null);
   const netRef = useRef<WorldNetworkClient | null>(null);
@@ -173,11 +205,53 @@ export const App: React.FC = () => {
   const hudRef = useRef<HudFrameSync>(hud);
   hudRef.current = hud;
 
+  const joinedRef = useRef(false);
+  joinedRef.current = joined;
+
+  useEffect(() => {
+    const syncViewport = () => setViewport(readViewportMetrics());
+    syncViewport();
+    tryLockLandscape();
+
+    const onFirstGesture = () => tryLockLandscape();
+    window.addEventListener("resize", syncViewport);
+    window.addEventListener("orientationchange", syncViewport);
+    window.visualViewport?.addEventListener("resize", syncViewport);
+    window.addEventListener("pointerdown", onFirstGesture, { once: true, passive: true });
+    return () => {
+      window.removeEventListener("resize", syncViewport);
+      window.removeEventListener("orientationchange", syncViewport);
+      window.visualViewport?.removeEventListener("resize", syncViewport);
+      window.removeEventListener("pointerdown", onFirstGesture);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!viewport.isPortraitBlocked) return;
+    joyVecRef.current = { x: 0, y: 0 };
+    keyVecRef.current = { x: 0, y: 0 };
+    attackButtonHeldRef.current = false;
+    attackKeyHeldRef.current = false;
+    setAttackHeldUi(false);
+    engineRef.current?.setLocalInput(0, 0, false, facingRef.current);
+  }, [viewport.isPortraitBlocked]);
+
   useEffect(() => {
     void refreshAuthSessionIfNeeded().then((s) => {
       if (s) setAuthSession(s);
     });
-    void checkAndApplyOtaUpdate(setOtaState);
+    const runOtaCheck = () =>
+      void checkAndApplyOtaUpdate(setOtaState, { isInGame: joinedRef.current });
+    runOtaCheck();
+    const onVisibility = () => {
+      if (document.visibilityState === "visible") runOtaCheck();
+    };
+    document.addEventListener("visibilitychange", onVisibility);
+    const intervalId = window.setInterval(runOtaCheck, 120_000);
+    return () => {
+      document.removeEventListener("visibilitychange", onVisibility);
+      window.clearInterval(intervalId);
+    };
   }, []);
 
   const refreshWorlds = useCallback(async () => {
@@ -588,11 +662,22 @@ export const App: React.FC = () => {
 
   const currentWeaponDef = content?.cosmeticsById.get(loadout.weaponId);
   const weaponIconKey = `weapon_${currentWeaponDef?.styleKey ?? "glacial"}`;
+  const hudScale = viewport.autoHudScale;
+  const scaledTransform = (t: { dx: number; dy: number; scale: number }) => ({
+    dx: Math.round(t.dx * hudScale),
+    dy: Math.round(t.dy * hudScale),
+    scale: Number((t.scale * hudScale).toFixed(3)),
+  });
 
   return (
-    <div className="relative w-full h-full overflow-hidden bg-[#0b0e18]">
+    <div className="relative w-full h-[100dvh] overflow-hidden bg-[#0b0e18]">
       {/* Fullscreen PixiJS v8 Landscape World Canvas */}
-      <div ref={canvasHostRef} className="fixed inset-0 z-0" />
+      <div ref={canvasHostRef} className="fixed inset-0 w-[100dvw] h-[100dvh] z-0" />
+
+      {/* Landscape-Only Lock Overlay for iOS/Android Phones Held in Portrait */}
+      {viewport.isPortraitBlocked && (
+        <RotateLandscapeOverlay onTryLockLandscape={tryLockLandscape} />
+      )}
 
       {/* Loading / Error Banner */}
       {!content && !loadError && (
@@ -635,6 +720,17 @@ export const App: React.FC = () => {
         </div>
       )}
 
+      {/* Live OTA Update Ready Banner (PWA & Web — tap to apply immediately!) */}
+      {joined && otaState.phase === "ready" && (
+        <button
+          type="button"
+          onClick={() => applyPwaUpdateNow(otaState.version)}
+          className="fixed top-2 left-1/2 -translate-x-1/2 z-40 px-3 py-1 bg-[#10283d]/95 border-2 border-[#38bdf8] text-[#e0f2fe] text-[15px] pixel-text cursor-pointer hover:brightness-115 active:scale-95"
+        >
+          {otaState.message || "Update ready — Tap to reload"}
+        </button>
+      )}
+
       {/* Active In-Game CoA HUD */}
       {content && joined && (
         <>
@@ -643,7 +739,7 @@ export const App: React.FC = () => {
             messages={chatMessages}
             showPreview={showChatPreview}
             onOpenModal={() => setActiveModal("chat")}
-            layoutTransform={hudLayout.chat}
+            layoutTransform={scaledTransform(hudLayout.chat)}
           />
 
           {/* Top-Right Active Buff Timers only (matching authentic CoA HUD — no dev zone pill) */}
@@ -670,7 +766,14 @@ export const App: React.FC = () => {
 
           {/* Center-Screen Status Toast right above HUD Bar (matching "Your speed boost has worn off." in Screenshot 3!) */}
           {toast && (
-            <div className="fixed bottom-[148px] left-1/2 -translate-x-1/2 z-30 pointer-events-none px-3 py-0.5 bg-[#100d0a]/62">
+            <div
+              style={{
+                bottom: `calc(${Math.round(142 * hudScale)}px + env(safe-area-inset-bottom, 0px))`,
+                transform: `translateX(-50%) scale(${hudScale})`,
+                transformOrigin: "bottom center",
+              }}
+              className="fixed left-1/2 z-30 pointer-events-none px-3 py-0.5 bg-[#100d0a]/62"
+            >
               <span
                 className={`text-[24px] pixel-text whitespace-nowrap leading-none ${
                   toast.tone === "warn"
@@ -691,7 +794,7 @@ export const App: React.FC = () => {
             onToggleLock={() => setLockJoystick((l) => !l)}
             keyboardVec={keyboardVecUi}
             onVectorChange={handleJoystickVector}
-            layoutTransform={hudLayout.joystick}
+            layoutTransform={scaledTransform(hudLayout.joystick)}
           />
 
           {/* Bottom-Center Authentic CoA HP / Level / Quick Menu / 8-Slot Consumable Bar */}
@@ -705,7 +808,7 @@ export const App: React.FC = () => {
             activeModal={activeModal}
             onOpenModal={setActiveModal}
             onUseSlot={(idx) => netRef.current?.sendUseSlot(idx)}
-            layoutTransform={hudLayout.bottomBar}
+            layoutTransform={scaledTransform(hudLayout.bottomBar)}
           />
 
           {/* Bottom-Right Stacked Context-Sensitive Interact (auto-hides!) + Hold-to-Attack */}
@@ -721,7 +824,7 @@ export const App: React.FC = () => {
             isMining={hud.isMining}
             onInteract={handleInteract}
             showAttackButton={showAttackButton}
-            layoutTransform={hudLayout.actions}
+            layoutTransform={scaledTransform(hudLayout.actions)}
           />
 
           {/* CoA Character / Backpack / Tabs Modal */}

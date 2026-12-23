@@ -78,10 +78,11 @@ export const BottomHudBar: React.FC<BottomHudBarProps> = ({
   return (
     <div
       style={{
+        bottom: "calc(8px + env(safe-area-inset-bottom, 0px))",
         transform: `translate(calc(-50% + ${dx}px), ${dy}px) scale(${scale})`,
         transformOrigin: "bottom center",
       }}
-      className="fixed bottom-3 left-1/2 z-20 inline-flex flex-col items-stretch gap-[3px] w-[453px] pointer-events-auto"
+      className="fixed left-1/2 z-20 inline-flex flex-col items-stretch gap-[3px] w-[453px] pointer-events-auto"
     >
       {/* Top Status & 4 Pixel Icon Strip — EXACT 100% FLUSH WIDTH WITH THE 8 HOTBAR SLOTS BELOW */}
       <div className="coa-hud-bar w-full px-1.5 py-0.5 flex items-center justify-between gap-2.5">

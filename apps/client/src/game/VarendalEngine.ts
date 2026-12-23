@@ -852,6 +852,9 @@ export class VarendalEngine {
 
     this.app.renderer.on("resize", this.handleResize);
     window.addEventListener("resize", this.handleResize);
+    window.addEventListener("orientationchange", this.handleResize);
+    window.visualViewport?.addEventListener("resize", this.handleResize);
+    this.syncViewportSize();
     this.app.ticker.add(this.tick);
   }
 
@@ -2207,8 +2210,24 @@ export class VarendalEngine {
     }
   }
 
-  private handleResize = (): void => {
+  private syncViewportSize(): void {
+    if (this.destroyed || !this.app.renderer) return;
+    const rect = this.hostEl.getBoundingClientRect();
+    const w = Math.max(2, Math.round(rect.width || window.innerWidth));
+    const h = Math.max(2, Math.round(rect.height || window.innerHeight));
+    if (
+      Math.abs(w - this.app.screen.width) >= 1 ||
+      Math.abs(h - this.app.screen.height) >= 1
+    ) {
+      this.app.renderer.resize(w, h);
+    }
     this.syncLightmapViewport();
+  }
+
+  private handleResize = (): void => {
+    this.syncViewportSize();
+    // iOS Safari / Home Screen PWAs occasionally settle visualViewport one frame after orientationchange
+    window.requestAnimationFrame(() => this.syncViewportSize());
   };
 
   private static readonly GROUND_CHUNK_TILES = 64; // 64×16 = 1024px chunks (100% safe under 4096px GPU limit!)
@@ -3996,9 +4015,16 @@ export class VarendalEngine {
     const dtSec = Math.min(0.08, ticker.deltaMS / 1000);
     this.timeSec += dtSec;
 
-    // Smooth responsive landscape zoom (authentic CoA ~2.5x-3.5x crisp pixel framing)
-    const minDim = Math.min(this.app.screen.width, this.app.screen.height);
-    const zoom = Math.max(2.5, Math.min(3.5, Math.round((minDim / 235) * 2) / 2));
+    // Keep renderer tightly locked to actual visible viewport (handles iOS/Android rotation reliably)
+    this.syncViewportSize();
+
+    // Responsive CoA landscape framing: ~14 vertical tiles on phones (1.5x–2.0x), ~15 tiles on desktop (3.0x–3.5x)
+    const viewW = Math.max(320, this.app.screen.width);
+    const viewH = Math.max(200, this.app.screen.height);
+    const isCompactMobile = viewH < 540;
+    const targetWorldH = isCompactMobile ? 224 : 240;
+    const rawZoom = Math.min(viewH / targetWorldH, viewW / 384);
+    const zoom = Math.max(1.5, Math.min(3.5, Math.round(rawZoom * 4) / 4));
 
     // Animate bubbling SwampWater tiles (viewport-culled!) & infinite ocean horizon in lockstep
     const waterFrame = Math.floor(this.timeSec * 3.6);
@@ -4116,7 +4142,7 @@ export class VarendalEngine {
 
     // Compute camera screen transform once for both world layers and 1:1 Retina screen-space labels
     const screenCx = this.app.screen.width * 0.5;
-    const screenCy = this.app.screen.height * 0.46;
+    const screenCy = this.app.screen.height * (isCompactMobile ? 0.42 : 0.46);
     const camPosX = screenCx - this.camX * zoom;
     const camPosY = screenCy - this.camY * zoom;
     const toScreenX = (wx: number) => wx * zoom + camPosX;
@@ -4863,6 +4889,8 @@ export class VarendalEngine {
     this.destroyed = true;
     this.app.renderer?.off("resize", this.handleResize);
     window.removeEventListener("resize", this.handleResize);
+    window.removeEventListener("orientationchange", this.handleResize);
+    window.visualViewport?.removeEventListener("resize", this.handleResize);
     if (this.app.ticker) this.app.ticker.remove(this.tick);
     for (const rp of this.players.values()) rp.rig.destroy();
     this.players.clear();

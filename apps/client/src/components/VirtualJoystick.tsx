@@ -108,17 +108,21 @@ export const VirtualJoystick: React.FC<VirtualJoystickProps> = ({
                 left: `${Math.round(anchor.x - 54)}px`,
                 top: `${Math.round(anchor.y - 54)}px`,
                 bottom: "auto",
+                transform: layoutTransform ? `scale(${layoutTransform.scale})` : undefined,
+                transformOrigin: "center center",
               }
-            : layoutTransform
-            ? {
-                transform: `translate(${layoutTransform.dx}px, ${layoutTransform.dy}px) scale(${layoutTransform.scale})`,
+            : {
+                left: "calc(18px + env(safe-area-inset-left, 0px))",
+                bottom: "calc(14px + env(safe-area-inset-bottom, 0px))",
+                transform: layoutTransform
+                  ? `translate(${layoutTransform.dx}px, ${layoutTransform.dy}px) scale(${layoutTransform.scale})`
+                  : undefined,
                 transformOrigin: "bottom left",
               }
-            : undefined
         }
         className={`fixed z-20 w-[108px] h-[108px] flex items-center justify-center touch-none transition-opacity duration-100 ${
-          !locked && active && anchor ? "" : "left-6 bottom-5"
-        } ${active || Math.hypot(keyboardVec.x, keyboardVec.y) > 0.1 ? "opacity-95" : "opacity-75"}`}
+          active || Math.hypot(keyboardVec.x, keyboardVec.y) > 0.1 ? "opacity-95" : "opacity-75"
+        }`}
       >
         <img
           src={ui.icons.joystick_ring}

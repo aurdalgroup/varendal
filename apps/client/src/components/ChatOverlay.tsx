@@ -53,15 +53,16 @@ export const ChatPreviewOverlay: React.FC<ChatOverlayProps> = ({
   return (
     <div
       onClick={onOpenModal}
-      style={
-        layoutTransform
+      style={{
+        left: "calc(8px + env(safe-area-inset-left, 0px))",
+        ...(layoutTransform
           ? {
               transform: `translate(${layoutTransform.dx}px, ${layoutTransform.dy}px) scale(${layoutTransform.scale})`,
               transformOrigin: "top left",
             }
-          : undefined
-      }
-      className="fixed top-0 left-2 z-20 flex flex-col items-start max-w-[380px] sm:max-w-[460px] cursor-pointer pointer-events-auto"
+          : {}),
+      }}
+      className="fixed top-0 z-20 flex flex-col items-start max-w-[380px] sm:max-w-[460px] cursor-pointer pointer-events-auto"
       title="Click to open Chat"
     >
       {active.map((m) => (
